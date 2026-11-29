@@ -1,5 +1,5 @@
 # trlibrary.com search & AI visibility digest
-Generated 2026-11-28T13:23:05+00:00 from https://seo.labs.trlibrary.com. Full data: see 'Raw data' at the end.
+Generated 2026-11-29T13:23:00+00:00 from https://seo.labs.trlibrary.com. Full data: see 'Raw data' at the end.
 
 ## How to use this
 This briefing is for doing the work, not only describing it. An assistant pointed here has four jobs, in this order:
@@ -30,18 +30,18 @@ House rules for any change:
 51 tasks (2 search, 23 audit, 6 internal links, 18 structured data, 2 AI visibility); 12 with FiveJars or blocked. Ranked by severity x the Google audience of the pages involved. Full lists, every page, and step-by-step Drupal recipes: https://seo.labs.trlibrary.com/data/work_queue.json
 
 ### This week's moves
-1. **Broken internal addresses: add 301 redirects** (`links:broken`): high priority; pages involved get 2,866 Google impressions (28 days). Start with: /orders/613/tickets; /orders/613/calendar; /events/613/detail/6a04cbc9b396e88c8b5609dd.
+1. **Broken internal addresses: add 301 redirects** (`links:broken`): high priority; pages involved get 2,663 Google impressions (28 days). Start with: /orders/613/tickets; /orders/613/calendar; /events/613/detail/6a04cbc9b396e88c8b5609dd.
 2. **The Theodore Roosevelt entity has 2 values to fix** (`schema:sitewide:tr_entity_values`): medium priority; affects the whole site. Start with: Every /tr page repeats this entity, so a wrong or missing value repeats on all of them. alternateName lacks “Teddy Roosevelt” · award holds several honors in one string; list each one separately.
-3. **Pages ranking well that people skip: rewrite title and description** (`search:low_ctr`): medium priority; pages involved get 451,010 Google impressions (28 days). Start with: /tr/presidency/brownsville; /tr/presidency/roosevelt-corollary; /tr/presidency/panama-canal.
+3. **Pages ranking well that people skip: rewrite title and description** (`search:low_ctr`): medium priority; pages involved get 441,497 Google impressions (28 days). Start with: /tr/presidency/brownsville; /tr/presidency/roosevelt-corollary; /visit.
 
 ### What else we checked (and why it can wait)
 - Restaurant and store hours are listed as the museum's hours (`schema:sitewide:mixed_hours`): FiveJars work; send as a ticket
 - Same topic on two pages (merge or differentiate) (`links:duplicate_topics`): needs a decision first (merge or archive)
 - Add internal links where pages already mention each other (`links:add`): same area as a move this week (internal links); next in line
 - Pages nothing links to (`links:orphans`): same area as a move this week (internal links); next in line
-- Searches AI assistants run where trlibrary.com isn't on page one (`ai:searches_we_miss`): smaller reach (0 Google impressions vs 2,866 for this week's moves)
+- Searches AI assistants run where trlibrary.com isn't on page one (`ai:searches_we_miss`): smaller reach (0 Google impressions vs 2,663 for this week's moves)
 - Strengthen pages ranking just off the top for searches people make (`search:striking_distance`): same area as a move this week (search); next in line
-- No H1 heading (`audit:h1_missing`): smaller reach (30,670 Google impressions vs 2,866 for this week's moves)
+- No H1 heading (`audit:h1_missing`): smaller reach (32,837 Google impressions vs 2,663 for this week's moves)
 - TR history section pages: add Article / CollectionPage markup (template, all pages at once) (`schema:tr_hubs`): FiveJars work; send as a ticket
 
 **How to work it**
@@ -63,7 +63,7 @@ House rules for any change:
 | 6 | Add internal links where pages already mention each other | internal links | TRPL | 575 | to do | links:add |
 | 7 | Pages nothing links to | internal links | TRPL | 42 | to do | links:orphans |
 | 8 | Searches AI assistants run where trlibrary.com isn't on page one | ai visibility | TRPL | 35 | to do | ai:searches_we_miss |
-| 9 | Strengthen pages ranking just off the top for searches people make | search | TRPL | 19 | to do | search:striking_distance |
+| 9 | Strengthen pages ranking just off the top for searches people make | search | TRPL | 18 | to do | search:striking_distance |
 | 10 | No H1 heading | audit | TRPL | 29 | to do | audit:h1_missing |
 | 11 | TR history section pages: add Article / CollectionPage markup (template, all pages at once) | structured data | FiveJars | 1 | to do | schema:tr_hubs |
 | 12 | Same title as another page | audit | TRPL | 32 | to do | audit:title_duplicate |
@@ -90,11 +90,11 @@ House rules for any change:
 **1. Broken internal addresses: add 301 redirects** (`links:broken`, 8 items)
 - How: Configuration > Search and metadata > URL redirects > Add redirect: From = broken path, To = target, 301. If Drupal warns the path looks valid, submit again. Bulk: import redirects.csv. Also fix the link on the source page when the target is known.
 - Done when: The old address returns 301 to the target
-  - `/orders/613/tickets`, 495 impr., -> https://access.trlibrary.com/orders/613/tickets (high)
-  - `/orders/613/calendar`, 66 impr., -> https://access.trlibrary.com/orders/613/calendar (high)
+  - `/orders/613/tickets`, 497 impr., -> https://access.trlibrary.com/orders/613/tickets (high)
+  - `/orders/613/calendar`, 67 impr., -> https://access.trlibrary.com/orders/613/calendar (high)
   - `/events/613/detail/6a04cbc9b396e88c8b5609dd`, -> https://access.trlibrary.com/events/613/detail/6a04cbc9b396e88c8b5609dd (high)
-  - `/about/trustees/edward-okeefe`, 2,204 impr., -> /podcast/good-citizen/edward-okeefe (high)
-  - `/auth/613/members`, 23 impr., -> https://access.trlibrary.com/auth/613/members (high)
+  - `/about/trustees/edward-okeefe`, 2,001 impr., -> /podcast/good-citizen/edward-okeefe (high)
+  - `/auth/613/members`, 20 impr., -> https://access.trlibrary.com/auth/613/members (high)
   - `/events/613/detail/6a4a8cb76c7bf23066004d67`, -> https://access.trlibrary.com/events/613/detail/6a4a8cb76c7bf23066004d67 (high)
   - `/place/land/badlands`, -> /quiz/badlands (medium)
   - `/membership/613/join`, 78 impr., -> /membership (low)
@@ -106,14 +106,14 @@ House rules for any change:
 **4. Pages ranking well that people skip: rewrite title and description** (`search:low_ctr`, 9 items)
 - How: Edit the node (/node/NID/edit) > 'Customize meta tags'. Basic tags: Page title '<title> | [site:name]' (page part 60 characters or fewer) and Description (120-155 characters). Set Open Graph og:title/og:description and Twitter card title/description to match. Save with 'Save' (keeps the moderation state). If the save seems to do nothing, look for a validation error further down the form.
 - Done when: Click-through rate rises at the same position (change log before/after)
-  - `/tr/presidency/brownsville`, 131,764 impr.
-  - `/tr/presidency/roosevelt-corollary`, 125,653 impr.
-  - `/tr/presidency/panama-canal`, 67,390 impr.
-  - `/visit`, 38,499 impr.
-  - `/visit/hours`, 21,269 impr.
-  - `/tr/presidency/coal-strike`, 21,042 impr.
-  - `/tr/presidency/railroad-regulation`, 19,993 impr.
-  - `/programs`, 9,658 impr.
+  - `/tr/presidency/brownsville`, 137,430 impr.
+  - `/tr/presidency/roosevelt-corollary`, 117,876 impr.
+  - `/visit`, 38,020 impr.
+  - `/tr/presidency/panama-canal`, 63,631 impr.
+  - `/visit/hours`, 20,777 impr.
+  - `/tr/presidency/coal-strike`, 20,033 impr.
+  - `/tr/presidency/railroad-regulation`, 18,966 impr.
+  - `/programs`, 9,827 impr.
   - ...and 1 more in work_queue.json
 
 **5. Same topic on two pages (merge or differentiate)** (`links:duplicate_topics`, 20 items)
@@ -132,14 +132,14 @@ House rules for any change:
 **6. Add internal links where pages already mention each other** (`links:add`, 575 items)
 - How: Open the source page's Layout. Edit the text block that contains the context sentence and turn the [[bracketed]] words into a link to the target path (relative, e.g. /tr/tr-shot). Don't write new sentences just to hold a link. Save the block, then Save layout.
 - Done when: The link appears on the source page; the target's links-in count rises next week
-  - `/tr/timeline`, 47,685 impr., [[William Howard Taft]] -> /tr/people/william-howard-taft; [[River of Doubt]] -> /tr/post-presidency/river-of-doubt; [[Roosevelt family]] -> /tr/family
-  - `/visit/exhibits/main`, 5,349 impr., [[Booker T. Washington]] -> /tr/people/booker-t-washington; [[River of Doubt]] -> /tr/post-presidency/river-of-doubt; [[Roosevelt family]] -> /tr/family
-  - `/tr/presidency/white-house-family`, 2,143 impr., [[Edith Roosevelt]] -> /tr/rise-to-power/edith-roosevelt; [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[governor of New York]] -> /tr/rise-to-power/governor
-  - `/podcast/good-citizen/edward-okeefe`, 304 impr., [[executive power]] -> /tr/presidency/executive-power; [[Nobel Peace Prize]] -> /tr/presidency/nobel-peace-prize; [[Eleanor Roosevelt]] -> /tr/people/eleanor
-  - `/tr/thanksgiving`, 1,101 impr., [[River of Doubt]] -> /tr/post-presidency/river-of-doubt; [[Henry Cabot Lodge]] -> /tr/people/henry-cabot-lodge; [[Pine Knot]] -> /tr/homes-and-places/pine-knot
-  - `/tr/birthday`, 1,149 impr., [[Alice Hathaway Lee]] -> /tr/new-york-politics/alice-lee; [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[Governor of New York]] -> /tr/rise-to-power/governor
-  - `/tr/family/family-tree`, 48,036 impr., [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[Kermit Roosevelt]] -> /tr/people/kermit; [[Quentin Roosevelt]] -> /tr/people/quentin
-  - `/tr/thanksgiving-timeline`, 523 impr., [[River of Doubt]] -> /tr/post-presidency/river-of-doubt; [[Pine Knot]] -> /tr/homes-and-places/pine-knot; [[Alice Lee]] -> /tr/new-york-politics/alice-lee
+  - `/tr/timeline`, 47,806 impr., [[William Howard Taft]] -> /tr/people/william-howard-taft; [[River of Doubt]] -> /tr/post-presidency/river-of-doubt; [[Roosevelt family]] -> /tr/family
+  - `/visit/exhibits/main`, 5,297 impr., [[Booker T. Washington]] -> /tr/people/booker-t-washington; [[River of Doubt]] -> /tr/post-presidency/river-of-doubt; [[Roosevelt family]] -> /tr/family
+  - `/tr/presidency/white-house-family`, 2,115 impr., [[Edith Roosevelt]] -> /tr/rise-to-power/edith-roosevelt; [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[governor of New York]] -> /tr/rise-to-power/governor
+  - `/podcast/good-citizen/edward-okeefe`, 302 impr., [[executive power]] -> /tr/presidency/executive-power; [[Nobel Peace Prize]] -> /tr/presidency/nobel-peace-prize; [[Eleanor Roosevelt]] -> /tr/people/eleanor
+  - `/tr/thanksgiving`, 1,449 impr., [[River of Doubt]] -> /tr/post-presidency/river-of-doubt; [[Henry Cabot Lodge]] -> /tr/people/henry-cabot-lodge; [[Pine Knot]] -> /tr/homes-and-places/pine-knot
+  - `/tr/birthday`, 1,194 impr., [[Alice Hathaway Lee]] -> /tr/new-york-politics/alice-lee; [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[Governor of New York]] -> /tr/rise-to-power/governor
+  - `/tr/family/family-tree`, 52,048 impr., [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[Kermit Roosevelt]] -> /tr/people/kermit; [[Quentin Roosevelt]] -> /tr/people/quentin
+  - `/tr/thanksgiving-timeline`, 644 impr., [[River of Doubt]] -> /tr/post-presidency/river-of-doubt; [[Pine Knot]] -> /tr/homes-and-places/pine-knot; [[Alice Lee]] -> /tr/new-york-politics/alice-lee
   - ...and 259 more in work_queue.json
 
 **7. Pages nothing links to** (`links:orphans`, 42 items)
@@ -168,42 +168,42 @@ House rules for any change:
   - `Maah Daah Hey Trail Medora trailhead mountain biking hiking`, run by ChatGPT; we rank nowhere
   - ...and 27 more in work_queue.json
 
-**9. Strengthen pages ranking just off the top for searches people make** (`search:striking_distance`, 19 items)
+**9. Strengthen pages ranking just off the top for searches people make** (`search:striking_distance`, 18 items)
 - How: Open the page and make it the best answer to that exact search: use the search's words in the title or a heading, answer it plainly in the first paragraph, add the specifics people want (facts already on the site), and link to it from 2-3 related pages. Don't rewrite a page that already ranks in the top 3 for its main search.
 - Done when: Average position for the search improves over the next 4 weeks (change log before/after)
-  - `/tr/presidency/roosevelt-corollary`, 20,918 impr., "roosevelt corollary" #4.1, move up from #4 to about #3, upside ~2253 clicks/28d
-  - `/tr/presidency/roosevelt-corollary`, 2,442 impr., "roosevelt corollary definition" #4.6, move up from #5 to about #3, upside ~267 clicks/28d
-  - `/tr/rise-to-power/rough-riders/who-were-they`, 3,200 impr., "rough riders" #10.0, move up from #10 to about #5, upside ~189 clicks/28d
-  - `/tr/presidency/executive-actions/action`, 1,208 impr., "roosevelt reservation" #6.0, move up from #6 to about #3, upside ~131 clicks/28d
-  - `/tr/presidency/roosevelt-corollary`, 1,071 impr., "roosevelt corollary to the monroe doctrine" #4.3, move up from #4 to about #3, upside ~114 clicks/28d
-  - `/project/living-building-challenge`, 1,014 impr., "living building challenge" #6.1, move up from #6 to about #3, upside ~110 clicks/28d
-  - `/tr/people/quanah-parker`, 1,863 impr., "quanah parker" #10.4, move up from #10 to about #5, upside ~109 clicks/28d
-  - `/tr/presidency/roosevelt-corollary`, 903 impr., "the roosevelt corollary" #4.2, move up from #4 to about #3, upside ~94 clicks/28d
-  - ...and 11 more in work_queue.json
+  - `/tr/presidency/roosevelt-corollary`, 19,758 impr., "roosevelt corollary" #4.0, move up from #4 to about #3, upside ~2128 clicks/28d
+  - `/tr/presidency/roosevelt-corollary`, 2,268 impr., "roosevelt corollary definition" #4.8, move up from #5 to about #3, upside ~247 clicks/28d
+  - `/tr/rise-to-power/rough-riders/who-were-they`, 3,331 impr., "rough riders" #10.0, move up from #10 to about #5, upside ~197 clicks/28d
+  - `/tr/presidency/executive-actions/action`, 1,281 impr., "roosevelt reservation" #6.0, move up from #6 to about #3, upside ~139 clicks/28d
+  - `/tr/people/quanah-parker`, 2,083 impr., "quanah parker" #10.5, move up from #10 to about #5, upside ~122 clicks/28d
+  - `/project/living-building-challenge`, 985 impr., "living building challenge" #6.1, move up from #6 to about #3, upside ~106 clicks/28d
+  - `/tr/presidency/roosevelt-corollary`, 983 impr., "roosevelt corollary to the monroe doctrine" #4.4, move up from #4 to about #3, upside ~104 clicks/28d
+  - `/tr/people/quanah-parker`, 847 impr., "quanah" #5.6, move up from #6 to about #3, upside ~92 clicks/28d
+  - ...and 10 more in work_queue.json
 
 **10. No H1 heading** (`audit:h1_missing`, 29 pages)
 - How: Open the page's Layout (/node/NID/layout). Make sure the top section shows the page title block (Content fields > Title), which renders as the H1; or change the first heading in the top text block to Heading 1. Save layout.
 - Done when: Exactly one H1
-  - `/tr/presidency/executive-actions/action`, 20,616 impr., no H1
-  - `/tr/presidency/executive-actions/story`, 7,682 impr., no H1
-  - `/grand-opening/photos/july4`, 744 impr., no H1
-  - `/visit/maps/campus`, 557 impr., no H1
-  - `/research/family-tree`, 506 impr., no H1
-  - `/membership/neighbor`, 98 impr., no H1
-  - `/visit/planner`, 83 impr., no H1
+  - `/tr/presidency/executive-actions/action`, 22,443 impr., no H1
+  - `/tr/presidency/executive-actions/story`, 8,057 impr., no H1
+  - `/grand-opening/photos/july4`, 728 impr., no H1
+  - `/visit/maps/campus`, 547 impr., no H1
+  - `/research/family-tree`, 533 impr., no H1
+  - `/membership/neighbor`, 104 impr., no H1
   - `/private-events/spaces`, 65 impr., no H1
+  - `/newsletter`, 48 impr., no H1
   - ...and 21 more in work_queue.json
 
 **12. Same title as another page** (`audit:title_duplicate`, 32 pages)
 - How: Edit the node (/node/NID/edit) > 'Customize meta tags'. Basic tags: Page title '<title> | [site:name]' (page part 60 characters or fewer) and Description (120-155 characters). Set Open Graph og:title/og:description and Twitter card title/description to match. Save with 'Save' (keeps the moderation state). If the save seems to do nothing, look for a validation error further down the form.
 - Done when: No other page has the same title
-  - `/visit/exhibits/kennerly`, 10,807 impr., HELD (recently changed), title "In the Room: David Hume Kennerly Photo Exhibition" (49 chars), same as /calendar/special-event/gallery-david-hume-kennerly, /calendar/special-event/artist-talk-room-david-hume-kennerly, /calendar/special-event/artist-panel-kennerly-balkowitsch-and-ziemendorf
-  - `/events/teddycon`, 505 impr., HELD (recently changed), title "Theodore Roosevelt Convention (#TeddyCon)" (41 chars), same as /event/24
-  - `/project/native-plant-project`, 493 impr., HELD (recently changed), title "Native Plant Project" (20 chars), same as /video/view/1SqdaUrbU7U
-  - `/visit/accessibility`, 194 impr., title "Accessibility" (13 chars), same as /visit/faq/accessibility
-  - `/alexander-hamilton-speaks`, 138 impr., title "Alexander Hamilton Speaks" (25 chars), same as /hamilton-speaks-the-study
-  - `/press/clips`, 102 impr., title "In the News" (11 chars), same as /video/in-the-news
-  - `/node/246`, 99 impr., title "Book Talk: Candice Millard's The River of Doubt" (47 chars), same as /video/view/dRIXs_adw7U
+  - `/visit/exhibits/kennerly`, 11,079 impr., HELD (recently changed), title "In the Room: David Hume Kennerly Photo Exhibition" (49 chars), same as /calendar/special-event/gallery-david-hume-kennerly, /calendar/special-event/artist-talk-room-david-hume-kennerly, /calendar/special-event/artist-panel-kennerly-balkowitsch-and-ziemendorf
+  - `/events/teddycon`, 503 impr., HELD (recently changed), title "Theodore Roosevelt Convention (#TeddyCon)" (41 chars), same as /event/24
+  - `/project/native-plant-project`, 461 impr., HELD (recently changed), title "Native Plant Project" (20 chars), same as /video/view/1SqdaUrbU7U
+  - `/visit/accessibility`, 198 impr., title "Accessibility" (13 chars), same as /visit/faq/accessibility
+  - `/alexander-hamilton-speaks`, 133 impr., title "Alexander Hamilton Speaks" (25 chars), same as /hamilton-speaks-the-study
+  - `/press/clips`, 103 impr., title "In the News" (11 chars), same as /video/in-the-news
+  - `/node/246`, 102 impr., title "Book Talk: Candice Millard's The River of Doubt" (47 chars), same as /video/view/dRIXs_adw7U
   - `/gwti-250`, 59 impr., title "From Precedent to Power: Teaching Executive Authority Through George Washington and Theodore Roosevelt" (102 chars), same as /calendar/special-event/precedent-power-teaching-executive-authority-through-george-washington-and
   - ...and 24 more in work_queue.json
 
@@ -216,14 +216,14 @@ House rules for any change:
 **15. Missing Open Graph tags** (`audit:og_missing`, 10 pages)
 - How: Edit the node (/node/NID/edit) > 'Customize meta tags'. Basic tags: Page title '<title> | [site:name]' (page part 60 characters or fewer) and Description (120-155 characters). Set Open Graph og:title/og:description and Twitter card title/description to match. Save with 'Save' (keeps the moderation state). If the save seems to do nothing, look for a validation error further down the form.
 - Done when: og:title and og:description are present
-  - `/visit/teddy-trail`, 808 impr., HELD (recently changed)
-  - `/birthdaycard`, 35 impr.
+  - `/visit/teddy-trail`, 807 impr., HELD (recently changed)
+  - `/birthdaycard`, 32 impr.
   - `/rsvp/midwinter`, 32 impr.
-  - `/quiz/who-was-tr`, 21 impr.
+  - `/quiz/who-was-tr`, 23 impr.
   - `/project/how-the-library-works`, 12 impr.
-  - `/quiz/the-boardwalk`, 7 impr.
-  - `/quiz/native-plant-project`, 3 impr.
-  - `/quiz/badlands-family`, 2 impr.
+  - `/quiz/the-boardwalk`, 8 impr.
+  - `/quiz/badlands-family`, 3 impr.
+  - `/quiz/badlands-wildlife-family`, 3 impr.
   - ...and 2 more in work_queue.json
 
 **17. The live llms.txt has drifted from the site: 19 pages to add** (`schema:sitewide:llms_drift`, 1 items)
@@ -246,28 +246,28 @@ House rules for any change:
 ### Page jobs: everything to fix on one page, busiest pages first
 | Page | Impr. | Fixes | Links to add | Markup |  |
 |---|---|---|---|---|---|
-| /tr/tr-mount-rushmore | 197653 | – | [[executive power]] -> /tr/presidency/executive-power | – | held |
-| /podcast/good-citizen/senator-chris-murphy | 163909 | deep_page, heading_skip, meta_duplicate | – | – |  |
-| /tr/family/fdr-connection | 85810 | – | [[Assistant Secretary of the Navy]] -> /tr/rise-to-power/assistant-navy-secretary | – | held |
-| / | 60570 | title_too_long, heading_skip | [[Elkhorn Ranch]] -> /tr/badlands/elkhorn-ranch | – |  |
-| /tr/presidency/bully-pulpit | 54502 | – | [[Doris Kearns Goodwin]] -> /about/trustees/doris-kearns-goodwin | – | held |
-| /tr/presidency-timeline | 48764 | heading_skip | [[Nobel Peace Prize]] -> /tr/presidency/nobel-peace-prize | – | held |
-| /tr/family/family-tree | 48036 | – | [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[Kermit Roosevelt]] -> /tr/people/kermit; [[Quentin Roosevelt]] -> /tr/people/quentin | – | held |
-| /tr/timeline | 47685 | heading_skip | [[William Howard Taft]] -> /tr/people/william-howard-taft; [[River of Doubt]] -> /tr/post-presidency/river-of-doubt; [[Roosevelt family]] -> /tr/family | – | held |
-| /tr/pre-presidency-political-accomplishments | 40991 | – | [[Naval War of 1812]] -> /tr/new-york-politics/naval-war-of-1812 | – | held |
-| /tr/tr-importance | 39526 | – | [[Leonard Wood]] -> /tr/people/leonard-wood; [[national forests]] -> /tr/presidency/conservation/national-forests; [[Theodore Roosevelt National Park]] -> /tr/homes-and-places/tr-national-park | – | held |
-| /bullet-speech | 38555 | deep_page, h1_multiple | – | – | held |
-| /visit | 38501 | – | [[Badlands landscape]] -> /tr/badlands/landscape; [[Medora, North Dakota]] -> /tr/badlands/medora | – |  |
-| /tr/complex-legacy/imperialism | 32655 | – | [[Assistant Secretary of the Navy]] -> /tr/rise-to-power/assistant-navy-secretary; [[Rough Riders]] -> /tr/rise-to-power/san-juan-hill | – | held |
-| /podcast/good-citizen/karl-rove-historic-redemption-hard-work-politics-and-essential-nature | 31187 | deep_page, heading_skip | – | – | held |
-| /visit/directions | 28927 | – | [[Little Missouri River]] -> /visit/little-missouri-river | – | held |
+| /tr/tr-mount-rushmore | 200611 | – | [[executive power]] -> /tr/presidency/executive-power | – | held |
+| /podcast/good-citizen/senator-chris-murphy | 150974 | deep_page, heading_skip, meta_duplicate | – | – |  |
+| /tr/family/fdr-connection | 84999 | – | [[Assistant Secretary of the Navy]] -> /tr/rise-to-power/assistant-navy-secretary | – | held |
+| / | 58142 | title_too_long, heading_skip | [[Elkhorn Ranch]] -> /tr/badlands/elkhorn-ranch | – |  |
+| /tr/presidency/bully-pulpit | 53132 | – | [[Doris Kearns Goodwin]] -> /about/trustees/doris-kearns-goodwin | – | held |
+| /tr/family/family-tree | 52048 | – | [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[Kermit Roosevelt]] -> /tr/people/kermit; [[Quentin Roosevelt]] -> /tr/people/quentin | – | held |
+| /tr/presidency-timeline | 47841 | heading_skip | [[Nobel Peace Prize]] -> /tr/presidency/nobel-peace-prize | – | held |
+| /tr/timeline | 47806 | heading_skip | [[William Howard Taft]] -> /tr/people/william-howard-taft; [[River of Doubt]] -> /tr/post-presidency/river-of-doubt; [[Roosevelt family]] -> /tr/family | – | held |
+| /tr/tr-importance | 38969 | – | [[Leonard Wood]] -> /tr/people/leonard-wood; [[national forests]] -> /tr/presidency/conservation/national-forests; [[Theodore Roosevelt National Park]] -> /tr/homes-and-places/tr-national-park | – | held |
+| /tr/pre-presidency-political-accomplishments | 38931 | – | [[Naval War of 1812]] -> /tr/new-york-politics/naval-war-of-1812 | – | held |
+| /bullet-speech | 38336 | deep_page, h1_multiple | – | – | held |
+| /visit | 38022 | – | [[Badlands landscape]] -> /tr/badlands/landscape; [[Medora, North Dakota]] -> /tr/badlands/medora | – |  |
+| /tr/complex-legacy/imperialism | 31187 | – | [[Assistant Secretary of the Navy]] -> /tr/rise-to-power/assistant-navy-secretary; [[Rough Riders]] -> /tr/rise-to-power/san-juan-hill | – | held |
+| /podcast/good-citizen/karl-rove-historic-redemption-hard-work-politics-and-essential-nature | 30938 | deep_page, heading_skip | – | – | held |
+| /visit/directions | 28381 | – | [[Little Missouri River]] -> /visit/little-missouri-river | – | held |
 
 ### Waiting on FiveJars or blocked (already ticketed; check whether they've landed, don't re-ask)
 - Sitewide markup doesn't link to the Library's Wikipedia entry (`schema:sitewide:sameas`): blocked, the per-page sameAs field is capped at 255 characters; FiveJars asked to raise it. Wikidata is in place; Wikipedia and Bluesky go back in once it's raised
 - No admission information in the markup (`schema:sitewide:admission`)
 - Good Citizen episodes: add PodcastEpisode markup (template, all pages at once) (`schema:podcast_episode`)
-- Video pages: add VideoObject markup (template, all pages at once) (`schema:videos`)
 - Trip itineraries: add TouristTrip markup (template, all pages at once) (`schema:itineraries`)
+- Video pages: add VideoObject markup (template, all pages at once) (`schema:videos`)
 - Good Citizen podcast page: add PodcastSeries markup (template, all pages at once) (`schema:podcast_series`)
 - Video playlists: add ItemList / VideoObject markup (template, all pages at once) (`schema:video_playlists`)
 - 273 pages have dates without a colon in the time zone (`schema:sitewide:date_format`)
@@ -282,78 +282,78 @@ House rules for any change:
 |---|---|---|---|
 | audit | ok | 2026-11-23T12:38:39+00:00 | Crawled 1149 pages, health 95/100 |
 | ranks | ok | 2026-11-23T12:44:16+00:00 | 45 keywords checked |
-| opportunities | ok | 2026-11-28T13:22:51+00:00 | 19 striking-distance queries, 9 low-CTR pages; 142 recently changed pages held back |
-| gsc | ok | 2026-11-28T13:22:51+00:00 | 23359 queries, 2780 pages (2026-10-29 to 2026-11-25); 270 changed pages tracked |
+| opportunities | ok | 2026-11-29T13:22:48+00:00 | 18 striking-distance queries, 9 low-CTR pages; 142 recently changed pages held back |
+| gsc | ok | 2026-11-29T13:22:48+00:00 | 23613 queries, 2745 pages (2026-10-30 to 2026-11-26); 270 changed pages tracked |
 | ai_visibility | error | 2026-11-23T12:52:20+00:00 | 46 answers from ChatGPT, Gemini, Perplexity; 23 failed: Perplexity 403: {"error":{"message":"The Agent API requires paid credits. Sign-up credits and Perplexity Pro or Max subscriptions do not count. Add cr |
 | tips | ok | 2026-11-23T13:12:39+00:00 | Gemini wrote tips for 8 pages |
-| digest | ok | 2026-11-27T13:23:04+00:00 | llms.txt, digest.md and digest.json rebuilt |
-| checkout | ok | 2026-11-28T13:23:04+00:00 | Checkout completion n/a; steps not tracked: view_item, add_to_cart, begin_checkout, add_payment_info |
+| digest | ok | 2026-11-28T13:23:05+00:00 | llms.txt, digest.md and digest.json rebuilt |
+| checkout | ok | 2026-11-29T13:23:00+00:00 | Checkout completion n/a; steps not tracked: view_item, add_to_cart, begin_checkout, add_payment_info |
 | curate | ok | 2026-11-23T12:38:58+00:00 | 25 discovered keywords and 8 discovered questions tracked; 5 changes today |
 | ux | ok | 2026-11-23T13:06:11+00:00 | 82 pages; PageSpeed on 80; AI task check by gemini (gemini-3.8-flash); GA4 on; Clarity off; 2 errors, e.g. PageSpeed /visit/maps: PageSpeed 500: {   "error": {     "code": 500,     "message": "Lighthouse returned error: PAGE_HUNG. Lighthouse was unable to reliably load the URL you requeste |
 | links | ok | 2026-11-23T13:07:42+00:00 | 1184 pages crawled; 8 broken internal links (redirects proposed); 682 suggested links; 42 orphan pages; 27 related pairs without links |
 | schema | ok | 2026-11-23T13:09:00+00:00 | 352/900 content pages have their own markup; 9 sitewide issues |
-| indexnow | skipped | 2026-11-28T13:23:04+00:00 | No IndexNow key yet: see the work queue task 'Turn on IndexNow'. |
+| indexnow | skipped | 2026-11-29T13:23:00+00:00 | No IndexNow key yet: see the work queue task 'Turn on IndexNow'. |
 
 ## Google Search (Search Console)
-2026-10-29 to 2026-11-25 vs the prior 28 days: **37,432 clicks** (prior 45,108), 2,863,477 impressions (prior 2,458,401), CTR 1.3% (prior 1.8%), average position 5.8 (prior 5.9). Branded clicks 7582, non-branded 10364, search term hidden by Google 19486.
+2026-10-30 to 2026-11-26 vs the prior 28 days: **36,664 clicks** (prior 44,988), 2,810,074 impressions (prior 2,495,562), CTR 1.3% (prior 1.8%), average position 5.8 (prior 5.8). Branded clicks 7515, non-branded 10178, search term hidden by Google 18971.
 
 ### Top non-branded searches (people who didn't search our name)
 | Search | Clicks | Impr. | Pos. |
 |---|---|---|---|
-| brownsville affair | 1 | 128685 | 3.5 |
-| chris murphy | 17 | 78982 | 12 |
-| square deal | 145 | 37769 | 3.3 |
-| roosevelt family | 12 | 28875 | 3.6 |
-| senator chris murphy | 15 | 26263 | 12.9 |
-| karl rove | 55 | 25241 | 8.1 |
-| bully pulpit | 47 | 22039 | 3.4 |
-| mount rushmore | 10 | 21961 | 11.6 |
-| bill kristol | 6 | 21101 | 11.8 |
-| roosevelt corollary | 48 | 20919 | 4.1 |
-| jacob riis | 160 | 19106 | 8.3 |
-| chris murphy senator | 10 | 19076 | 12.6 |
-| theodore roosevelt | 43 | 18473 | 4.3 |
-| the man in the arena | 283 | 12510 | 5.4 |
-| man in the arena | 95 | 11486 | 7.1 |
-| mt rushmore | 2 | 11344 | 11.2 |
-| alice roosevelt | 64 | 11003 | 6.9 |
-| mount rushmore presidents | 31 | 10652 | 4.1 |
-| kermit roosevelt | 14 | 9976 | 7.5 |
-| sen chris murphy | 6 | 8999 | 10.6 |
-| bull moose party | 54 | 8544 | 3.2 |
-| who is on mount rushmore | 12 | 7888 | 6.9 |
-| senator murphy | 5 | 7701 | 12.4 |
-| sagamore hill | 0 | 7194 | 8.7 |
-| roosevelt river | 2 | 7034 | 9.1 |
+| brownsville affair | 2 | 134426 | 3.4 |
+| chris murphy | 17 | 70983 | 11.9 |
+| square deal | 143 | 35669 | 3.2 |
+| roosevelt family | 12 | 33156 | 3.7 |
+| senator chris murphy | 15 | 25104 | 12.9 |
+| karl rove | 55 | 25059 | 8 |
+| mount rushmore | 11 | 23614 | 11.6 |
+| bully pulpit | 46 | 21744 | 3.5 |
+| bill kristol | 7 | 21499 | 11.9 |
+| roosevelt corollary | 46 | 19759 | 4 |
+| theodore roosevelt | 46 | 18978 | 4.3 |
+| chris murphy senator | 10 | 18931 | 12.6 |
+| jacob riis | 157 | 18126 | 8.2 |
+| mt rushmore | 4 | 12749 | 11.3 |
+| the man in the arena | 290 | 12503 | 5.4 |
+| man in the arena | 97 | 11490 | 7.1 |
+| alice roosevelt | 63 | 10976 | 6.9 |
+| mount rushmore presidents | 31 | 10547 | 4.1 |
+| kermit roosevelt | 13 | 9686 | 7.4 |
+| bull moose party | 51 | 8355 | 3.2 |
+| sagamore hill | 0 | 8135 | 8.6 |
+| sen chris murphy | 6 | 8097 | 10.6 |
+| who is on mount rushmore | 13 | 7900 | 6.9 |
+| roosevelt river | 2 | 7899 | 9.2 |
+| senator murphy | 5 | 7097 | 12.3 |
 
 ### Top pages
 | Page | Clicks | Prior | Impr. | Pos. |
 |---|---|---|---|---|
-| / | 4993 | 8939 | 51918 | 6.1 |
-| /tickets?utm_source=gbp&utm_medium=organic | 2860 | 1166 | 23235 | 3.8 |
-| /tr/family/fdr-connection | 1828 | 1539 | 85810 | 3 |
-| /tr/speeches/man-in-the-arena | 1647 | 525 | 54337 | 5.2 |
-| /tr/presidency/square-deal | 1447 | 475 | 110109 | 3.1 |
-| /tickets | 1375 | 4097 | 36190 | 3.1 |
-| /tr/presidency/trust-busting | 1088 | 957 | 69369 | 3.3 |
-| /?utm_source=gbp&utm_medium=organic | 775 | 5882 | 6417 | 4.2 |
-| /visit | 712 | 1587 | 38499 | 2.9 |
-| /bullet-speech | 593 | 681 | 38554 | 3.6 |
-| /tr/people/jacob-riis | 563 | 415 | 64871 | 5.9 |
-| /tr/presidency/ten-facts | 522 | 409 | 13457 | 3.8 |
-| /tr/presidency/food-and-drug | 497 | 113 | 48957 | 4.9 |
-| /tr/quotes | 475 | 624 | 18607 | 4 |
-| /tr/presidency/panama-canal | 451 | 248 | 67390 | 4.7 |
-| /tr/tr-mount-rushmore | 438 | 476 | 197653 | 6.8 |
-| /tr/family/family-tree | 391 | 412 | 48036 | 4.9 |
-| /tr/tr-importance | 390 | 376 | 39523 | 4.8 |
-| /tr/presidency/roosevelt-corollary | 372 | 212 | 125653 | 4.2 |
-| /tr/fake-quotes | 352 | 319 | 14159 | 6.1 |
-| /tr/rise-to-power/san-juan-hill | 334 | 411 | 30203 | 3.6 |
-| /tr/presidency-timeline | 325 | 316 | 48764 | 4.5 |
-| /tr/complex-legacy/imperialism | 324 | 202 | 32655 | 5.3 |
-| /tr/pre-presidency-political-accomplishments | 312 | 632 | 40991 | 5.7 |
-| /tr/presidency/bully-pulpit | 290 | 142 | 54502 | 3.6 |
+| / | 4876 | 8872 | 50807 | 6 |
+| /tickets?utm_source=gbp&utm_medium=organic | 3034 | 838 | 24315 | 3.7 |
+| /tr/family/fdr-connection | 1820 | 1586 | 84999 | 3 |
+| /tr/speeches/man-in-the-arena | 1647 | 569 | 54031 | 5.2 |
+| /tr/presidency/square-deal | 1440 | 469 | 107516 | 3.1 |
+| /tickets | 1363 | 3945 | 35742 | 3.1 |
+| /tr/presidency/trust-busting | 1035 | 979 | 65918 | 3.3 |
+| /visit | 696 | 1553 | 38020 | 2.9 |
+| /?utm_source=gbp&utm_medium=organic | 602 | 6055 | 5128 | 4.1 |
+| /bullet-speech | 590 | 682 | 38335 | 3.6 |
+| /tr/people/jacob-riis | 547 | 425 | 60859 | 5.9 |
+| /tr/presidency/ten-facts | 505 | 415 | 12935 | 3.8 |
+| /tr/presidency/food-and-drug | 469 | 140 | 45487 | 4.9 |
+| /tr/quotes | 462 | 634 | 18241 | 4 |
+| /tr/tr-mount-rushmore | 444 | 458 | 200611 | 6.9 |
+| /tr/presidency/panama-canal | 431 | 267 | 63631 | 4.7 |
+| /tr/family/family-tree | 389 | 411 | 52048 | 4.9 |
+| /tr/tr-importance | 379 | 367 | 38966 | 4.9 |
+| /tr/presidency/roosevelt-corollary | 346 | 233 | 117876 | 4.2 |
+| /tr/fake-quotes | 341 | 328 | 14004 | 6.2 |
+| /tr/rise-to-power/san-juan-hill | 314 | 411 | 28980 | 3.7 |
+| /tr/presidency-timeline | 313 | 310 | 47841 | 4.5 |
+| /tr/complex-legacy/imperialism | 312 | 211 | 31187 | 5.3 |
+| /tr/pre-presidency-political-accomplishments | 296 | 623 | 38931 | 5.7 |
+| /tr/presidency/bully-pulpit | 280 | 146 | 53132 | 3.6 |
 
 ## Opportunities (ranked)
 _Upside is sized against a realistic next step (a few places up, not #1), minus the clicks the page already gets, using a rough industry click-through curve; overlapping searches for one page aren't added twice. Use it to rank opportunities, never as a forecast, and say how the gain would happen: a new ranking, a higher position, or more clicks at the same position._
@@ -361,85 +361,84 @@ _Upside is sized against a realistic next step (a few places up, not #1), minus 
 ### Striking distance: ranking 4-20 with demand; strengthen the page for the exact search
 | Search | Page | Pos. | Impr. | How | Upside |
 |---|---|---|---|---|---|
-| roosevelt corollary | /tr/presidency/roosevelt-corollary | 4.1 | 20918 | move up from #4 to about #3 | 2253 |
-| roosevelt corollary definition | /tr/presidency/roosevelt-corollary | 4.6 | 2442 | move up from #5 to about #3 | 267 |
-| rough riders | /tr/rise-to-power/rough-riders/who-were-they | 10 | 3200 | move up from #10 to about #5 | 189 |
-| roosevelt reservation | /tr/presidency/executive-actions/action?id=proc-758 | 6 | 1208 | move up from #6 to about #3 | 131 |
-| roosevelt corollary to the monroe doctrine | /tr/presidency/roosevelt-corollary | 4.3 | 1071 | move up from #4 to about #3 | 114 |
-| living building challenge | /project/living-building-challenge | 6.1 | 1014 | move up from #6 to about #3 | 110 |
-| quanah parker | /tr/people/quanah-parker | 10.4 | 1863 | move up from #10 to about #5 | 109 |
-| the roosevelt corollary | /tr/presidency/roosevelt-corollary | 4.2 | 903 | move up from #4 to about #3 | 94 |
-| quanah | /tr/people/quanah-parker | 5.5 | 824 | move up from #6 to about #3 | 90 |
-| muckrakers | /quiz/muckrakers | 10.4 | 1178 | move up from #10 to about #5 | 65 |
-| in the room kennerly | /calendar/daily-activity/room-sixty-years-front-lines-history | 5.9 | 632 | move up from #6 to about #3 | 65 |
-| define roosevelt corollary | /tr/presidency/roosevelt-corollary | 4.2 | 588 | move up from #4 to about #3 | 65 |
-| in the room book david kennerly | /calendar/daily-activity/room-sixty-years-front-lines-history | 5.1 | 601 | move up from #5 to about #3 | 63 |
-| who were the rough riders | /tr/rise-to-power/rough-riders/who-were-they | 4.3 | 495 | move up from #4 to about #3 | 52 |
-| why was the panama canal built | /tr/presidency/panama-canal | 8.1 | 877 | move up from #8 to about #5 | 51 |
+| roosevelt corollary | /tr/presidency/roosevelt-corollary | 4 | 19758 | move up from #4 to about #3 | 2128 |
+| roosevelt corollary definition | /tr/presidency/roosevelt-corollary | 4.8 | 2268 | move up from #5 to about #3 | 247 |
+| rough riders | /tr/rise-to-power/rough-riders/who-were-they | 10 | 3331 | move up from #10 to about #5 | 197 |
+| roosevelt reservation | /tr/presidency/executive-actions/action?id=proc-758 | 6 | 1281 | move up from #6 to about #3 | 139 |
+| quanah parker | /tr/people/quanah-parker | 10.5 | 2083 | move up from #10 to about #5 | 122 |
+| living building challenge | /project/living-building-challenge | 6.1 | 985 | move up from #6 to about #3 | 106 |
+| roosevelt corollary to the monroe doctrine | /tr/presidency/roosevelt-corollary | 4.4 | 983 | move up from #4 to about #3 | 104 |
+| quanah | /tr/people/quanah-parker | 5.6 | 847 | move up from #6 to about #3 | 92 |
+| the roosevelt corollary | /tr/presidency/roosevelt-corollary | 4.1 | 854 | move up from #4 to about #3 | 89 |
+| in the room kennerly | /calendar/daily-activity/room-sixty-years-front-lines-history | 5.9 | 665 | move up from #6 to about #3 | 68 |
+| in the room book david kennerly | /calendar/daily-activity/room-sixty-years-front-lines-history | 5.1 | 610 | move up from #5 to about #3 | 64 |
+| muckrakers | /quiz/muckrakers | 10.5 | 1132 | move up from #10 to about #5 | 62 |
+| define roosevelt corollary | /tr/presidency/roosevelt-corollary | 4.4 | 529 | move up from #4 to about #3 | 58 |
+| john palfrey | /about/trustees/john-palfrey | 9.6 | 864 | move up from #10 to about #5 | 51 |
+| who were the rough riders | /tr/rise-to-power/rough-riders/who-were-they | 4.2 | 476 | move up from #4 to about #3 | 51 |
 
 ### Ranking well but skipped: rewrite title/meta description
 | Page | Pos. | CTR | Typical | Upside |
 |---|---|---|---|---|
-| /tr/presidency/brownsville | 3.5 | 0.1% | 8.0% | 10475 |
-| /tr/presidency/roosevelt-corollary | 4.2 | 0.3% | 8.0% | 9675 |
-| /tr/presidency/panama-canal | 4.7 | 0.7% | 6.0% | 3592 |
-| /visit | 2.9 | 1.8% | 11.0% | 3523 |
-| /visit/hours | 2.2 | 1.2% | 16.0% | 3141 |
-| /tr/presidency/coal-strike | 3 | 1.1% | 11.0% | 2075 |
-| /tr/presidency/railroad-regulation | 3.6 | 0.7% | 8.0% | 1461 |
-| /programs | 3.6 | 0.1% | 8.0% | 765 |
-| /tr/rise-to-power/rough-riders | 6.5 | 0.4% | 4.5% | 652 |
+| /tr/presidency/brownsville | 3.4 | 0.1% | 11.0% | 15049 |
+| /tr/presidency/roosevelt-corollary | 4.2 | 0.3% | 8.0% | 9088 |
+| /visit | 2.9 | 1.8% | 11.0% | 3486 |
+| /tr/presidency/panama-canal | 4.7 | 0.7% | 6.0% | 3385 |
+| /visit/hours | 2.2 | 1.3% | 16.0% | 3054 |
+| /tr/presidency/coal-strike | 3 | 1.2% | 11.0% | 1967 |
+| /tr/presidency/railroad-regulation | 3.7 | 0.7% | 8.0% | 1381 |
+| /programs | 3.6 | 0.1% | 8.0% | 778 |
+| /tr/rise-to-power/rough-riders | 6.5 | 0.4% | 4.5% | 618 |
 
 ### Search words missing from the ranking page's title
 | Search | Page | Current title | Missing | Impr. |
 |---|---|---|---|---|
-| roosevelt reservation | /tr/presidency/executive-actions/action?id=proc-758 | Executive Action / Theodore Roosevelt Presidential Library | reservation | 1208 |
-| why was the panama canal built | /tr/presidency/panama-canal | Theodore Roosevelt and the Panama Canal, 1903–1914 / Theodore Roosevelt Presidential Library | was, built | 877 |
-| teddy roosevelt museum | / | Theodore Roosevelt Presidential Library / Medora, North Dakota | teddy, museum | 688 |
-| in the room kennerly | /calendar/daily-activity/room-sixty-years-front-lines-history | In the Room: Sixty Years on the Front Lines of History / Theodore Roosevelt Presidential Library | kennerly | 632 |
-| in the room book david kennerly | /calendar/daily-activity/room-sixty-years-front-lines-history | In the Room: Sixty Years on the Front Lines of History / Theodore Roosevelt Presidential Library | book, david, kennerly | 601 |
-| david hume kennerly book | /calendar/daily-activity/room-sixty-years-front-lines-history | In the Room: Sixty Years on the Front Lines of History / Theodore Roosevelt Presidential Library | david, hume, kennerly, book | 449 |
-| what message did the roosevelt corollary send to the rest of the world? the us had the most powerful navy in the world. the us was in charge of the western hemisphere. the us did not want to be involved in other countries’ affairs. the us had the strongest economy in the world. | /tr/presidency/roosevelt-corollary | Roosevelt Corollary to the Monroe Doctrine, Explained / Theodore Roosevelt Presidential Library | message, did, send, rest, world, us, had, most, powerful, navy, world, us, was, charge, western, hemisphere, us, did, not, want, involved, other, countries, affairs, us, had, strongest, economy, world | 380 |
-| trpl | / | Theodore Roosevelt Presidential Library / Medora, North Dakota | trpl | 378 |
-| roosevelt corollary simple definition | /tr/presidency/roosevelt-corollary | Roosevelt Corollary to the Monroe Doctrine, Explained / Theodore Roosevelt Presidential Library | simple, definition | 306 |
+| roosevelt reservation | /tr/presidency/executive-actions/action?id=proc-758 | Executive Action / Theodore Roosevelt Presidential Library | reservation | 1281 |
+| why was the panama canal built | /tr/presidency/panama-canal | Theodore Roosevelt and the Panama Canal, 1903–1914 / Theodore Roosevelt Presidential Library | was, built | 823 |
+| teddy roosevelt museum | / | Theodore Roosevelt Presidential Library / Medora, North Dakota | teddy, museum | 681 |
+| in the room kennerly | /calendar/daily-activity/room-sixty-years-front-lines-history | In the Room: Sixty Years on the Front Lines of History / Theodore Roosevelt Presidential Library | kennerly | 665 |
+| in the room book david kennerly | /calendar/daily-activity/room-sixty-years-front-lines-history | In the Room: Sixty Years on the Front Lines of History / Theodore Roosevelt Presidential Library | book, david, kennerly | 610 |
+| david hume kennerly book | /calendar/daily-activity/room-sixty-years-front-lines-history | In the Room: Sixty Years on the Front Lines of History / Theodore Roosevelt Presidential Library | david, hume, kennerly, book | 463 |
+| trpl | / | Theodore Roosevelt Presidential Library / Medora, North Dakota | trpl | 374 |
+| what message did the roosevelt corollary send to the rest of the world? the us had the most powerful navy in the world. the us was in charge of the western hemisphere. the us did not want to be involved in other countries’ affairs. the us had the strongest economy in the world. | /tr/presidency/roosevelt-corollary | Roosevelt Corollary to the Monroe Doctrine, Explained / Theodore Roosevelt Presidential Library | message, did, send, rest, world, us, had, most, powerful, navy, world, us, was, charge, western, hemisphere, us, did, not, want, involved, other, countries, affairs, us, had, strongest, economy, world | 366 |
 
 ### Losing clicks vs prior 28 days (check seasonality first)
 | Type | Search/page | Clicks | Prior | Change |
 |---|---|---|---|---|
-| page | /?utm_source=gbp&utm_medium=organic | 775 | 5882 | -86.8% |
-| page | / | 4993 | 8939 | -44.1% |
-| query | theodore roosevelt presidential library | 2766 | 6181 | -55.2% |
-| page | /tickets | 1375 | 4097 | -66.4% |
-| query | teddy roosevelt presidential library | 932 | 2140 | -56.4% |
-| query | teddy roosevelt library | 1017 | 1930 | -47.3% |
-| page | /tr/square-deal | 65 | 975 | -93.3% |
-| page | /visit | 712 | 1587 | -55.1% |
-| query | theodore roosevelt library | 607 | 1173 | -48.3% |
-| page | /visit/directions | 215 | 665 | -67.7% |
-| page | /tr/pre-presidency-political-accomplishments | 312 | 632 | -50.6% |
-| page | /visit/hours | 261 | 555 | -53.0% |
-| query | roosevelt presidential library | 147 | 357 | -58.8% |
-| query | roosevelt library north dakota | 128 | 308 | -58.4% |
-| query | roosevelt library | 117 | 286 | -59.1% |
+| page | /?utm_source=gbp&utm_medium=organic | 602 | 6055 | -90.1% |
+| page | / | 4876 | 8872 | -45.0% |
+| query | theodore roosevelt presidential library | 2759 | 6035 | -54.3% |
+| page | /tickets | 1363 | 3945 | -65.4% |
+| query | teddy roosevelt presidential library | 926 | 2078 | -55.4% |
+| page | /tr/square-deal | 24 | 967 | -97.5% |
+| query | teddy roosevelt library | 1002 | 1910 | -47.5% |
+| page | /visit | 696 | 1553 | -55.2% |
+| query | theodore roosevelt library | 595 | 1161 | -48.8% |
+| page | /visit/directions | 208 | 660 | -68.5% |
+| page | /tr/pre-presidency-political-accomplishments | 296 | 623 | -52.5% |
+| page | /visit/hours | 270 | 538 | -49.8% |
+| query | roosevelt presidential library | 152 | 347 | -56.2% |
+| query | roosevelt library north dakota | 128 | 298 | -57.0% |
+| query | roosevelt library | 112 | 276 | -59.4% |
 
 ### Our pages competing for the same search
 | Search | Impr. | Pages |
 |---|---|---|
-| roosevelt family | 39660 | /tr/family/family-tree (pos 3.9), /tr/family (pos 7.3) |
-| kermit roosevelt | 11043 | /podcast/good-citizen/kermit-roosevelt-iii (pos 7.6), /tr/people/kermit (pos 9.9), /about/trustees/kermit-roosevelt (pos 5.4) |
-| bull moose party | 8918 | /tr/post-presidency/bull-moose (pos 3.2), /tr/post-presidency/bull-moose/platform (pos 3.7) |
-| quentin roosevelt | 6176 | /tr/post-presidency/quentin (pos 11.0), /tr/people/quentin (pos 10.1) |
-| roosevelt library | 4567 | /tickets (pos 4.9), / (pos 3.5), /visit (pos 2.9), /programs (pos 2.9) |
-| bamie roosevelt | 4324 | /tr/early-life/siblings (pos 7.5), /tr/people/bamie (pos 6.4), /tr/people/bamie/political-adviser (pos 9.6), /quiz/mothers-day (pos 8.9) |
-| teddy roosevelt museum | 2939 | / (pos 1.6), /tickets (pos 2.1), /visit (pos 2.0), /video/view/Vf8ee-gccpc (pos 4.7) |
-| martha bulloch roosevelt | 2533 | /tr/people/mittie (pos 7.0), /tr/early-life/mother (pos 3.3) |
-| roosevelt library north dakota | 2342 | / (pos 1.9), /tickets (pos 2.0), /visit (pos 2.4), /visit/directions (pos 3.9) |
-| the square deal | 2146 | /tr/presidency/square-deal (pos 1.9), /tr/square-deal (pos 3.8) |
-| teddy roosevelt shot | 1420 | /bullet-speech (pos 2.5), /tr/tr-shot (pos 4.0) |
-| roosevelt | 1410 | /tr/tr-importance (pos 3.1), /tr/tr-shot (pos 3.0), /tr/family/fdr-connection (pos 3.6) |
-| when did theodore roosevelt die | 1312 | /tr/timeline (pos 4.1), /tr/post-presidency/death (pos 7.2) |
-| tr library | 1306 | /tickets (pos 3.4), / (pos 1.9), /visit (pos 1.7), /tickets?utm_source=gbp&utm_medium=organic (pos 4.8) |
-| was teddy roosevelt shot | 1236 | /bullet-speech (pos 1.7), /tr/tr-shot (pos 2.2) |
+| roosevelt family | 46348 | /tr/family/family-tree (pos 4.0), /tr/family (pos 7.1) |
+| kermit roosevelt | 10835 | /podcast/good-citizen/kermit-roosevelt-iii (pos 7.5), /tr/people/kermit (pos 9.9), /about/trustees/kermit-roosevelt (pos 5.2) |
+| bull moose party | 8738 | /tr/post-presidency/bull-moose (pos 3.2), /tr/post-presidency/bull-moose/platform (pos 3.7) |
+| quentin roosevelt | 6915 | /tr/people/quentin (pos 10.1), /tr/post-presidency/quentin (pos 10.9) |
+| bamie roosevelt | 4541 | /tr/early-life/siblings (pos 7.4), /tr/people/bamie (pos 6.4), /tr/people/bamie/political-adviser (pos 9.5), /quiz/mothers-day (pos 8.9) |
+| roosevelt library | 4510 | /tickets (pos 4.9), / (pos 3.5), /visit (pos 2.9), /programs (pos 3.0) |
+| teddy roosevelt museum | 2949 | / (pos 1.6), /tickets (pos 2.1), /visit (pos 2.0), /video/view/Vf8ee-gccpc (pos 4.6) |
+| martha bulloch roosevelt | 2568 | /tr/people/mittie (pos 7.0), /tr/early-life/mother (pos 3.3) |
+| roosevelt library north dakota | 2333 | / (pos 1.9), /tickets (pos 2.0), /visit (pos 2.4), /visit/directions (pos 3.9) |
+| roosevelt | 1424 | /tr/tr-importance (pos 3.1), /tr/tr-shot (pos 3.0), /tr/family/fdr-connection (pos 3.7) |
+| teddy roosevelt shot | 1422 | /bullet-speech (pos 2.4), /tr/tr-shot (pos 4.2) |
+| tr library | 1251 | /tickets (pos 3.4), / (pos 1.9), /visit (pos 1.7), /tickets?utm_source=gbp&utm_medium=organic (pos 4.8) |
+| when did theodore roosevelt die | 1245 | /tr/timeline (pos 4.1), /tr/post-presidency/death (pos 7.1) |
+| was teddy roosevelt shot | 1235 | /bullet-speech (pos 1.7), /tr/tr-shot (pos 2.1) |
+| presidential library medora | 1145 | /visit (pos 2.4), / (pos 1.4), /tickets (pos 1.8), /visit/hours (pos 2.0) |
 
 ## Tracked keywords (dataforseo+gsc)
 | Keyword | Group | Volume | GSC pos. | Google rank | AI Overview | Cites us | Above us |
@@ -689,259 +688,259 @@ Before = the 28 days before the change; after = the days since, up to the latest
 
 | Page | Changed | What | Clicks/day before → after | CTR | Position |
 |---|---|---|---|---|---|
-| /tickets | 2026-11-16 | Title 'Tickets and Admission: Timed Entry and Prices'; prices, 3½ hours and discounts in d | 69.0 → 42.7 | 4.2% → 3.6% | 3.0 → 3.1 |
-| /tr/presidency/nobel-peace-prize | 2026-11-16 | Title 'Why Theodore Roosevelt Won the Nobel Peace Prize'; Portsmouth and first American No | 2.4 → 2.2 | 0.6% → 0.4% | 4.5 → 5.6 |
-| /tr/presidency/foreign-policy | 2026-11-16 | Title 'Theodore Roosevelt’s Foreign Policy: The Big Stick Era'; Panama Canal and Great Whi | 3.0 → 4.2 | 0.6% → 0.6% | 4.7 → 5.4 |
-| /visit/itineraries/enchanted-highway | 2026-11-16 | Title adds 'North Dakota' | 0.6 → 0.2 | 0.5% → 0.1% | 8.2 → 7.2 |
-| /visit/itineraries/sturgis-medora | 2026-11-16 | Removed past rally dates ('runs 7–16 August 2026' → 'Every August') | 0.0 → 0.1 | 0.0% → 0.7% | 7.8 → 7.6 |
-| /visit/itineraries/presidential-libraries | 2026-11-16 | Hoover museum: 'reopens on 6 August 2026' → 'has reopened after a $20 million renovation' | 0.6 → 0.7 | 1.6% → 1.6% | 6.9 → 7.3 |
-| /visit/scenic-drives | 2026-11-16 | Loop drive: dropped 'late 2025' from reopening | 0.1 → 0.2 | 0.8% → 1.5% | 7.8 → 6.8 |
-| /tr/rise-to-power/spanish-american-war | 2026-11-09 | Title 'Theodore Roosevelt and the Spanish-American War'; Navy/Rough Riders description | 6.4 → 8.4 | 0.5% → 0.7% | 5.7 → 5.6 |
-| /tr/presidency/food-and-drug | 2026-11-09 | Title 'Pure Food and Drug Act and Meat Inspection Act of 1906'; drops '1905 novel' | 10.6 → 17.2 | 0.9% → 1.1% | 5.3 → 4.6 |
-| /tr/people/archibald | 2026-11-09 | Title 'Archibald Roosevelt: TR’s Son Wounded in Two World Wars' | 0.1 → 0.2 | 0.1% → 0.1% | 7.4 → 7.3 |
-| /visit/lodging | 2026-11-09 | Title 'Medora Hotels, Cabins and Campgrounds'; names Hotel 1883 | 4.8 → 2.0 | 0.9% → 0.4% | 7.7 → 7.5 |
+| /tickets | 2026-11-16 | Title 'Tickets and Admission: Timed Entry and Prices'; prices, 3½ hours and discounts in d | 69.0 → 42.9 | 4.2% → 3.6% | 3.0 → 3.1 |
+| /tr/presidency/nobel-peace-prize | 2026-11-16 | Title 'Why Theodore Roosevelt Won the Nobel Peace Prize'; Portsmouth and first American No | 2.4 → 2.0 | 0.6% → 0.4% | 4.5 → 5.6 |
+| /tr/presidency/foreign-policy | 2026-11-16 | Title 'Theodore Roosevelt’s Foreign Policy: The Big Stick Era'; Panama Canal and Great Whi | 3.0 → 3.8 | 0.6% → 0.6% | 4.7 → 5.5 |
+| /visit/itineraries/enchanted-highway | 2026-11-16 | Title adds 'North Dakota' | 0.6 → 0.4 | 0.5% → 0.2% | 8.2 → 7.1 |
+| /visit/itineraries/sturgis-medora | 2026-11-16 | Removed past rally dates ('runs 7–16 August 2026' → 'Every August') | 0.0 → 0.1 | 0.0% → 0.6% | 7.8 → 8.0 |
+| /visit/itineraries/presidential-libraries | 2026-11-16 | Hoover museum: 'reopens on 6 August 2026' → 'has reopened after a $20 million renovation' | 0.6 → 0.8 | 1.6% → 1.8% | 6.9 → 7.7 |
+| /visit/scenic-drives | 2026-11-16 | Loop drive: dropped 'late 2025' from reopening | 0.1 → 0.3 | 0.8% → 2.0% | 7.8 → 6.6 |
+| /tr/rise-to-power/spanish-american-war | 2026-11-09 | Title 'Theodore Roosevelt and the Spanish-American War'; Navy/Rough Riders description | 6.4 → 8.0 | 0.5% → 0.7% | 5.7 → 5.6 |
+| /tr/presidency/food-and-drug | 2026-11-09 | Title 'Pure Food and Drug Act and Meat Inspection Act of 1906'; drops '1905 novel' | 10.6 → 16.3 | 0.9% → 1.1% | 5.3 → 4.6 |
+| /tr/people/archibald | 2026-11-09 | Title 'Archibald Roosevelt: TR’s Son Wounded in Two World Wars' | 0.1 → 0.2 | 0.1% → 0.1% | 7.4 → 7.4 |
+| /visit/lodging | 2026-11-09 | Title 'Medora Hotels, Cabins and Campgrounds'; names Hotel 1883 | 4.8 → 2.2 | 0.9% → 0.5% | 7.7 → 7.5 |
 | /join-us | 2026-11-09 | Title 'Join Us: Become a Member, Volunteer or Work Here'; first description and OG tags | 0.0 → 0.1 | 0.0% → 0.1% | 4.4 → 3.3 |
-| /visit/exhibits/kennerly | 2026-11-09 | Title 'In the Room: David Hume Kennerly Photo Exhibition'; first description and OG tags | 2.3 → 8.0 | 2.4% → 1.5% | 6.5 → 5.7 |
-| /about/trustees/kermit-roosevelt | 2026-11-09 | Title 'Kermit Roosevelt, Library Trustee' (was duplicate of /tr/people/kermit) | 0.4 → 0.1 | 0.5% → 0.1% | 6.9 → 4.6 |
+| /visit/exhibits/kennerly | 2026-11-09 | Title 'In the Room: David Hume Kennerly Photo Exhibition'; first description and OG tags | 2.3 → 7.8 | 2.4% → 1.5% | 6.5 → 5.7 |
+| /about/trustees/kermit-roosevelt | 2026-11-09 | Title 'Kermit Roosevelt, Library Trustee' (was duplicate of /tr/people/kermit) | 0.4 → 0.1 | 0.5% → 0.1% | 6.9 → 4.5 |
 | /about/trustees/douglas-brinkley | 2026-11-09 | Title 'Douglas Brinkley, Library Trustee' (was duplicate of podcast page) | 0.1 → 0.1 | 0.4% → 0.1% | 10.2 → 12.4 |
-| /contact | 2026-11-09 | Title 'Contact Us: Phone, Address and Message Form'; phone and address in description | 1.9 → 1.9 | 1.0% → 1.6% | 2.9 → 3.1 |
+| /contact | 2026-11-09 | Title 'Contact Us: Phone, Address and Message Form'; phone and address in description | 1.9 → 1.8 | 1.0% → 1.6% | 2.9 → 3.1 |
 | /visit/tickets/plan-ahead | 2026-11-09 | Description no longer leads with summer; removed '2026 is the Library's first year' | 0.6 → 0.2 | 1.3% → 0.5% | 6.7 → 7.9 |
 | /llms.txt | 2026-11-09 | Added 'Key facts for visitors' (address, 3½ hours, year-round, tickets, indoor, not the FD | 0.0 → 0.0 | – → – | – → – |
 | /about/press/press-releases | 2026-11-03 | Press releases: og:type article, NewsArticle author/publisher/description, ISO dates with  | 0.0 → 0.0 | 0.0% → – | 11.0 → – |
-| /podcast/good-citizen | 2026-11-03 | Podcast episodes: og:type article | 1.3 → 0.8 | 1.5% → 1.2% | 7.1 → 7.6 |
-| /about/trustees | 2026-11-03 | Trustee Person markup: memberOf the Library | 1.9 → 1.5 | 9.8% → 9.9% | 9.0 → 6.5 |
+| /podcast/good-citizen | 2026-11-03 | Podcast episodes: og:type article | 1.3 → 0.8 | 1.5% → 1.1% | 7.1 → 7.7 |
+| /about/trustees | 2026-11-03 | Trustee Person markup: memberOf the Library | 1.9 → 1.4 | 9.8% → 9.7% | 9.0 → 6.5 |
 | /tr/presidency | 2026-11-03 | Published Oct 18 draft plus 2 internal links (Taft, midnight forests) | 0.9 → 4.0 | 0.6% → 0.9% | 6.3 → 5.4 |
-| /tr/timeline | 2026-11-03 | Added 6 internal links from Links to add; Title 'Theodore Roosevelt's Life Timeline: Key D | 7.8 → 7.5 | 0.5% → 0.4% | 7.4 → 6.7 |
-| /visit/exhibits/main | 2026-11-03 | Added 6 internal links from Links to add | 2.8 → 1.6 | 1.8% → 0.8% | 6.5 → 6.0 |
-| /tr/teddy-nickname | 2026-11-03 | Added 6 internal links from Links to add; Merged /tr/myths/teddy-name into this page; new  | 4.8 → 5.0 | 0.8% → 0.8% | 4.4 → 4.7 |
-| /tr/presidency-timeline | 2026-11-03 | Added 6 internal links from Links to add; Title 'When Was Theodore Roosevelt President? 19 | 11.5 → 11.2 | 0.6% → 0.6% | 4.6 → 4.5 |
-| /tr/people/henry-cabot-lodge | 2026-11-03 | Added 6 internal links from Links to add | 1.1 → 1.4 | 0.2% → 0.3% | 6.5 → 6.6 |
-| /tr/family/family-tree | 2026-11-03 | Added 5 internal links from Links to add | 14.2 → 14.8 | 1.5% → 0.8% | 5.2 → 4.8 |
+| /tr/timeline | 2026-11-03 | Added 6 internal links from Links to add; Title 'Theodore Roosevelt's Life Timeline: Key D | 7.8 → 7.3 | 0.5% → 0.4% | 7.4 → 6.8 |
+| /visit/exhibits/main | 2026-11-03 | Added 6 internal links from Links to add | 2.8 → 1.5 | 1.8% → 0.8% | 6.5 → 6.0 |
+| /tr/teddy-nickname | 2026-11-03 | Added 6 internal links from Links to add; Merged /tr/myths/teddy-name into this page; new  | 4.8 → 5.0 | 0.8% → 0.8% | 4.4 → 4.8 |
+| /tr/presidency-timeline | 2026-11-03 | Added 6 internal links from Links to add; Title 'When Was Theodore Roosevelt President? 19 | 11.5 → 11.0 | 0.6% → 0.6% | 4.6 → 4.6 |
+| /tr/people/henry-cabot-lodge | 2026-11-03 | Added 6 internal links from Links to add | 1.1 → 1.3 | 0.2% → 0.3% | 6.5 → 6.7 |
+| /tr/family/family-tree | 2026-11-03 | Added 5 internal links from Links to add | 14.2 → 14.6 | 1.5% → 0.7% | 5.2 → 4.8 |
 | /tr/presidency/white-house-family | 2026-11-03 | Added 4 internal links from Links to add | 0.2 → 0.4 | 0.3% → 0.5% | 6.6 → 7.4 |
-| /podcast/good-citizen/doris-kearns-goodwin-presidential-stories-trpl-and-enduring-lessons-theodore | 2026-11-03 | Added 5 internal links from Links to add | 0.3 → 0.3 | 0.8% → 1.0% | 8.8 → 9.0 |
-| /tr/legacy/rankings | 2026-11-03 | Added 5 internal links from Links to add | 5.0 → 6.8 | 1.5% → 1.6% | 5.6 → 6.2 |
-| /podcast/good-citizen/edward-okeefe | 2026-11-03 | Added 4 internal links from Links to add | 0.1 → 0.2 | 0.8% → 2.2% | 8.2 → 7.9 |
+| /podcast/good-citizen/doris-kearns-goodwin-presidential-stories-trpl-and-enduring-lessons-theodore | 2026-11-03 | Added 5 internal links from Links to add | 0.3 → 0.3 | 0.8% → 0.9% | 8.8 → 9.5 |
+| /tr/legacy/rankings | 2026-11-03 | Added 5 internal links from Links to add | 5.0 → 6.7 | 1.5% → 1.6% | 5.6 → 6.2 |
+| /podcast/good-citizen/edward-okeefe | 2026-11-03 | Added 4 internal links from Links to add | 0.1 → 0.2 | 0.8% → 2.1% | 8.2 → 7.9 |
 | /podcast/good-citizen/call-adventure-charlie-melcher-ed-okeefe-and-brand-new-theodore-roosevelt | 2026-11-03 | Added 6 internal links from Links to add | 0.3 → 0.0 | 1.1% → 0.3% | 7.4 → 7.1 |
-| /tr/for-educators/high-school | 2026-11-03 | Added 6 internal links from Links to add | 0.8 → 0.6 | 1.8% → 1.4% | 7.0 → 7.0 |
-| /about/press/press-releases/theodore-roosevelts-groundbreaking-firsts-and-feats-celebration | 2026-11-03 | Added 6 internal links from Links to add | 0.1 → 0.4 | 1.1% → 1.5% | 4.7 → 6.7 |
-| /tr/rise-to-power/ten-facts | 2026-11-03 | Added 6 internal links from Links to add | 3.3 → 4.1 | 1.6% → 2.6% | 5.3 → 4.3 |
-| /tr/presidency/ten-facts | 2026-11-03 | Added 5 internal links from Links to add | 15.5 → 19.5 | 2.8% → 4.0% | 3.9 → 3.8 |
-| /events/teddycon | 2026-11-03 | Added 6 internal links from Links to add | 3.4 → 0.2 | 8.8% → 1.3% | 3.8 → 5.8 |
-| /tr/badlands-timeline | 2026-11-03 | Added 6 internal links from Links to add | 5.7 → 5.2 | 2.0% → 2.1% | 5.5 → 5.4 |
-| /tr/family/fdr-connection | 2026-11-03 | Added 4 internal links from Links to add; Title 'How Were Theodore and Franklin Roosevelt  | 60.9 → 66.6 | 1.9% → 2.1% | 3.2 → 3.0 |
+| /tr/for-educators/high-school | 2026-11-03 | Added 6 internal links from Links to add | 0.8 → 0.6 | 1.8% → 1.4% | 7.0 → 7.2 |
+| /about/press/press-releases/theodore-roosevelts-groundbreaking-firsts-and-feats-celebration | 2026-11-03 | Added 6 internal links from Links to add | 0.1 → 0.3 | 1.1% → 1.5% | 4.7 → 6.7 |
+| /tr/rise-to-power/ten-facts | 2026-11-03 | Added 6 internal links from Links to add | 3.3 → 4.0 | 1.6% → 2.6% | 5.3 → 4.3 |
+| /tr/presidency/ten-facts | 2026-11-03 | Added 5 internal links from Links to add | 15.5 → 18.8 | 2.8% → 4.0% | 3.9 → 3.9 |
+| /events/teddycon | 2026-11-03 | Added 6 internal links from Links to add | 3.4 → 0.2 | 8.8% → 1.2% | 3.8 → 5.9 |
+| /tr/badlands-timeline | 2026-11-03 | Added 6 internal links from Links to add | 5.7 → 5.1 | 2.0% → 2.1% | 5.5 → 5.5 |
+| /tr/family/fdr-connection | 2026-11-03 | Added 4 internal links from Links to add; Title 'How Were Theodore and Franklin Roosevelt  | 60.9 → 66.3 | 1.9% → 2.1% | 3.2 → 3.0 |
 | /research/archives | 2026-11-03 | Added 5 internal links from Links to add | 1.7 → 1.3 | 2.5% → 1.9% | 7.7 → 7.6 |
-| /tr/speeches/new-nationalism | 2026-11-03 | Added 5 internal links from Links to add | 1.7 → 0.2 | 2.0% → 0.4% | 5.6 → 7.6 |
-| /tr/presidency/elections | 2026-11-03 | Added 4 internal links from Links to add; Title '1904 Presidential Election: Roosevelt's M | 4.5 → 5.8 | 0.6% → 1.2% | 5.9 → 5.4 |
-| /tr/legacy/the-library | 2026-11-03 | Added 5 internal links from Links to add | 1.2 → 0.5 | 1.0% → 1.6% | 5.0 → 5.1 |
-| /tr/post-presidency/ten-facts | 2026-11-03 | Added 5 internal links from Links to add | 0.4 → 0.4 | 1.0% → 1.3% | 5.5 → 6.0 |
-| /visit/medora/history | 2026-11-03 | Added 5 internal links from Links to add; North Dakota quote aligned to the 1918 Volwiler  | 1.2 → 0.6 | 1.2% → 1.1% | 7.4 → 8.0 |
-| /tr/fake-quotes | 2026-11-03 | Added 3 internal links from Links to add | 11.7 → 11.8 | 2.0% → 2.3% | 6.8 → 6.2 |
-| /tr/kids-timeline | 2026-11-03 | Added 5 internal links from Links to add; Title 'Theodore Roosevelt for Kids: A Timeline o | 2.5 → 2.3 | 0.7% → 0.9% | 9.4 → 10.6 |
-| /tr/tr-mount-rushmore | 2026-11-03 | Added 3 internal links from Links to add; Title 'Mount Rushmore Presidents: Why Theodore R | 16.0 → 16.2 | 0.4% → 0.2% | 5.5 → 7.0 |
+| /tr/speeches/new-nationalism | 2026-11-03 | Added 5 internal links from Links to add | 1.7 → 0.2 | 2.0% → 0.4% | 5.6 → 7.7 |
+| /tr/presidency/elections | 2026-11-03 | Added 4 internal links from Links to add; Title '1904 Presidential Election: Roosevelt's M | 4.5 → 5.7 | 0.6% → 1.2% | 5.9 → 5.6 |
+| /tr/legacy/the-library | 2026-11-03 | Added 5 internal links from Links to add | 1.2 → 0.5 | 1.0% → 1.4% | 5.0 → 5.0 |
+| /tr/post-presidency/ten-facts | 2026-11-03 | Added 5 internal links from Links to add | 0.4 → 0.3 | 1.0% → 1.3% | 5.5 → 6.0 |
+| /visit/medora/history | 2026-11-03 | Added 5 internal links from Links to add; North Dakota quote aligned to the 1918 Volwiler  | 1.2 → 0.7 | 1.2% → 1.2% | 7.4 → 8.0 |
+| /tr/fake-quotes | 2026-11-03 | Added 3 internal links from Links to add | 11.7 → 11.4 | 2.0% → 2.2% | 6.8 → 6.2 |
+| /tr/kids-timeline | 2026-11-03 | Added 5 internal links from Links to add; Title 'Theodore Roosevelt for Kids: A Timeline o | 2.5 → 2.3 | 0.7% → 0.9% | 9.4 → 10.7 |
+| /tr/tr-mount-rushmore | 2026-11-03 | Added 3 internal links from Links to add; Title 'Mount Rushmore Presidents: Why Theodore R | 16.0 → 16.3 | 0.4% → 0.2% | 5.5 → 7.0 |
 | /visit/directions | 2026-11-03 | Added 4 internal links from Links to add; Title 'Directions to Medora from I-94 and Nearby | 21.1 → 7.2 | 1.2% → 0.7% | 2.7 → 3.6 |
 | /tr/books-and-writings/autobiography | 2026-11-03 | Added 4 internal links from Links to add | 1.1 → 1.2 | 1.3% → 1.7% | 5.7 → 5.0 |
-| /tr/pre-presidency-political-accomplishments | 2026-11-03 | Added 4 internal links from Links to add; Title 'What Did Theodore Roosevelt Do Before He  | 20.5 → 11.7 | 1.1% → 0.8% | 5.6 → 5.7 |
+| /tr/pre-presidency-political-accomplishments | 2026-11-03 | Added 4 internal links from Links to add; Title 'What Did Theodore Roosevelt Do Before He  | 20.5 → 11.3 | 1.1% → 0.8% | 5.6 → 5.8 |
 | /tr/books-and-writings/complete-list | 2026-11-03 | Added 4 internal links from Links to add | 0.2 → 0.1 | 1.9% → 1.7% | 5.4 → 5.1 |
-| /tr/quotes/leadership | 2026-11-03 | Added 5 internal links from Links to add | 3.6 → 2.5 | 3.0% → 2.7% | 5.4 → 5.2 |
-| /tr/speeches/inaugural | 2026-11-03 | Added 4 internal links from Links to add | 0.5 → 0.8 | 0.5% → 0.7% | 5.7 → 6.7 |
-| /podcast/good-citizen/candice-millard | 2026-11-03 | Added 2 internal links from Links to add | 0.4 → 0.3 | 0.3% → 0.2% | 9.3 → 10.0 |
-| /tr/people/eleanor | 2026-11-03 | Added 4 internal links from Links to add | 0.4 → 1.3 | 0.5% → 0.5% | 6.9 → 7.3 |
-| /tr/people/bill-sewall | 2026-11-03 | Added 4 internal links from Links to add | 0.6 → 0.5 | 2.2% → 1.4% | 5.5 → 5.3 |
-| /tr/post-presidency/quentin | 2026-11-03 | Added 4 internal links from Links to add | 1.0 → 1.3 | 0.4% → 0.6% | 9.5 → 9.3 |
-| /tr/quotes/conservation | 2026-11-03 | Added 2 internal links from Links to add | 3.4 → 4.1 | 1.9% → 2.9% | 5.3 → 4.8 |
-| /podcast/good-citizen/karl-rove-historic-redemption-hard-work-politics-and-essential-nature | 2026-11-03 | Added 3 internal links from Links to add | 1.8 → 3.0 | 0.1% → 0.3% | 9.2 → 7.2 |
-| /tr/early-life/siblings | 2026-11-03 | Added 3 internal links from Links to add | 1.2 → 1.1 | 1.2% → 0.7% | 6.3 → 6.3 |
+| /tr/quotes/leadership | 2026-11-03 | Added 5 internal links from Links to add | 3.6 → 2.3 | 3.0% → 2.6% | 5.4 → 5.3 |
+| /tr/speeches/inaugural | 2026-11-03 | Added 4 internal links from Links to add | 0.5 → 0.8 | 0.5% → 0.7% | 5.7 → 6.9 |
+| /podcast/good-citizen/candice-millard | 2026-11-03 | Added 2 internal links from Links to add | 0.4 → 0.3 | 0.3% → 0.2% | 9.3 → 10.1 |
+| /tr/people/eleanor | 2026-11-03 | Added 4 internal links from Links to add | 0.4 → 1.3 | 0.5% → 0.5% | 6.9 → 7.4 |
+| /tr/people/bill-sewall | 2026-11-03 | Added 4 internal links from Links to add | 0.6 → 0.6 | 2.2% → 1.5% | 5.5 → 5.4 |
+| /tr/post-presidency/quentin | 2026-11-03 | Added 4 internal links from Links to add | 1.0 → 1.3 | 0.4% → 0.7% | 9.5 → 9.2 |
+| /tr/quotes/conservation | 2026-11-03 | Added 2 internal links from Links to add | 3.4 → 4.0 | 1.9% → 2.9% | 5.3 → 4.8 |
+| /podcast/good-citizen/karl-rove-historic-redemption-hard-work-politics-and-essential-nature | 2026-11-03 | Added 3 internal links from Links to add | 1.8 → 2.9 | 0.1% → 0.3% | 9.2 → 7.2 |
+| /tr/early-life/siblings | 2026-11-03 | Added 3 internal links from Links to add | 1.2 → 1.1 | 1.2% → 0.7% | 6.3 → 6.4 |
 | /tr/early-life/ten-facts | 2026-11-03 | Added 4 internal links from Links to add | 0.4 → 0.3 | 3.6% → 2.3% | 5.4 → 5.9 |
 | /tr/people/kermit | 2026-11-03 | Added 4 internal links from Links to add | 0.2 → 0.5 | 0.4% → 0.3% | 8.6 → 8.6 |
 | /tr/legacy | 2026-11-03 | Added 3 internal links from Links to add | 0.1 → 0.1 | 0.8% → 0.5% | 8.8 → 6.7 |
 | /tr/people/bamie | 2026-11-03 | Added 3 internal links from Links to add | 0.2 → 0.5 | 0.5% → 0.5% | 6.0 → 6.4 |
-| /tr/early-life | 2026-11-03 | Added 3 internal links from Links to add | 5.2 → 7.7 | 0.9% → 1.7% | 6.7 → 6.7 |
+| /tr/early-life | 2026-11-03 | Added 3 internal links from Links to add | 5.2 → 7.4 | 0.9% → 1.6% | 6.7 → 6.8 |
 | /podcast/good-citizen/jeffrey-rosen | 2026-11-03 | Added 3 internal links from Links to add | 0.2 → 0.2 | 0.3% → 0.4% | 10.2 → 11.0 |
-| /tr/complex-legacy/imperialism | 2026-11-03 | Added 2 internal links from Links to add | 8.3 → 11.7 | 1.0% → 1.0% | 5.2 → 5.3 |
+| /tr/complex-legacy/imperialism | 2026-11-03 | Added 2 internal links from Links to add | 8.3 → 11.2 | 1.0% → 1.0% | 5.2 → 5.3 |
 | /tr/strenuous-life/hunter | 2026-11-03 | Added 3 internal links from Links to add | 1.2 → 1.6 | 0.9% → 1.3% | 5.6 → 5.2 |
-| /tr/tr-shot | 2026-11-03 | Added 3 internal links from Links to add; Title 'Why Was Theodore Roosevelt Shot? The 1912 | 11.4 → 8.2 | 0.9% → 1.1% | 4.0 → 4.4 |
+| /tr/tr-shot | 2026-11-03 | Added 3 internal links from Links to add; Title 'Why Was Theodore Roosevelt Shot? The 1912 | 11.4 → 8.1 | 0.9% → 1.1% | 4.0 → 4.5 |
 | /visit/itineraries/chicago-badlands | 2026-11-03 | Added 2 internal links from Links to add; Visit length and restaurant name | 0.8 → 0.8 | 1.6% → 1.8% | 6.9 → 6.6 |
-| /tr/post-presidency/death | 2026-11-03 | Added 3 internal links from Links to add | 2.8 → 5.7 | 0.5% → 0.8% | 5.5 → 4.6 |
+| /tr/post-presidency/death | 2026-11-03 | Added 3 internal links from Links to add | 2.8 → 5.6 | 0.5% → 0.8% | 5.5 → 4.6 |
 | /tr/new-york-politics/alice-lee | 2026-11-03 | Added 3 internal links from Links to add | 3.0 → 3.3 | 0.8% → 0.8% | 5.5 → 5.4 |
 | /tr/square-deal | 2026-11-03 | Added 2 internal links from Links to add; Archived (node 278); 301 to /tr/presidency/squar | 31.8 → 0.0 | 0.8% → 0.9% | 3.9 → 1.8 |
-| /tr/rise-to-power/edith-roosevelt | 2026-11-03 | Added 3 internal links from Links to add | 1.5 → 1.5 | 0.4% → 0.5% | 6.9 → 8.9 |
+| /tr/rise-to-power/edith-roosevelt | 2026-11-03 | Added 3 internal links from Links to add | 1.5 → 1.5 | 0.4% → 0.5% | 6.9 → 9.0 |
 | /tr/presidency/conservation/midnight-forests | 2026-11-03 | Added 3 internal links from Links to add | 1.1 → 1.5 | 1.3% → 2.1% | 5.1 → 5.0 |
-| /tr/quotes/misquotes | 2026-11-03 | Added 3 internal links from Links to add | 5.5 → 7.1 | 2.6% → 2.1% | 4.0 → 4.3 |
+| /tr/quotes/misquotes | 2026-11-03 | Added 3 internal links from Links to add | 5.5 → 7.0 | 2.6% → 2.1% | 4.0 → 4.3 |
 | /tr/post-presidency/man-in-the-arena | 2026-11-03 | Added 3 internal links from Links to add; Title 'TR's 1910 European Tour and the Man in th | 1.6 → 1.3 | 0.8% → 1.1% | 7.5 → 7.3 |
-| /visit/activities | 2026-11-03 | Added 3 internal links from Links to add; Visit length and restaurant name | 0.5 → 0.4 | 0.9% → 0.8% | 5.3 → 5.4 |
-| /tr/conservation/by-the-numbers | 2026-11-03 | Added 3 internal links from Links to add | 1.6 → 2.2 | 0.6% → 1.0% | 5.1 → 4.5 |
-| /tr/presidency/conservation/gifford-pinchot | 2026-11-03 | Added 2 internal links from Links to add | 1.6 → 2.3 | 0.6% → 1.0% | 4.4 → 4.3 |
-| /tr/early-life/family-roots | 2026-11-03 | Added 3 internal links from Links to add | 1.5 → 3.2 | 0.8% → 1.5% | 4.8 → 4.8 |
+| /visit/activities | 2026-11-03 | Added 3 internal links from Links to add; Visit length and restaurant name | 0.5 → 0.4 | 0.9% → 0.7% | 5.3 → 5.1 |
+| /tr/conservation/by-the-numbers | 2026-11-03 | Added 3 internal links from Links to add | 1.6 → 2.1 | 0.6% → 1.0% | 5.1 → 4.5 |
+| /tr/presidency/conservation/gifford-pinchot | 2026-11-03 | Added 2 internal links from Links to add | 1.6 → 2.3 | 0.6% → 1.0% | 4.4 → 4.4 |
+| /tr/early-life/family-roots | 2026-11-03 | Added 3 internal links from Links to add | 1.5 → 3.2 | 0.8% → 1.5% | 4.8 → 4.9 |
 | /podcast/good-citizen/live-trpl-1-doris-kearns-goodwin-finding-hope-history | 2026-11-03 | Added 3 internal links from Links to add | 0.1 → 0.1 | 0.7% → 0.8% | 8.8 → 9.8 |
-| /tr/homes-and-places/sagamore-hill | 2026-11-03 | Added 2 internal links from Links to add | 0.4 → 0.3 | 0.7% → 0.2% | 7.0 → 7.7 |
-| /tr/presidency/conservation/national-monuments | 2026-11-03 | Added 3 internal links from Links to add | 0.9 → 1.3 | 0.8% → 1.0% | 5.5 → 5.5 |
-| /tr/presidency/white-house-family/pets | 2026-11-03 | Added 3 internal links from Links to add | 2.2 → 3.1 | 1.2% → 1.9% | 5.1 → 4.7 |
-| /visit/teddy-trail | 2026-11-03 | Added 3 internal links from Links to add | 0.3 → 0.4 | 1.2% → 1.3% | 6.4 → 8.6 |
-| /visit/exhibits | 2026-11-03 | Added 3 internal links from Links to add; Title: Exhibits: Roosevelt’s Life in Eight Chapt | 3.8 → 0.8 | 0.6% → 0.4% | 3.5 → 5.3 |
-| /tr/people | 2026-11-03 | Added 3 internal links from Links to add | 0.8 → 0.4 | 0.4% → 0.7% | 7.4 → 7.8 |
-| /about/trustees/doris-kearns-goodwin | 2026-11-03 | Added 3 internal links from Links to add | 0.2 → 0.2 | 0.8% → 0.5% | 16.0 → 14.0 |
-| /tr/people/william-howard-taft | 2026-11-03 | Added 3 internal links from Links to add | 1.8 → 4.9 | 0.3% → 0.5% | 5.7 → 5.3 |
-| /about/press/press-releases/theodore-roosevelt-presidential-library-opening-celebrations-july-4-2026 | 2026-11-03 | Added 3 internal links from Links to add | 1.9 → 1.5 | 2.9% → 2.6% | 4.4 → 5.1 |
-| /tr | 2026-11-03 | Added 3 internal links from Links to add | 0.3 → 0.5 | 0.1% → 0.1% | 6.9 → 5.1 |
-| /tr/post-presidency | 2026-11-03 | Added 3 internal links from Links to add | 1.8 → 1.9 | 2.6% → 2.1% | 4.2 → 4.1 |
-| /tr/new-york-politics/double-tragedy | 2026-11-03 | Added 3 internal links from Links to add | 0.5 → 1.3 | 1.6% → 1.5% | 4.4 → 5.0 |
-| /tr/quotes/family | 2026-11-03 | Added 2 internal links from Links to add | 0.3 → 0.8 | 2.3% → 2.4% | 6.2 → 6.1 |
-| /tr/people/alice-lee | 2026-11-03 | Added 3 internal links from Links to add | 0.1 → 1.0 | 0.3% → 1.5% | 8.8 → 8.6 |
-| /about/press/press-releases/harold-hamm-donates-50-million-trpl | 2026-11-03 | Added 2 internal links from Links to add | 1.7 → 0.4 | 10.5% → 4.9% | 3.1 → 5.0 |
-| /tr/people/theodore-sr | 2026-11-03 | Added 2 internal links from Links to add | 0.4 → 0.8 | 0.2% → 0.6% | 6.5 → 6.1 |
-| /about/press/press-releases/roosevelt-family-acquires-903-acres-trpl | 2026-11-03 | Added 2 internal links from Links to add | 0.6 → 0.3 | 7.0% → 6.8% | 4.2 → 5.4 |
-| /tr/legacy/mount-rushmore | 2026-11-03 | Added 2 internal links from Links to add | 0.1 → 0.8 | 0.2% → 0.4% | 7.1 → 6.6 |
-| /tr/conservation/quotes | 2026-11-03 | Added 3 internal links from Links to add | 0.5 → 1.6 | 1.4% → 1.2% | 4.9 → 4.8 |
-| /visit/itineraries/north-on-29 | 2026-11-03 | Added 2 internal links from Links to add | 0.3 → 0.1 | 0.8% → 0.5% | 7.2 → 7.4 |
-| /tr/rise-to-power/police-commissioner | 2026-11-03 | Added 2 internal links from Links to add | 1.8 → 1.9 | 1.7% → 1.8% | 5.7 → 5.5 |
-| /tr/legacy/words-he-coined | 2026-11-03 | Added 2 internal links from Links to add | 0.9 → 1.0 | 0.6% → 0.8% | 6.4 → 6.4 |
-| /tr/myths/misquotes | 2026-11-03 | Added 2 internal links from Links to add | 1.1 → 1.7 | 1.1% → 1.6% | 5.2 → 6.3 |
-| /tr/quotes | 2026-11-03 | Added 2 internal links from Links to add | 21.7 → 17.0 | 2.3% → 2.6% | 10.7 → 3.9 |
-| /tr/presidency/first-term | 2026-11-03 | Added 2 internal links from Links to add | 0.5 → 1.0 | 1.7% → 2.0% | 6.5 → 5.7 |
-| /visit/itineraries/13-day-denver-wyoming | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.0 | 0.8% → 0.3% | 8.9 → 8.9 |
-| /tr/family/children | 2026-11-03 | Added 2 internal links from Links to add; Title 'Theodore Roosevelt's Children: Alice, Ted | 4.2 → 8.0 | 1.1% → 1.9% | 4.2 → 3.7 |
-| /visit/shopping | 2026-11-03 | Added 2 internal links from Links to add | 5.0 → 4.7 | 2.2% → 4.1% | 5.0 → 8.0 |
-| /tr/family | 2026-11-03 | Added 2 internal links from Links to add | 1.1 → 1.6 | 0.4% → 0.2% | 8.0 → 7.3 |
-| /tr/for-educators/middle-school | 2026-11-03 | Added 2 internal links from Links to add | 0.6 → 1.1 | 2.2% → 3.0% | 6.5 → 6.3 |
-| /visit/medora | 2026-11-03 | Added 1 internal link from Links to add | 1.1 → 0.3 | 0.7% → 0.3% | 4.5 → 4.9 |
-| /tr/rise-to-power/buffalo-soldiers | 2026-11-03 | Added 1 internal link from Links to add | 1.6 → 1.5 | 0.7% → 0.7% | 5.2 → 5.0 |
+| /tr/homes-and-places/sagamore-hill | 2026-11-03 | Added 2 internal links from Links to add | 0.4 → 0.3 | 0.7% → 0.2% | 7.0 → 7.8 |
+| /tr/presidency/conservation/national-monuments | 2026-11-03 | Added 3 internal links from Links to add | 0.9 → 1.2 | 0.8% → 1.0% | 5.5 → 5.7 |
+| /tr/presidency/white-house-family/pets | 2026-11-03 | Added 3 internal links from Links to add | 2.2 → 3.1 | 1.2% → 1.9% | 5.1 → 4.8 |
+| /visit/teddy-trail | 2026-11-03 | Added 3 internal links from Links to add | 0.3 → 0.4 | 1.2% → 1.5% | 6.4 → 9.0 |
+| /visit/exhibits | 2026-11-03 | Added 3 internal links from Links to add; Title: Exhibits: Roosevelt’s Life in Eight Chapt | 3.8 → 0.7 | 0.6% → 0.4% | 3.5 → 5.3 |
+| /tr/people | 2026-11-03 | Added 3 internal links from Links to add | 0.8 → 0.4 | 0.4% → 0.7% | 7.4 → 7.9 |
+| /about/trustees/doris-kearns-goodwin | 2026-11-03 | Added 3 internal links from Links to add | 0.2 → 0.2 | 0.8% → 0.5% | 16.0 → 14.3 |
+| /tr/people/william-howard-taft | 2026-11-03 | Added 3 internal links from Links to add | 1.8 → 4.7 | 0.3% → 0.5% | 5.7 → 5.3 |
+| /about/press/press-releases/theodore-roosevelt-presidential-library-opening-celebrations-july-4-2026 | 2026-11-03 | Added 3 internal links from Links to add | 1.9 → 1.5 | 2.9% → 2.7% | 4.4 → 5.2 |
+| /tr | 2026-11-03 | Added 3 internal links from Links to add | 0.3 → 0.4 | 0.1% → 0.1% | 6.9 → 5.1 |
+| /tr/post-presidency | 2026-11-03 | Added 3 internal links from Links to add | 1.8 → 1.8 | 2.6% → 2.0% | 4.2 → 4.2 |
+| /tr/new-york-politics/double-tragedy | 2026-11-03 | Added 3 internal links from Links to add | 0.5 → 1.3 | 1.6% → 1.4% | 4.4 → 5.1 |
+| /tr/quotes/family | 2026-11-03 | Added 2 internal links from Links to add | 0.3 → 0.7 | 2.3% → 2.3% | 6.2 → 6.1 |
+| /tr/people/alice-lee | 2026-11-03 | Added 3 internal links from Links to add | 0.1 → 1.0 | 0.3% → 1.4% | 8.8 → 8.6 |
+| /about/press/press-releases/harold-hamm-donates-50-million-trpl | 2026-11-03 | Added 2 internal links from Links to add | 1.7 → 0.4 | 10.5% → 4.8% | 3.1 → 5.0 |
+| /tr/people/theodore-sr | 2026-11-03 | Added 2 internal links from Links to add | 0.4 → 0.7 | 0.2% → 0.5% | 6.5 → 6.1 |
+| /about/press/press-releases/roosevelt-family-acquires-903-acres-trpl | 2026-11-03 | Added 2 internal links from Links to add | 0.6 → 0.3 | 7.0% → 6.7% | 4.2 → 5.5 |
+| /tr/legacy/mount-rushmore | 2026-11-03 | Added 2 internal links from Links to add | 0.1 → 0.8 | 0.2% → 0.4% | 7.1 → 6.5 |
+| /tr/conservation/quotes | 2026-11-03 | Added 3 internal links from Links to add | 0.5 → 1.6 | 1.4% → 1.2% | 4.9 → 4.9 |
+| /visit/itineraries/north-on-29 | 2026-11-03 | Added 2 internal links from Links to add | 0.3 → 0.1 | 0.8% → 0.4% | 7.2 → 7.3 |
+| /tr/rise-to-power/police-commissioner | 2026-11-03 | Added 2 internal links from Links to add | 1.8 → 1.9 | 1.7% → 1.8% | 5.7 → 5.7 |
+| /tr/legacy/words-he-coined | 2026-11-03 | Added 2 internal links from Links to add | 0.9 → 1.0 | 0.6% → 0.8% | 6.4 → 6.6 |
+| /tr/myths/misquotes | 2026-11-03 | Added 2 internal links from Links to add | 1.1 → 1.7 | 1.1% → 1.6% | 5.2 → 6.4 |
+| /tr/quotes | 2026-11-03 | Added 2 internal links from Links to add | 21.7 → 16.9 | 2.3% → 2.6% | 10.7 → 3.9 |
+| /tr/presidency/first-term | 2026-11-03 | Added 2 internal links from Links to add | 0.5 → 1.0 | 1.7% → 2.0% | 6.5 → 6.0 |
+| /visit/itineraries/13-day-denver-wyoming | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.0 | 0.8% → 0.3% | 8.9 → 8.8 |
+| /tr/family/children | 2026-11-03 | Added 2 internal links from Links to add; Title 'Theodore Roosevelt's Children: Alice, Ted | 4.2 → 7.7 | 1.1% → 1.9% | 4.2 → 3.7 |
+| /visit/shopping | 2026-11-03 | Added 2 internal links from Links to add | 5.0 → 4.6 | 2.2% → 4.0% | 5.0 → 8.2 |
+| /tr/family | 2026-11-03 | Added 2 internal links from Links to add | 1.1 → 1.5 | 0.4% → 0.2% | 8.0 → 7.2 |
+| /tr/for-educators/middle-school | 2026-11-03 | Added 2 internal links from Links to add | 0.6 → 1.0 | 2.2% → 3.0% | 6.5 → 6.3 |
+| /visit/medora | 2026-11-03 | Added 1 internal link from Links to add | 1.1 → 0.3 | 0.7% → 0.3% | 4.5 → 5.0 |
+| /tr/rise-to-power/buffalo-soldiers | 2026-11-03 | Added 1 internal link from Links to add | 1.6 → 1.5 | 0.7% → 0.7% | 5.2 → 5.1 |
 | /tr/early-life/harvard | 2026-11-03 | Added 2 internal links from Links to add | 0.9 → 2.4 | 1.0% → 1.8% | 5.4 → 5.2 |
-| /tr/elkhorn | 2026-11-03 | Added 2 internal links from Links to add | 1.6 → 1.4 | 0.8% → 0.9% | 8.0 → 7.8 |
+| /tr/elkhorn | 2026-11-03 | Added 2 internal links from Links to add | 1.6 → 1.3 | 0.8% → 0.9% | 8.0 → 7.8 |
 | /podcast/good-citizen/ted-leonsis | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.1 | 0.2% → 0.1% | 10.0 → 8.7 |
-| /tr/presidency/conservation/national-parks | 2026-11-03 | Added 2 internal links from Links to add | 6.9 → 7.0 | 0.9% → 1.1% | 6.0 → 5.3 |
+| /tr/presidency/conservation/national-parks | 2026-11-03 | Added 2 internal links from Links to add | 6.9 → 6.7 | 0.9% → 1.1% | 6.0 → 5.3 |
 | /bullet-speech | 2026-11-03 | Added 1 internal link from Links to add; Title 'The Bullet Speech: Roosevelt's Assassinati | 24.4 → 21.4 | 1.7% → 1.5% | 3.7 → 3.6 |
 | /tr/early-life/mother | 2026-11-03 | Added 2 internal links from Links to add | 0.3 → 0.3 | 0.3% → 0.4% | 5.1 → 4.9 |
-| /tr/post-presidency/river-of-doubt | 2026-11-03 | Added 2 internal links from Links to add | 2.6 → 4.1 | 0.6% → 0.6% | 7.5 → 7.7 |
-| /tr/post-presidency/african-safari | 2026-11-03 | Added 2 internal links from Links to add | 1.2 → 1.2 | 1.3% → 1.5% | 5.9 → 6.2 |
-| /tr/post-presidency/new-nationalism | 2026-11-03 | Added 2 internal links from Links to add | 1.8 → 1.9 | 0.7% → 0.8% | 4.5 → 4.7 |
-| /tr/presidency/conservation/reclamation | 2026-11-03 | Added 2 internal links from Links to add | 3.3 → 2.3 | 0.8% → 0.9% | 4.2 → 3.8 |
-| /tr/5-big-adventures | 2026-11-03 | Added 2 internal links from Links to add | 2.0 → 1.1 | 1.0% → 0.7% | 6.5 → 6.0 |
-| /tr/rise-to-power/san-juan-hill | 2026-11-03 | Added 2 internal links from Links to add; Title uses 'Battle of San Juan Hill' | 14.8 → 11.8 | 1.4% → 1.1% | 3.7 → 3.7 |
-| /tr/presidency/conservation/bird-reserves | 2026-11-03 | Added 2 internal links from Links to add | 0.8 → 0.6 | 1.5% → 1.0% | 5.4 → 4.5 |
-| /podcast/good-citizen/douglas-brinkley | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.0 | 0.1% → 0.1% | 11.9 → 14.0 |
-| /tr/people/corinne | 2026-11-03 | Added 2 internal links from Links to add | 0.1 → 0.2 | 0.2% → 0.4% | 4.3 → 3.1 |
-| /podcast/good-citizen/eric-liu | 2026-11-03 | Added 2 internal links from Links to add | 0.1 → 0.2 | 0.3% → 1.3% | 7.8 → 6.3 |
-| /tr/quotes/strenuous-life | 2026-11-03 | Added 1 internal link from Links to add | 1.8 → 2.5 | 1.3% → 1.4% | 6.3 → 6.4 |
-| /tr/quotes/citizenship | 2026-11-03 | Added 2 internal links from Links to add | 1.9 → 2.1 | 1.7% → 1.8% | 5.8 → 6.1 |
-| /tr/elkhorn-timeline | 2026-11-03 | Added 2 internal links from Links to add | 0.1 → 0.0 | 1.3% → 0.0% | 8.1 → 6.8 |
-| /tr/people/edith-roosevelt | 2026-11-03 | Added 2 internal links from Links to add | 0.4 → 0.2 | 0.7% → 0.4% | 11.3 → 11.9 |
+| /tr/post-presidency/river-of-doubt | 2026-11-03 | Added 2 internal links from Links to add | 2.6 → 4.1 | 0.6% → 0.5% | 7.5 → 7.8 |
+| /tr/post-presidency/african-safari | 2026-11-03 | Added 2 internal links from Links to add | 1.2 → 1.3 | 1.3% → 1.5% | 5.9 → 6.3 |
+| /tr/post-presidency/new-nationalism | 2026-11-03 | Added 2 internal links from Links to add | 1.8 → 1.8 | 0.7% → 0.8% | 4.5 → 4.7 |
+| /tr/presidency/conservation/reclamation | 2026-11-03 | Added 2 internal links from Links to add | 3.3 → 2.3 | 0.8% → 0.9% | 4.2 → 3.9 |
+| /tr/5-big-adventures | 2026-11-03 | Added 2 internal links from Links to add | 2.0 → 1.1 | 1.0% → 0.6% | 6.5 → 6.1 |
+| /tr/rise-to-power/san-juan-hill | 2026-11-03 | Added 2 internal links from Links to add; Title uses 'Battle of San Juan Hill' | 14.8 → 11.4 | 1.4% → 1.1% | 3.7 → 3.7 |
+| /tr/presidency/conservation/bird-reserves | 2026-11-03 | Added 2 internal links from Links to add | 0.8 → 0.6 | 1.5% → 1.0% | 5.4 → 4.7 |
+| /podcast/good-citizen/douglas-brinkley | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.0 | 0.1% → 0.1% | 11.9 → 14.1 |
+| /tr/people/corinne | 2026-11-03 | Added 2 internal links from Links to add | 0.1 → 0.2 | 0.2% → 0.4% | 4.3 → 3.2 |
+| /podcast/good-citizen/eric-liu | 2026-11-03 | Added 2 internal links from Links to add | 0.1 → 0.2 | 0.3% → 1.2% | 7.8 → 6.5 |
+| /tr/quotes/strenuous-life | 2026-11-03 | Added 1 internal link from Links to add | 1.8 → 2.4 | 1.3% → 1.4% | 6.3 → 6.5 |
+| /tr/quotes/citizenship | 2026-11-03 | Added 2 internal links from Links to add | 1.9 → 2.1 | 1.7% → 1.8% | 5.8 → 6.2 |
+| /tr/elkhorn-timeline | 2026-11-03 | Added 2 internal links from Links to add | 0.1 → 0.0 | 1.3% → 0.0% | 8.1 → 7.9 |
+| /tr/people/edith-roosevelt | 2026-11-03 | Added 2 internal links from Links to add | 0.4 → 0.2 | 0.7% → 0.4% | 11.3 → 12.1 |
 | /visit/roosevelt-in-medora | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.0 | 0.8% → 0.0% | 7.4 → 10.2 |
 | /podcast/good-citizen/meg-whitman | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.3 | 0.1% → 0.1% | 11.4 → 11.3 |
-| /tr/speeches/strenuous-life | 2026-11-03 | Added 1 internal link from Links to add | 2.7 → 2.2 | 1.9% → 2.4% | 5.7 → 5.3 |
-| /tr/people/quentin | 2026-11-03 | Added 2 internal links from Links to add | 0.1 → 0.5 | 0.4% → 0.3% | 8.5 → 9.4 |
-| /tr/post-presidency/world-war-i | 2026-11-03 | Added 2 internal links from Links to add | 0.2 → 1.1 | 0.5% → 1.1% | 5.4 → 5.6 |
+| /tr/speeches/strenuous-life | 2026-11-03 | Added 1 internal link from Links to add | 2.7 → 2.2 | 1.9% → 2.3% | 5.7 → 5.4 |
+| /tr/people/quentin | 2026-11-03 | Added 2 internal links from Links to add | 0.1 → 0.5 | 0.4% → 0.2% | 8.5 → 9.5 |
+| /tr/post-presidency/world-war-i | 2026-11-03 | Added 2 internal links from Links to add | 0.2 → 1.0 | 0.5% → 1.1% | 5.4 → 5.7 |
 | /tr/rise-to-power/sagamore-hill | 2026-11-03 | Added 1 internal link from Links to add | 0.4 → 0.2 | 0.9% → 0.1% | 6.9 → 8.4 |
-| /tr/new-york-politics/convention-1884 | 2026-11-03 | Added 2 internal links from Links to add | 0.1 → 0.5 | 0.9% → 1.5% | 6.7 → 7.5 |
-| /about/press/press-releases/sarah-and-ross-perot-jr-foundation-gifts-5-million-theodore-roosevelt | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.0 | 0.9% → 2.3% | 6.4 → 7.3 |
+| /tr/new-york-politics/convention-1884 | 2026-11-03 | Added 2 internal links from Links to add | 0.1 → 0.5 | 0.9% → 1.4% | 6.7 → 7.8 |
+| /about/press/press-releases/sarah-and-ross-perot-jr-foundation-gifts-5-million-theodore-roosevelt | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.0 | 0.9% → 2.2% | 6.4 → 7.4 |
 | /about/press/press-releases/theodore-roosevelt-presidential-library-welcomes-doris-kearns-goodwin | 2026-11-03 | Added 2 internal links from Links to add | 0.0 → 0.0 | 0.7% → 0.0% | 5.3 → 8.8 |
-| /about/foundation | 2026-11-03 | Added 1 internal link from Links to add | 2.5 → 1.9 | 3.7% → 3.9% | 5.5 → 5.6 |
-| /visit/eat | 2026-11-03 | Added 2 internal links from Links to add | 5.8 → 1.9 | 2.7% → 1.8% | 7.2 → 7.7 |
-| /visit/maps | 2026-11-03 | Added 1 internal link from Links to add | 1.7 → 0.4 | 0.5% → 1.3% | 3.9 → 3.4 |
-| /tr/post-presidency/assassination-attempt | 2026-11-03 | Added 2 internal links from Links to add | 0.8 → 1.1 | 0.6% → 0.6% | 8.0 → 7.0 |
-| /research | 2026-11-03 | Added 2 internal links from Links to add | 1.1 → 0.8 | 3.4% → 3.4% | 5.5 → 5.7 |
-| /tr/presidency/white-house-family/white-house-gang | 2026-11-03 | Added 2 internal links from Links to add | 0.0 → 0.2 | 1.9% → 2.1% | 6.0 → 5.4 |
+| /about/foundation | 2026-11-03 | Added 1 internal link from Links to add | 2.5 → 1.9 | 3.7% → 3.9% | 5.5 → 5.7 |
+| /visit/eat | 2026-11-03 | Added 2 internal links from Links to add | 5.8 → 1.9 | 2.7% → 1.9% | 7.2 → 7.7 |
+| /visit/maps | 2026-11-03 | Added 1 internal link from Links to add | 1.7 → 0.4 | 0.5% → 1.4% | 3.9 → 3.4 |
+| /tr/post-presidency/assassination-attempt | 2026-11-03 | Added 2 internal links from Links to add | 0.8 → 1.0 | 0.6% → 0.5% | 8.0 → 7.0 |
+| /research | 2026-11-03 | Added 2 internal links from Links to add | 1.1 → 0.7 | 3.4% → 3.2% | 5.5 → 5.9 |
+| /tr/presidency/white-house-family/white-house-gang | 2026-11-03 | Added 2 internal links from Links to add | 0.0 → 0.2 | 1.9% → 1.9% | 6.0 → 5.4 |
 | /tr/presidency/conservation/governors-conference | 2026-11-03 | Added 2 internal links from Links to add | 0.3 → 0.5 | 3.4% → 6.8% | 4.8 → 4.0 |
-| /tr/rise-to-power/jacob-riis | 2026-11-03 | Added 1 internal link from Links to add | 1.7 → 3.2 | 0.6% → 1.0% | 4.9 → 4.7 |
-| /tr/strenuous-life/explorer | 2026-11-03 | Added 2 internal links from Links to add | 0.1 → 0.1 | 1.1% → 0.4% | 5.0 → 5.6 |
-| /tr/presidency/race | 2026-11-03 | Added 2 internal links from Links to add | 3.8 → 4.1 | 1.2% → 1.5% | 4.4 → 3.8 |
-| /visit/itineraries | 2026-11-03 | Added 1 internal link from Links to add; Link to the I-94 guide | 2.7 → 1.8 | 1.6% → 1.0% | 6.5 → 7.0 |
-| /tr/presidency/executive-power | 2026-11-03 | Added 2 internal links from Links to add | 2.9 → 9.5 | 1.5% → 1.7% | 4.1 → 4.1 |
+| /tr/rise-to-power/jacob-riis | 2026-11-03 | Added 1 internal link from Links to add | 1.7 → 3.1 | 0.6% → 1.0% | 4.9 → 4.8 |
+| /tr/strenuous-life/explorer | 2026-11-03 | Added 2 internal links from Links to add | 0.1 → 0.1 | 1.1% → 0.4% | 5.0 → 6.2 |
+| /tr/presidency/race | 2026-11-03 | Added 2 internal links from Links to add | 3.8 → 4.0 | 1.2% → 1.5% | 4.4 → 3.8 |
+| /visit/itineraries | 2026-11-03 | Added 1 internal link from Links to add; Link to the I-94 guide | 2.7 → 1.8 | 1.6% → 1.0% | 6.5 → 6.8 |
+| /tr/presidency/executive-power | 2026-11-03 | Added 2 internal links from Links to add | 2.9 → 9.1 | 1.5% → 1.7% | 4.1 → 4.2 |
 | /tr/presidency/conservation/national-forests | 2026-11-03 | Added 2 internal links from Links to add | 0.5 → 0.5 | 0.8% → 0.4% | 6.0 → 5.8 |
-| /visit/itineraries/black-hills-loop | 2026-11-03 | Added 1 internal link from Links to add | 0.5 → 0.2 | 1.0% → 0.8% | 8.3 → 8.3 |
+| /visit/itineraries/black-hills-loop | 2026-11-03 | Added 1 internal link from Links to add | 0.5 → 0.2 | 1.0% → 0.8% | 8.3 → 8.5 |
 | /visit/itineraries/7-day-billings-bismarck | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.1 | 0.5% → 0.2% | 8.6 → 8.6 |
-| /tr/10-myths-teddy-bear | 2026-11-03 | Added 1 internal link from Links to add | 5.2 → 4.9 | 0.8% → 0.7% | 5.5 → 6.9 |
-| /tr/post-presidency/bull-moose/platform | 2026-11-03 | Added 1 internal link from Links to add | 8.6 → 8.0 | 0.7% → 0.5% | 5.0 → 4.3 |
-| /tr/for-educators/elementary | 2026-11-03 | Added 1 internal link from Links to add | 1.2 → 0.8 | 2.5% → 2.0% | 6.2 → 6.0 |
-| /tr/people/alice-longworth | 2026-11-03 | Added 1 internal link from Links to add; Title 'Alice Roosevelt Longworth: Theodore Roosev | 3.7 → 4.9 | 0.4% → 0.5% | 8.0 → 6.6 |
-| /tr/tr-save-the-bison | 2026-11-03 | Added 1 internal link from Links to add | 2.1 → 2.4 | 1.5% → 1.5% | 5.1 → 5.2 |
-| /tr/presidency/trust-busting | 2026-11-03 | Added 1 internal link from Links to add; Title 'What Was Trust-Busting? Roosevelt Takes On | 36.2 → 38.6 | 1.3% → 1.6% | 3.4 → 3.2 |
-| /tr/complex-legacy | 2026-11-03 | Added 1 internal link from Links to add | 0.4 → 0.4 | 1.7% → 1.1% | 6.0 → 5.1 |
-| /podcast/good-citizen/susan-berfield | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.0 | 0.5% → 0.2% | 5.6 → 5.5 |
-| /tr/badlands/bad-lands-cow-boy | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.1 | 0.3% → 0.8% | 8.6 → 7.0 |
-| /tr/presidency/great-white-fleet | 2026-11-03 | Added 1 internal link from Links to add; Title 'The Great White Fleet: Roosevelt's Global  | 6.6 → 8.9 | 0.7% → 1.0% | 4.1 → 3.3 |
-| /tr/badlands/ten-facts | 2026-11-03 | Added 1 internal link from Links to add | 0.4 → 0.7 | 1.1% → 1.4% | 5.1 → 5.2 |
-| /podcast/good-citizen/susannah-cahalan | 2026-11-03 | Added 1 internal link from Links to add | 0.3 → 0.5 | 0.2% → 0.2% | 9.2 → 10.4 |
-| /tr/presidency/bully-pulpit | 2026-11-03 | Added 1 internal link from Links to add; Title 'The Bully Pulpit: Meaning, Origin, and Exa | 5.7 → 11.4 | 0.6% → 0.5% | 4.6 → 3.5 |
-| /tr/speeches/man-in-the-arena | 2026-11-03 | Added 1 internal link from Links to add; Title 'Man in the Arena Speech: Citizenship in a  | 25.7 → 61.0 | 2.3% → 3.1% | 5.2 → 5.3 |
-| /tr/complex-legacy/eugenics | 2026-11-03 | Added 1 internal link from Links to add | 3.5 → 3.7 | 2.9% → 3.0% | 4.2 → 4.0 |
-| /tr/people/jacob-riis | 2026-11-03 | Added 1 internal link from Links to add; Title and description aimed at 'who was Jacob Rii | 16.4 → 20.5 | 0.5% → 0.9% | 6.6 → 5.8 |
-| /tr/badlands/maltese-cross | 2026-11-03 | Added 1 internal link from Links to add | 0.5 → 0.0 | 3.1% → 0.2% | 6.5 → 6.4 |
-| /tr/people/elliott | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.2 | 0.0% → 0.9% | 9.4 → 9.9 |
+| /tr/10-myths-teddy-bear | 2026-11-03 | Added 1 internal link from Links to add | 5.2 → 4.7 | 0.8% → 0.7% | 5.5 → 6.9 |
+| /tr/post-presidency/bull-moose/platform | 2026-11-03 | Added 1 internal link from Links to add | 8.6 → 7.8 | 0.7% → 0.5% | 5.0 → 4.3 |
+| /tr/for-educators/elementary | 2026-11-03 | Added 1 internal link from Links to add | 1.2 → 0.8 | 2.5% → 2.0% | 6.2 → 6.2 |
+| /tr/people/alice-longworth | 2026-11-03 | Added 1 internal link from Links to add; Title 'Alice Roosevelt Longworth: Theodore Roosev | 3.7 → 4.8 | 0.4% → 0.5% | 8.0 → 6.6 |
+| /tr/tr-save-the-bison | 2026-11-03 | Added 1 internal link from Links to add | 2.1 → 2.3 | 1.5% → 1.5% | 5.1 → 5.2 |
+| /tr/presidency/trust-busting | 2026-11-03 | Added 1 internal link from Links to add; Title 'What Was Trust-Busting? Roosevelt Takes On | 36.2 → 37.3 | 1.3% → 1.6% | 3.4 → 3.3 |
+| /tr/complex-legacy | 2026-11-03 | Added 1 internal link from Links to add | 0.4 → 0.4 | 1.7% → 1.2% | 6.0 → 5.3 |
+| /podcast/good-citizen/susan-berfield | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.0 | 0.5% → 0.2% | 5.6 → 5.4 |
+| /tr/badlands/bad-lands-cow-boy | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.1 | 0.3% → 0.8% | 8.6 → 7.4 |
+| /tr/presidency/great-white-fleet | 2026-11-03 | Added 1 internal link from Links to add; Title 'The Great White Fleet: Roosevelt's Global  | 6.6 → 8.6 | 0.7% → 1.0% | 4.1 → 3.3 |
+| /tr/badlands/ten-facts | 2026-11-03 | Added 1 internal link from Links to add | 0.4 → 0.7 | 1.1% → 1.5% | 5.1 → 5.2 |
+| /podcast/good-citizen/susannah-cahalan | 2026-11-03 | Added 1 internal link from Links to add | 0.3 → 0.5 | 0.2% → 0.2% | 9.2 → 10.5 |
+| /tr/presidency/bully-pulpit | 2026-11-03 | Added 1 internal link from Links to add; Title 'The Bully Pulpit: Meaning, Origin, and Exa | 5.7 → 11.0 | 0.6% → 0.5% | 4.6 → 3.6 |
+| /tr/speeches/man-in-the-arena | 2026-11-03 | Added 1 internal link from Links to add; Title 'Man in the Arena Speech: Citizenship in a  | 25.7 → 60.8 | 2.3% → 3.1% | 5.2 → 5.3 |
+| /tr/complex-legacy/eugenics | 2026-11-03 | Added 1 internal link from Links to add | 3.5 → 3.7 | 2.9% → 3.0% | 4.2 → 4.1 |
+| /tr/people/jacob-riis | 2026-11-03 | Added 1 internal link from Links to add; Title and description aimed at 'who was Jacob Rii | 16.4 → 19.8 | 0.5% → 0.9% | 6.6 → 5.8 |
+| /tr/badlands/maltese-cross | 2026-11-03 | Added 1 internal link from Links to add | 0.5 → 0.0 | 3.1% → 0.2% | 6.5 → 6.6 |
+| /tr/people/elliott | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.2 | 0.0% → 0.8% | 9.4 → 9.8 |
 | /tr/rise-to-power/vice-presidency | 2026-11-03 | Added 1 internal link from Links to add | 1.9 → 2.3 | 0.7% → 0.8% | 5.4 → 4.9 |
-| /tr/family/elliott-roosevelt | 2026-11-03 | Added 1 internal link from Links to add | 1.1 → 1.7 | 0.5% → 0.8% | 7.5 → 7.4 |
-| /tr/badlands | 2026-11-03 | Added 1 internal link from Links to add; Link to where-to-see | 0.1 → 0.1 | 1.1% → 0.9% | 5.3 → 7.4 |
-| /podcast/good-citizen/carly-fiorina | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.0 | 0.4% → 0.1% | 8.7 → 10.6 |
-| /tr/badlands/medora | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.2 | 0.4% → 0.5% | 7.8 → 8.2 |
-| /virtual | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.0 | 5.1% → 1.7% | 6.3 → 8.3 |
+| /tr/family/elliott-roosevelt | 2026-11-03 | Added 1 internal link from Links to add | 1.1 → 1.7 | 0.5% → 0.7% | 7.5 → 7.4 |
+| /tr/badlands | 2026-11-03 | Added 1 internal link from Links to add; Link to where-to-see | 0.1 → 0.1 | 1.1% → 0.9% | 5.3 → 7.6 |
+| /podcast/good-citizen/carly-fiorina | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.0 | 0.4% → 0.1% | 8.7 → 10.7 |
+| /tr/badlands/medora | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.2 | 0.4% → 0.5% | 7.8 → 8.5 |
+| /virtual | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.0 | 5.1% → 1.6% | 6.3 → 9.9 |
 | /tr/books-and-writings/reader | 2026-11-03 | Added 1 internal link from Links to add | 1.2 → 1.0 | 1.9% → 2.0% | 5.2 → 5.0 |
-| /tr/complex-legacy/race | 2026-11-03 | Added 1 internal link from Links to add | 0.9 → 2.3 | 0.9% → 1.0% | 4.9 → 4.4 |
-| /tr/people/john-muir | 2026-11-03 | Added 1 internal link from Links to add | 1.0 → 1.0 | 0.5% → 0.6% | 7.2 → 6.6 |
-| /tr/complex-legacy/equestrian-statue | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.3 | 1.5% → 0.5% | 5.5 → 5.7 |
+| /tr/complex-legacy/race | 2026-11-03 | Added 1 internal link from Links to add | 0.9 → 2.2 | 0.9% → 0.9% | 4.9 → 4.5 |
+| /tr/people/john-muir | 2026-11-03 | Added 1 internal link from Links to add | 1.0 → 1.0 | 0.5% → 0.6% | 7.2 → 6.7 |
+| /tr/complex-legacy/equestrian-statue | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.3 | 1.5% → 0.5% | 5.5 → 5.8 |
 | /tr/people/ethel | 2026-11-03 | Added 1 internal link from Links to add | 0.3 → 0.4 | 0.3% → 0.4% | 7.8 → 7.0 |
-| /tr/rise-to-power/becoming-president | 2026-11-03 | Added 1 internal link from Links to add | 1.4 → 2.6 | 0.3% → 0.6% | 5.3 → 4.8 |
-| /tr/people/ted-jr | 2026-11-03 | Added 1 internal link from Links to add | 0.5 → 0.6 | 0.1% → 0.1% | 10.2 → 9.9 |
+| /tr/rise-to-power/becoming-president | 2026-11-03 | Added 1 internal link from Links to add | 1.4 → 2.5 | 0.3% → 0.6% | 5.3 → 4.9 |
+| /tr/people/ted-jr | 2026-11-03 | Added 1 internal link from Links to add | 0.5 → 0.6 | 0.1% → 0.1% | 10.2 → 10.0 |
 | /tr/people/mittie | 2026-11-03 | Added 1 internal link from Links to add | 0.3 → 0.3 | 0.6% → 0.4% | 7.5 → 6.8 |
-| /podcast/good-citizen/katherine-gehl | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.3 | 1.1% → 1.9% | 8.2 → 9.1 |
-| /visit/itineraries/7-day-bismarck-rapid-city | 2026-11-03 | Added 1 internal link from Links to add | 0.5 → 0.3 | 0.4% → 0.4% | 8.1 → 8.3 |
-| /tr/early-life/childhood-illness | 2026-11-03 | Added 1 internal link from Links to add | 2.3 → 3.6 | 1.8% → 2.2% | 4.0 → 3.6 |
-| /tr/presidency/square-deal | 2026-11-03 | Added 1 internal link from Links to add; Truncated description fixed; Three Cs heading; Sp | 20.7 → 53.5 | 0.6% → 1.4% | 4.4 → 3.1 |
+| /podcast/good-citizen/katherine-gehl | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.3 | 1.1% → 1.8% | 8.2 → 9.4 |
+| /visit/itineraries/7-day-bismarck-rapid-city | 2026-11-03 | Added 1 internal link from Links to add | 0.5 → 0.3 | 0.4% → 0.4% | 8.1 → 8.6 |
+| /tr/early-life/childhood-illness | 2026-11-03 | Added 1 internal link from Links to add | 2.3 → 3.6 | 1.8% → 2.2% | 4.0 → 3.7 |
+| /tr/presidency/square-deal | 2026-11-03 | Added 1 internal link from Links to add; Truncated description fixed; Three Cs heading; Sp | 20.7 → 51.7 | 0.6% → 1.4% | 4.4 → 3.1 |
 | /tr/presidency/conservation/john-muir | 2026-11-03 | Added 1 internal link from Links to add | 3.2 → 3.9 | 1.1% → 1.4% | 4.5 → 4.1 |
-| /tr/myths | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.3 | 0.5% → 3.3% | 8.0 → 7.2 |
-| /tr/early-life/young-naturalist | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.5 | 0.9% → 2.6% | 4.9 → 5.6 |
-| /tr/presidency/cabinet | 2026-11-03 | Added 1 internal link from Links to add | 1.0 → 1.8 | 1.1% → 1.5% | 5.0 → 5.3 |
-| /tr/people/booker-t-washington | 2026-11-03 | Added 1 internal link from Links to add | 0.4 → 2.0 | 0.2% → 0.3% | 9.4 → 8.2 |
-| /project/design | 2026-11-03 | Added 1 internal link from Links to add | 5.5 → 2.9 | 3.7% → 2.4% | 4.5 → 5.1 |
-| /tr/early-life/family-travels | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.3 | 1.4% → 1.1% | 5.2 → 5.6 |
-| /podcast/good-citizen/adam-met-climate-action-musical-stardom-and-art-building-movement | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.0 | 0.0% → 0.0% | 11.5 → 11.6 |
+| /tr/myths | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.3 | 0.5% → 3.0% | 8.0 → 7.1 |
+| /tr/early-life/young-naturalist | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.6 | 0.9% → 2.9% | 4.9 → 5.7 |
+| /tr/presidency/cabinet | 2026-11-03 | Added 1 internal link from Links to add | 1.0 → 1.7 | 1.1% → 1.5% | 5.0 → 5.3 |
+| /tr/people/booker-t-washington | 2026-11-03 | Added 1 internal link from Links to add | 0.4 → 1.9 | 0.2% → 0.3% | 9.4 → 8.3 |
+| /project/design | 2026-11-03 | Added 1 internal link from Links to add | 5.5 → 2.9 | 3.7% → 2.4% | 4.5 → 5.0 |
+| /tr/early-life/family-travels | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.3 | 1.4% → 1.3% | 5.2 → 5.6 |
+| /podcast/good-citizen/adam-met-climate-action-musical-stardom-and-art-building-movement | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.0 | 0.0% → 0.0% | 11.5 → 11.5 |
 | /tr/conservation | 2026-11-03 | Added 1 internal link from Links to add | 1.1 → 0.9 | 1.0% → 1.1% | 7.2 → 7.4 |
-| /tr/speeches/confession-of-faith | 2026-11-03 | Added 1 internal link from Links to add | 0.5 → 1.4 | 1.1% → 2.0% | 7.0 → 8.8 |
-| /podcast/good-citizen/senator-mitt-romney-formative-moments-presidential-leadership-and-question | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.1 | 0.1% → 0.3% | 7.7 → 8.5 |
-| /tr/homes-and-places | 2026-11-03 | Added 1 internal link from Links to add | 1.2 → 1.4 | 1.1% → 1.4% | 5.9 → 5.4 |
-| /tr/early-life/civil-war | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.5 | 0.6% → 1.2% | 5.1 → 4.4 |
+| /tr/speeches/confession-of-faith | 2026-11-03 | Added 1 internal link from Links to add | 0.5 → 1.3 | 1.1% → 2.0% | 7.0 → 9.1 |
+| /podcast/good-citizen/senator-mitt-romney-formative-moments-presidential-leadership-and-question | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.1 | 0.1% → 0.3% | 7.7 → 8.4 |
+| /tr/homes-and-places | 2026-11-03 | Added 1 internal link from Links to add | 1.2 → 1.3 | 1.1% → 1.4% | 5.9 → 5.5 |
+| /tr/early-life/civil-war | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.5 | 0.6% → 1.1% | 5.1 → 4.4 |
 | /tr/early-life/day-in-the-life | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.0 | 0.6% → 0.3% | 6.9 → 8.3 |
-| /visit/national-park | 2026-11-03 | Added 1 internal link from Links to add; Visit length, restaurant name; link to where-to-s | 4.4 → 2.5 | 0.6% → 0.4% | 8.1 → 8.9 |
-| /tr/people/gifford-pinchot | 2026-11-03 | Added 1 internal link from Links to add | 0.3 → 0.4 | 0.9% → 0.5% | 6.3 → 6.3 |
-| /tr/post-presidency/bull-moose | 2026-11-03 | Added 1 internal link from Links to add | 5.6 → 6.8 | 0.6% → 0.6% | 4.6 → 4.7 |
-| /visit/hiking | 2026-11-03 | Added 1 internal link from Links to add | 0.4 → 0.3 | 0.7% → 0.7% | 7.1 → 7.4 |
-| /beam-signing-ceremony | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.0 | 0.0% → 1.5% | 7.9 → 5.9 |
-| /project/native-plant-project | 2026-11-03 | Added 1 internal link from Links to add | 0.5 → 0.5 | 0.9% → 3.0% | 4.6 → 6.8 |
+| /visit/national-park | 2026-11-03 | Added 1 internal link from Links to add; Visit length, restaurant name; link to where-to-s | 4.4 → 2.4 | 0.6% → 0.4% | 8.1 → 8.9 |
+| /tr/people/gifford-pinchot | 2026-11-03 | Added 1 internal link from Links to add | 0.3 → 0.4 | 0.9% → 0.5% | 6.3 → 6.4 |
+| /tr/post-presidency/bull-moose | 2026-11-03 | Added 1 internal link from Links to add | 5.6 → 6.5 | 0.6% → 0.6% | 4.6 → 4.7 |
+| /visit/hiking | 2026-11-03 | Added 1 internal link from Links to add | 0.4 → 0.3 | 0.7% → 0.8% | 7.1 → 7.6 |
+| /beam-signing-ceremony | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.0 | 0.0% → 1.5% | 7.9 → 6.0 |
+| /project/native-plant-project | 2026-11-03 | Added 1 internal link from Links to add | 0.5 → 0.5 | 0.9% → 3.1% | 4.6 → 6.7 |
 | /tr/homes-and-places/tr-national-park | 2026-11-03 | Added 1 internal link from Links to add | 0.5 → 0.9 | 0.7% → 1.0% | 7.1 → 8.6 |
-| /visit/hunting-fishing | 2026-11-03 | Added 1 internal link from Links to add | 0.8 → 1.1 | 1.1% → 1.5% | 7.3 → 6.7 |
-| /about/mission | 2026-11-03 | Added 1 internal link from Links to add | 0.4 → 0.1 | 2.3% → 0.8% | 4.7 → 2.8 |
+| /visit/hunting-fishing | 2026-11-03 | Added 1 internal link from Links to add | 0.8 → 1.1 | 1.1% → 1.6% | 7.3 → 6.7 |
+| /about/mission | 2026-11-03 | Added 1 internal link from Links to add | 0.4 → 0.1 | 2.3% → 0.7% | 4.7 → 2.7 |
 | /tr/rise-to-power/civil-service | 2026-11-03 | Added 1 internal link from Links to add | 2.1 → 1.6 | 0.6% → 0.3% | 5.3 → 5.4 |
-| /tr/badlands/elkhorn-ranch | 2026-11-03 | Added 1 internal link from Links to add | 0.6 → 0.6 | 0.8% → 0.7% | 7.6 → 7.0 |
-| /visit/stargazing | 2026-11-03 | Added 1 internal link from Links to add | 0.4 → 0.3 | 1.3% → 1.1% | 6.2 → 6.2 |
-| /podcast/good-citizen/dr-vivek-murthy-loneliness-staying-human-and-what-true-success-looks | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.1 | 1.0% → 1.3% | 10.4 → 21.4 |
-| /podcast/good-citizen/secretary-deb-haaland | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 1.5 | 0.9% → 1.0% | 7.5 → 7.6 |
-| /visit/itineraries/river-road | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.1 | 0.7% → 1.1% | 7.3 → 6.9 |
-| /tr/presidency/white-house-workers | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.5 | 1.4% → 0.7% | 6.5 → 7.3 |
-| /podcast/good-citizen/matthew-barzun | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.0 | 0.9% → 0.0% | 8.5 → 7.9 |
+| /tr/badlands/elkhorn-ranch | 2026-11-03 | Added 1 internal link from Links to add | 0.6 → 0.6 | 0.8% → 0.7% | 7.6 → 7.3 |
+| /visit/stargazing | 2026-11-03 | Added 1 internal link from Links to add | 0.4 → 0.4 | 1.3% → 1.6% | 6.2 → 6.3 |
+| /podcast/good-citizen/dr-vivek-murthy-loneliness-staying-human-and-what-true-success-looks | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.1 | 1.0% → 1.2% | 10.4 → 21.8 |
+| /podcast/good-citizen/secretary-deb-haaland | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 1.4 | 0.9% → 0.9% | 7.5 → 7.6 |
+| /visit/itineraries/river-road | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.1 | 0.7% → 1.1% | 7.3 → 7.1 |
+| /tr/presidency/white-house-workers | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.5 | 1.4% → 0.8% | 6.5 → 7.5 |
+| /podcast/good-citizen/matthew-barzun | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.0 | 0.9% → 0.0% | 8.5 → 8.0 |
 | /tr/early-life/father | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.6 | 0.5% → 0.5% | 6.7 → 7.6 |
-| /visit/camping | 2026-11-03 | Added 1 internal link from Links to add | 0.8 → 0.4 | 1.4% → 0.7% | 7.5 → 7.5 |
-| /tr/presidency/conservation/antiquities-act | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 1.2 | 0.9% → 0.7% | 6.1 → 6.1 |
-| /visit/trolley | 2026-11-03 | Added 1 internal link from Links to add | 0.3 → 0.0 | 1.6% → 0.6% | 6.9 → 8.7 |
-| /tr/badlands/landscape | 2026-11-03 | Added 1 internal link from Links to add | 0.3 → 0.8 | 0.6% → 1.3% | 5.9 → 6.2 |
-| /visit/little-missouri-river | 2026-11-03 | Added 1 internal link from Links to add | 0.4 → 0.5 | 1.1% → 1.5% | 7.8 → 6.4 |
+| /visit/camping | 2026-11-03 | Added 1 internal link from Links to add | 0.8 → 0.4 | 1.4% → 0.7% | 7.5 → 7.6 |
+| /tr/presidency/conservation/antiquities-act | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 1.2 | 0.9% → 0.7% | 6.1 → 6.2 |
+| /visit/trolley | 2026-11-03 | Added 1 internal link from Links to add | 0.3 → 0.0 | 1.6% → 0.5% | 6.9 → 8.6 |
+| /tr/badlands/landscape | 2026-11-03 | Added 1 internal link from Links to add | 0.3 → 0.7 | 0.6% → 1.2% | 5.9 → 6.4 |
+| /visit/little-missouri-river | 2026-11-03 | Added 1 internal link from Links to add | 0.4 → 0.5 | 1.1% → 1.5% | 7.8 → 6.5 |
 | /podcast/good-citizen/ben-jealous | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.0 | 0.0% → 0.0% | 10.2 → 11.2 |
-| /podcast/good-citizen/dan-harris | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.0 | 0.0% → 0.5% | 8.8 → 8.3 |
-| /visit/outdoors | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.4 | 1.4% → 3.3% | 6.6 → 5.7 |
-| /visit/biking | 2026-11-03 | Added 1 internal link from Links to add | 0.3 → 0.1 | 2.1% → 1.0% | 7.3 → 9.1 |
-| /visit/wildlife | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.4 | 0.6% → 1.2% | 7.8 → 7.4 |
+| /podcast/good-citizen/dan-harris | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.0 | 0.0% → 0.5% | 8.8 → 8.6 |
+| /visit/outdoors | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.4 | 1.4% → 3.5% | 6.6 → 5.8 |
+| /visit/biking | 2026-11-03 | Added 1 internal link from Links to add | 0.3 → 0.1 | 2.1% → 0.9% | 7.3 → 9.5 |
+| /visit/wildlife | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.4 | 0.6% → 1.2% | 7.8 → 7.5 |
 | /project | 2026-11-03 | Added 1 internal link from Links to add; Title 'Building the Library: Design, Values and S | 5.0 → 1.6 | 0.5% → 0.2% | 2.4 → 2.6 |
-| /tr/people/leonard-wood | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.8 | 0.2% → 0.4% | 8.8 → 6.6 |
-| /podcast/good-citizen/katharine-hayhoe | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.1 | 0.0% → 2.1% | 8.5 → 8.0 |
-| /visit/itineraries/weekend-drives/fargo | 2026-11-03 | Added 1 internal link from Links to add | 0.6 → 0.4 | 1.1% → 1.0% | 5.0 → 5.7 |
+| /tr/people/leonard-wood | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.9 | 0.2% → 0.5% | 8.8 → 6.8 |
+| /podcast/good-citizen/katharine-hayhoe | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.1 | 0.0% → 2.0% | 8.5 → 8.7 |
+| /visit/itineraries/weekend-drives/fargo | 2026-11-03 | Added 1 internal link from Links to add | 0.6 → 0.3 | 1.1% → 1.0% | 5.0 → 5.7 |
 | /about/press/press-releases/trplf-elects-spencer-zwick-board | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.0 | 1.6% → 0.0% | 4.3 → 4.1 |
-| /visit/itineraries/weekend-drives/bismarck | 2026-11-03 | Added 1 internal link from Links to add | 0.5 → 0.8 | 1.0% → 2.3% | 5.1 → 4.2 |
-| /tr/presidency/second-term | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.5 | 1.8% → 1.7% | 6.0 → 4.8 |
-| /tr/books-and-writings | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.3 | 0.8% → 1.3% | 8.7 → 9.0 |
-| /tr/badlands/frontier-life | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.2 | 0.8% → 0.8% | 6.5 → 6.1 |
-| /about/trustees/beth-laski | 2026-11-03 | Added 1 internal link from Links to add | 0.8 → 0.4 | 8.2% → 5.9% | 9.8 → 9.2 |
-| /about/press/press-releases/theodore-roosevelt-presidential-library-launches-good-citizen-podcast | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.0 | 0.0% → 0.0% | 5.9 → 5.9 |
-| /about/presidential-library-system | 2026-11-03 | Added 1 internal link from Links to add | 0.6 → 0.4 | 2.3% → 1.0% | 6.2 → 7.0 |
+| /visit/itineraries/weekend-drives/bismarck | 2026-11-03 | Added 1 internal link from Links to add | 0.5 → 0.7 | 1.0% → 2.2% | 5.1 → 4.3 |
+| /tr/presidency/second-term | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.5 | 1.8% → 1.8% | 6.0 → 4.8 |
+| /tr/books-and-writings | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.3 | 0.8% → 1.3% | 8.7 → 9.1 |
+| /tr/badlands/frontier-life | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.2 | 0.8% → 0.7% | 6.5 → 6.1 |
+| /about/trustees/beth-laski | 2026-11-03 | Added 1 internal link from Links to add | 0.8 → 0.3 | 8.2% → 5.8% | 9.8 → 10.3 |
+| /about/press/press-releases/theodore-roosevelt-presidential-library-launches-good-citizen-podcast | 2026-11-03 | Added 1 internal link from Links to add | 0.0 → 0.0 | 0.0% → 0.0% | 5.9 → 10.0 |
+| /about/presidential-library-system | 2026-11-03 | Added 1 internal link from Links to add | 0.6 → 0.4 | 2.3% → 0.9% | 6.2 → 7.1 |
 | /about/press/press-releases/trplf-announces-100-million-commitments-unlocks-50-million-state | 2026-11-03 | Added 1 internal link from Links to add | 0.2 → 0.0 | 2.8% → 0.0% | 4.9 → 4.0 |
-| /tr/new-york-politics | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.0 | 0.9% → 0.4% | 7.0 → 7.0 |
-| /tr/tr-importance | 2026-11-03 | Title 'What Was Theodore Roosevelt Known For?'; typo fix | 12.9 → 15.2 | 1.0% → 1.0% | 4.9 → 4.8 |
+| /tr/new-york-politics | 2026-11-03 | Added 1 internal link from Links to add | 0.1 → 0.0 | 0.9% → 0.4% | 7.0 → 7.1 |
+| /tr/tr-importance | 2026-11-03 | Title 'What Was Theodore Roosevelt Known For?'; typo fix | 12.9 → 14.7 | 1.0% → 1.0% | 4.9 → 4.9 |
 
 ## Drafted recommendations (Gemini (gemini-3.8-flash), 2026-11-23T13:09:24+00:00)
 **AI visibility:** The Library reliably wins direct searches and driving routes on ChatGPT, but drops off the map for rainy-day visits, museum lists, and most Gemini travel prompts.
@@ -1219,134 +1218,134 @@ Most fixes are one change to a Drupal template per content type (ask FiveJars); 
 | TR history: speeches | Article | 6 | 6 | 0 | Add Article JSON-LD with an 'about' CreativeWork (the speech, author: Theodore Roosevelt). |
 
 ## Ticket checkout (GA4, rates only)
-Checkout completion – (prior –); store visitors who buy 15% (prior 39%); ticket page to store 41%. Steps the store doesn't report: view_item, add_to_cart, begin_checkout, add_payment_info.
+Checkout completion – (prior –); store visitors who buy 14% (prior 38%); ticket page to store 40%. Steps the store doesn't report: view_item, add_to_cart, begin_checkout, add_payment_info.
 
-Store frustration signals (last 3 days, Clarity): dead clicks 4.6% of sessions, rage clicks 0.0%, quick backs 4.6%, scroll depth 31.5%.
+Store frustration signals (last 3 days, Clarity): dead clicks 5.0% of sessions, rage clicks 0.1%, quick backs 4.6%, scroll depth 31.6%.
 
 | Store page | Dead % | Rage % | Quick back % | Scroll % |
 |---|---|---|---|---|
-| visit/national-park | 0 | 0 | 0 | 4 |
-| orders/tickets | 0 | 0 | 0 | 99.5 |
-| visit/itineraries/north-on-29 | 0 | 0 | 0 | 8 |
-| holidaytrees | 0 | 0 | 0 | 2 |
-| tickets | 0 | 0 | 0 | 27 |
-| visit/itineraries/presidential-libraries | 0 | 0 | 0 | 5 |
-| visit/itineraries/3-days-medora | 0 | 0 | 0 | 28 |
-| visit/exhibits/kennerly | 0 | 0 | 0 | 73.8 |
-| visit/itineraries/chicago-badlands | 0 | 0 | 0 | 13 |
-| calendar | 0 | 0 | 33.3 | 34.6 |
-| tr/presidency/race | 0 | 0 | 0 | 22 |
+| orders/tickets | 0 | 0 | 0 | 79.5 |
+| tickets | 0 | 0 | 0 | 20 |
+| holidaytrees | 0 | 0 | 0 | 6 |
+| visit/itineraries/north-on-29 | 0 | 0 | 0 | 9 |
+| visit/itineraries/3-days-medora | 0 | 0 | 0 | 16 |
+| visit/lodging/availability | 0 | 0 | 0 | 10 |
+| visit/exhibits/kennerly | 0 | 0 | 0 | 100 |
 | membership/join | 0 | 0 | 0 | 100 |
+| visit/itineraries/presidential-libraries | 0 | 0 | 0 | 10 |
+| visit/national-park | 0 | 0 | 0 | 19 |
 | legal/terms | 0 | 0 | 0 | 100 |
-| calendar/special-event/america-beautiful-film-screening | 0 | 0 | 100 | 100 |
-| video/view/1nogFWdneOw | 0 | 0 | 0 | 75.5 |
-| tr/people | 0 | 0 | 100 | 32.7 |
-| / | 100 | 0 | 0 | 22 |
-| about/careers | 0 | 0 | 0 | 63 |
-| visit/itineraries/roosevelt-triangle | 0 | 0 | 0 | 25 |
-| visit | 0 | 0 | 100 | 16 |
-| calendar/special-event/elkhorn-evenings | 0 | 0 | 0 | 29 |
-| holiday-2026 | 0 | 0 | 0 | 8 |
-| tr/badlands/elkhorn-ranch | 0 | 0 | 0 | 5 |
-| support | 0 | 0 | 0 | 6.8 |
-| tr/rise-to-power/boone-and-crockett | 0 | 0 | 0 | 6 |
-| tr/fake-quotes | 28.6 | 0 | 0 | 62.5 |
-| calendar/special-event/visit-santa-claus | 0 | 0 | 0 | 58 |
-| tr/quotes | 0 | 0 | 0 | 27 |
-| video/view/fPZD2xLBXZs | 0 | 0 | 0 | 45 |
+| video/view/1nogFWdneOw | 0 | 0 | 0 | 74.2 |
+| holiday-2026 | 0 | 0 | 0 | 20 |
+| / | 0 | 0 | 0 | 35 |
 | checkout/process | 100 | 0 | 0 | 100 |
-| staff-members/keah-munsen | 0 | 0 | 0 | 58 |
-| tr/tr-mount-rushmore | 0 | 0 | 0 | 29.2 |
+| quiz/pets | 0 | 0 | 0 | 100 |
+| private-events | 0 | 0 | 0 | 40 |
+| calendar/special-event/elkhorn-evenings | 0 | 0 | 0 | 33 |
+| visit | 0 | 0 | 100 | 30 |
+| visit/itineraries/chicago-badlands | 0 | 0 | 0 | 4 |
+| support | 0 | 0 | 0 | 7.6 |
+| tr/rise-to-power/boone-and-crockett | 0 | 0 | 0 | 6 |
+| tr/fake-quotes | 28.6 | 0 | 0 | 66.9 |
+| calendar/special-event/visit-santa-claus | 0 | 0 | 0 | 58 |
+| orders/calendar | 50 | 0 | 50 | 100 |
+| tr/tr-mount-rushmore | 0 | 0 | 0 | 30.3 |
+| tr/people/leonard-wood | 0 | 0 | 0 | 87 |
 | bullet-speech | 0 | 0 | 0 | 87 |
 | visit/planner | 0 | 0 | 0 | 100 |
+| visit/itineraries/one-day | 0 | 0 | 0 | 9 |
 | video/view/FH2iglgaMZE | 0 | 0 | 0 | 39 |
-| checkout/confirm | 11.1 | 0 | 22.2 | 99.8 |
+| checkout/confirm | 7.1 | 0 | 14.3 | 99.8 |
 | visit/wildlife | 0 | 0 | 0 | 89 |
 | tr/new-york-politics/double-tragedy | 0 | 0 | 0 | 7 |
-| tr/rise-to-power/jacob-riis | 50 | 0 | 0 | 67.7 |
 | about/submission-policy | 0 | 0 | 0 | 73 |
+| calendar | 0 | 0 | 0 | 64 |
 | orders/forms | 0 | 0 | 0 | 100 |
+| tr/quotes | 0 | 0 | 0 | 27 |
+| tr/teddy-nickname | 0 | 0 | 0 | 4 |
 | events/detail | 0 | 0 | 0 | 100 |
-| tr/presidency/foreign-policy | 0 | 0 | 0 | 28 |
-| visit/one-medora | 0 | 0 | 100 | 100 |
+| tr/presidency/foreign-policy | 0 | 0 | 0 | 63 |
 | visit/groups/field-trips | 0 | 0 | 0 | 58 |
-| private-events | 0 | 0 | 0 | 6 |
-| tr/presidency/executive-actions/action | 0 | 0 | 100 | 100 |
-| visit/faq/tickets | 0 | 0 | 0 | 70.3 |
-| quiz/presidency | 0 | 0 | 0 | 100 |
+| visit/one-medora | 0 | 0 | 50 | 71 |
+| tr/presidency/executive-actions/action | 0 | 0 | 0 | 100 |
+| visit/faq/tickets | 0 | 0 | 0 | 75.3 |
+| podcast/good-citizen/bradford-fitch | 0 | 0 | 0 | 13 |
 | tr/early-life/harvard | 0 | 0 | 0 | 26 |
-| tr/presidency | 0 | 0 | 0 | 24.7 |
-| tr/kids-timeline | 0 | 0 | 0 | 43 |
+| tr/presidency | 0 | 0 | 0 | 32.5 |
+| tr/kids-timeline | 0 | 0 | 0 | 25 |
 | visit/camping | 0 | 0 | 0 | 18 |
+| tr/5-big-adventures | 100 | 0 | 0 | 3 |
+| visit/itineraries/13-day-denver-wyoming | 0 | 0 | 0 | 4 |
+| tr/complex-legacy/equestrian-statue | 0 | 0 | 0 | 22 |
 | visit/maps/print | 100 | 0 | 0 | 29 |
-| tr/presidency/conservation | 0 | 0 | 0 | 79 |
+| tr/presidency/conservation | 50 | 0 | 0 | 46.5 |
 | tr/presidency/executive-actions | 50 | 0 | 50 | 63.3 |
-| video/view/dygTIx64zaE | 0 | 0 | 0 | 65 |
-| contact | 50 | 0 | 0 | 85.8 |
-| visit/hunting-fishing | 0 | 0 | 0 | 47 |
+| contact | 0 | 0 | 20 | 80.8 |
+| tr/badlands/ten-facts | 0 | 0 | 0 | 82 |
+| video/view/gPqE13bB8YI | 0 | 0 | 0 | 57 |
 | visit/national-park/trip-planner | 0 | 0 | 0 | 43 |
-| tr/presidency/elections | 0 | 0 | 0 | 15 |
-| tr/quotes/citizenship | 0 | 0 | 0 | 84.7 |
-| visit/exhibits/artificial-intelligence | 0 | 0 | 0 | 7 |
+| tr/quotes/citizenship | 100 | 0 | 0 | 67 |
 | tr/early-life/family-travels | 0 | 0 | 0 | 21 |
-| tr/family/fdr-connection | 5.9 | 0 | 0 | 45.2 |
-| visit/tours | 0 | 0 | 0 | 51 |
+| tr/family/fdr-connection | 15 | 0 | 0 | 49.8 |
+| visit/tours | 0 | 0 | 0 | 53.4 |
+| video/tr-history | 0 | 0 | 100 | 98 |
 | visit/itineraries/weekend-drives | 0 | 0 | 0 | 8 |
-| about/presidential-library-system | 0 | 0 | 0 | 100 |
+| tr/post-presidency/river-of-doubt | 0 | 0 | 0 | 100 |
+| about/trustees | 0 | 0 | 0 | 100 |
 | search | 0 | 0 | 100 | 100 |
-| tr/presidency/panama-canal | 0 | 0 | 0 | 64 |
+| tr/presidency/panama-canal | 0 | 0 | 0 | 34.5 |
 | tr/quotes/strenuous-life | 0 | 0 | 0 | 4 |
-| podcast/good-citizen/leah-hunt-hendrix | 0 | 0 | 0 | 8 |
-| project/sustainability | 16.7 | 0 | 0 | 46.8 |
+| calendar/daily-activity/free-final-hour | 0 | 0 | 0 | 69 |
+| project/sustainability | 0 | 0 | 0 | 99 |
 | podcast/good-citizen/mike-rowe | 0 | 0 | 0 | 20 |
 | membership | 0 | 0 | 0 | 69 |
-| visit/directions | 14.3 | 0 | 14.3 | 21.5 |
-| orders/calendar | 50 | 0 | 50 | 100 |
-| visit/eat | 0 | 0 | 0 | 67.7 |
-| visit/shopping | 0 | 0 | 0 | 12 |
+| visit/directions | 10 | 0 | 10 | 22.3 |
+| visit/eat | 0 | 0 | 0 | 70.8 |
 | tr/conservation | 0 | 0 | 0 | 47 |
 | calendar/special-event | 0 | 0 | 0 | 10 |
-| auth/members | 20 | 0 | 20 | 99.7 |
+| auth/members | 0 | 0 | 25 | 99 |
+| tr/presidency/conservation/national-monuments | 100 | 0 | 0 | 15 |
 | visit/itineraries | 0 | 0 | 0 | 34 |
-| calendar/specialty-tour/theodore-roosevelt-and-american-empire-tour | 0 | 0 | 0 | 100 |
 | membership/neighbor | 0 | 0 | 0 | 83 |
-| tr/early-life/family-roots | 0 | 0 | 0 | 13 |
-| calendar/specialty-tour | 100 | 0 | 100 | 86 |
-| staff-members | 0 | 0 | 0 | 93 |
 | tr/presidency/executive-actions/story | 0 | 0 | 0 | 100 |
 | calendar/special-event/butchery-workshop | 0 | 0 | 0 | 56 |
-| about/trustees/victoria-chambers | 0 | 0 | 0 | 58 |
+| calendar/specialty-tour | 0 | 0 | 0 | 89 |
 | tr/labor-day | 0 | 0 | 0 | 23 |
-| visit/tickets/plan-ahead | 0 | 0 | 0 | 66 |
-| video/view/gPqE13bB8YI | 0 | 0 | 0 | 57 |
+| visit/tickets/plan-ahead | 0 | 0 | 0 | 96 |
+| visit/national-park/elkhorn-ranch | 0 | 0 | 0 | 98 |
+| visit/faq | 0 | 0 | 0 | 100 |
 | tr/quotes/leadership | 100 | 0 | 0 | 89 |
 | tr/elkhorn | 0 | 0 | 0 | 42 |
-| midwinter-table | 0 | 0 | 0 | 46.2 |
-| tr/legacy/the-library | 50 | 0 | 0 | 96 |
-| digital-guide | 0 | 0 | 0 | 48 |
-| tr/holidays | 0 | 0 | 6.7 | 55.6 |
+| midwinter-table | 0 | 0 | 0 | 65 |
+| tr/legacy/the-library | 0 | 0 | 0 | 94 |
+| tr/holidays | 0 | 0 | 6.2 | 57.8 |
 | quiz | 0 | 0 | 0 | 68 |
 | tr/legacy | 0 | 0 | 0 | 25.5 |
-| visit/exhibits | 0 | 0 | 0 | 24 |
-| tr/tr-shot | 0 | 0 | 0 | 35 |
-| video/view/WtudRvSwG3w | 0 | 0 | 0 | 26 |
+| visit/exhibits | 0 | 0 | 0 | 10 |
+| tr/tr-shot | 0 | 0 | 0 | 21 |
 | staff-members/jacob-simpson | 0 | 0 | 0 | 68 |
-| calendar/specialty-tour/badlands-landscape-tour | 0 | 0 | 0 | 79 |
-| calendar/special-event/holiday-open-house | 0 | 0 | 0 | 100 |
 | tr/books-and-writings | 0 | 0 | 0 | 21 |
-| visit/itineraries/13-day-denver-wyoming | 0 | 0 | 0 | 3 |
-| tr/rise-to-power/rough-riders | 0 | 0 | 0 | 9 |
+| about/trustees/dr-chevy-humphrey | 0 | 0 | 0 | 54 |
+| tr/rise-to-power/rough-riders | 0 | 0 | 0 | 34 |
 | tr/thanksgiving | 0 | 0 | 0 | 100 |
+| tickets/terms | 0 | 0 | 0 | 48 |
 | membership/detail | 0 | 0 | 0 | 88 |
-| visit/hiking | 0 | 0 | 0 | 11 |
+| visit/hiking | 0 | 0 | 0 | 13.5 |
 | tr/elkhorn-timeline | 0 | 0 | 0 | 88 |
-| tr/early-life/childhood-illness | 0 | 0 | 100 | 71 |
+| tr/early-life/childhood-illness | 0 | 0 | 33.3 | 73.2 |
+| video/view/3i6j26fH7JE | 0 | 0 | 0 | 17 |
+| visit/biking | 0 | 0 | 0 | 5 |
 | tr/new-years-day | 0 | 0 | 0 | 17 |
-| visit/lodging | 33.3 | 0 | 16.7 | 29.3 |
-| tr/presidency/conservation/reclamation | 33.3 | 0 | 0 | 51.9 |
+| visit/lodging | 50 | 0 | 33.3 | 28.6 |
+| tr/presidency/conservation/reclamation | 33.3 | 0 | 0 | 50.9 |
 | tr/complex-legacy | 0 | 0 | 0 | 27 |
 | tr/speeches/strenuous-life | 0 | 0 | 0 | 89 |
 | tr/new-york-politics | 0 | 0 | 0 | 99 |
+| staff-members/blakely-page | 0 | 0 | 0 | 97 |
+| staff-members/sigrid-letcher | 0 | 0 | 0 | 63 |
+| tr/presidency/food-and-drug | 0 | 0 | 0 | 76 |
+| tr/homes-and-places/sagamore-hill | 0 | 0 | 0 | 92 |
+| video | 0 | 0 | 50 | 54 |
 
 ## Tracking changes made automatically
 Rules and caps: config/tracking.yml. Keep an item permanently by copying it into config/keywords.yml or config/ai_prompts.yml; block it via tracking.yml exclude.
