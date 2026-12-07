@@ -1,767 +1,474 @@
 {
- "updated": "2026-11-30T13:13:27+00:00",
+ "updated": "2026-12-07T13:17:50+00:00",
  "pages": [
   {
    "page": "https://www.trlibrary.com/tr/presidency/brownsville",
    "written_by": "Gemini (gemini-3.8-flash)",
-   "summary": "With over 140,000 impressions and only two clicks for 'brownsville affair', the page needs a more compelling title and meta description with a clear reason to click, plus a quick-reference summary box to capture search engines and AI answer engines.",
+   "summary": "With over 200,000 impressions and position 2.5 for 'brownsville affair' yielding only 3 clicks, the page urgently needs an engaging, search-focused meta description and an upfront summary answering key questions like the names of the affair and Roosevelt's role.",
    "title": {
-    "suggested": "The Brownsville Affair: Roosevelt and the 25th Infantry",
-    "why": "Puts high-volume search terms first, stays within 60 characters, and clearly frames Roosevelt's role and the soldiers involved."
+    "suggested": "The Brownsville Affair: Theodore Roosevelt & 25th Infantry",
+    "why": "At 57 characters, it places the primary search term first and pairs it with Theodore Roosevelt and the 25th Infantry Regiment to improve click-through from top search positions."
    },
    "meta_description": {
-    "suggested": "Discover how Theodore Roosevelt discharged 167 Black soldiers without trial in 1906, sparking a national fight that took 66 years to right.",
-    "why": "Reduces length to 142 characters (within the 120-155 limit) and adds an active hook and reason to click."
+    "suggested": "Explore how a 1906 Texas shooting led Theodore Roosevelt to discharge 167 Black soldiers without trial—and why it took 66 years to clear their names.",
+    "why": "Fits in 151 characters, highlights the central conflict and long path to justice, and gives readers a clear reason to click."
    },
    "content_additions": [
     {
-     "for_query": "brownsville incident",
-     "suggestion": "Add a brief note in the introduction explaining that the event is also commonly referred to as the Brownsville Incident or Brownsville Raid, helping searchers looking under alternate historical names.",
-     "draft": "Often called the Brownsville incident or Brownsville raid in contemporary press reports, the episode became a national flashpoint over presidential power and civil rights."
+     "for_query": "brownsville raid",
+     "suggestion": "Add a brief explanatory note in the opening section clarifying that the event is also known as the Brownsville Raid, the Brownsville Incident, or the Brownsville Affray.",
+     "draft": "Often referred to as the Brownsville Raid, the Brownsville Incident, or the Brownsville Affray, the event remains one of the most disputed and consequential episodes of Roosevelt's presidency."
     },
     {
-     "for_query": "brownsville soldiers",
-     "suggestion": "Add a quick-facts callout box near the top summarizing key details for skimming readers and AI search snippets.",
-     "draft": "Key facts: Location: Brownsville, Texas / Unit: 25th Infantry Regiment / Action: 167 soldiers discharged without honor by executive order / Date of order: November 5, 1906 / Reversal: Discharges changed to honorable in 1972."
+     "for_query": "theodore roosevelt scandal",
+     "suggestion": "Include a prominent summary callout near the top explaining why the Brownsville Affair stands as one of the most controversial decisions of Theodore Roosevelt's administration.",
+     "draft": "A Defining Controversy: When Theodore Roosevelt dismissed 167 Black soldiers of the 25th Infantry without court-martial or individualized evidence, he touched off a national outcry over due process, executive power, and racial justice."
     }
    ],
    "ai_readiness": [
     {
-     "suggestion": "Add an FAQ section at the bottom addressing direct questions like 'What was the Brownsville Affair?' and 'Did Theodore Roosevelt ever apologize for Brownsville?'.",
-     "why": "AI answer bots and featured snippets look for direct Q&A formatting to answer conversational queries about Roosevelt's presidency and controversial decisions."
+     "suggestion": "Add an FAQ section addressing core factual questions: 'What was the Brownsville Affair?', 'Why did Theodore Roosevelt discharge the soldiers?', and 'When was the 25th Infantry cleared?'.",
+     "why": "Conversational search engines and AI summaries pull concise, authoritative question-and-answer pairs directly for historical queries."
     },
     {
-     "suggestion": "Consolidate the duplicated 'Primary Sources at the TR Center' and 'From the Archives' sections, which currently repeat similar text without distinct content.",
-     "why": "Clean, deduplicated content signals editorial authority and prevents search crawlers from indexing redundant placeholder blocks."
+     "suggestion": "Include a quick-facts overview box at the head of the article listing the date, location, regiment involved, order details, and exoneration year.",
+     "why": "Structured executive summaries allow large language models to quickly ground answers about the Brownsville Affair in TR Library content."
     }
    ],
    "technical": [
     {
-     "suggestion": "Add Article or HistoricalEvent structured data specifically identifying the subject as the Brownsville Affair, linking to Wikidata entry Q4976728.",
-     "why": "Helps search engines disambiguate the event from Brownsville, Texas municipal history or other events with similar names."
+     "suggestion": "Add FAQPage structured data to accompany the on-page questions.",
+     "why": "FAQPage schema helps search engines display rich snippets in search results, helping lift the low click-through rate."
+    },
+    {
+     "suggestion": "Audit site schema to remove irrelevant structured data types such as CollegeOrUniversity from historical article pages.",
+     "why": "Cleaning up extraneous schema types ensures search engine crawlers accurately classify the page as historical and educational Article content."
     }
    ],
    "needs_verification": [
-    "Verify whether contemporary news outlets commonly used 'Brownsville incident' and 'Brownsville raid' to describe the event.",
-    "Verify that 167 remains the consensus figure for discharged soldiers in the quick-facts draft."
+    "Verify that referring to the event as the 'Brownsville Raid' or 'Brownsville Affray' in the drafted opening text aligns with the Library's preferred historical terminology."
    ],
    "checks": [
     "Suggestion contains a year: check it against the page and the no-years rule"
    ],
+   "dropped_claims": []
+  },
+  {
+   "page": "https://www.trlibrary.com/tr/presidency/square-deal",
+   "written_by": "Gemini (gemini-3.8-flash)",
+   "summary": "Clarify the definition and key examples of the Square Deal right at the top to win high-volume definitional searches, while cleaning up an editorial 'our' slip in the text.",
+   "title": {
+    "suggested": "Square Deal: Theodore Roosevelt's Domestic Policy",
+    "why": "Front-loads the primary search term 'Square Deal' and captures high-volume queries like 'theodore roosevelt square deal' and 'domestic policy' within 48 characters."
+   },
+   "meta_description": {
+    "suggested": "Explore Theodore Roosevelt's Square Deal, from the 'Three Cs' to trust-busting and consumer safety. See how an honest referee changed American business.",
+    "why": "At 152 characters, it leads with top search keywords, explains the core concept vividly, and offers clear reasons to click."
+   },
+   "content_additions": [
+    {
+     "for_query": "square deal definition",
+     "suggestion": "Add a crisp, direct definition callout box or introductory line right beneath the main heading to serve search snippets and students seeking a clear summary.",
+     "draft": "The Square Deal definition: Theodore Roosevelt's presidential domestic policy built on the 'Three Cs'—controlling corporations, protecting consumers, and conserving natural resources. It established the federal government as an honest arbiter to ensure fair play between labor and business."
+    },
+    {
+     "for_query": "list two actions that theodore roosevelt took as president that reflected his square deal ideas.",
+     "suggestion": "Add a short subsection or bulleted list under 'The Three Cs' explicitly naming concrete actions Roosevelt took under the policy.",
+     "draft": "Key Square Deal actions included:\n- Mediating the 163-day anthracite coal strike to balance the needs of workers and mine owners.\n- Signing the Pure Food and Drug Act and the Meat Inspection Act to protect the public from contaminated food and fraudulent medicine.\n- Preserving more than 230 million acres of public lands for long-term conservation.\n- Launching more than 40 antitrust suits to break up harmful monopolies."
+    }
+   ],
+   "ai_readiness": [
+    {
+     "suggestion": "Add a short FAQ section targeting 'Can you explain Theodore Roosevelt's Square Deal domestic policy and its main goals?' and 'What were the Three Cs?'",
+     "why": "AI answer engines parse Q&A patterns directly when summarizing major historical policies for students and researchers."
+    },
+    {
+     "suggestion": "Remove the first-person pronoun in the phrase 'typically were connected to our 26th president' under 'The Origin of the Phrase “Square Deal”'.",
+     "why": "House rules require minimizing first-person phrasing, and neutral institutional attribution ('the 26th president') reads cleaner in AI extract snippets."
+    }
+   ],
+   "technical": [
+    {
+     "suggestion": "Implement FAQPage structured data for common definitional questions about the Square Deal and the Three Cs.",
+     "why": "The page already carries extensive schemas, but lacks FAQPage schema to gain rich answer cards in search engine results."
+    },
+    {
+     "suggestion": "Audit the high number of entity types currently present (such as CollegeOrUniversity, Occupation, OpeningHoursSpecification) to ensure only relevant schema entities are output on this historical article page.",
+     "why": "Extraneous schemas create noise and dilute the primary Article entity in search graph analysis."
+    }
+   ],
+   "needs_verification": [
+    "Confirm whether the bulleted examples in the draft (anthracite coal strike, Pure Food and Drug Act, Meat Inspection Act, 230 million acres, 40 antitrust suits) correctly represent the preferred institutional summary of Square Deal actions."
+   ],
+   "checks": [],
    "dropped_claims": []
   },
   {
    "page": "https://www.trlibrary.com/tr/presidency/roosevelt-corollary",
    "written_by": "Gemini (gemini-3.8-flash)",
-   "summary": "The page ranks on page one for high-volume definition and summary queries but suffers from low click-through rates. Adding an upfront quick-definition callout and a direct comparison between the Monroe Doctrine and the Roosevelt Corollary will capture featured snippets and better serve student search intent.",
+   "summary": "Despite ranking in top positions for high-volume search queries, this page suffers from very low click-through rates because it lacks a clear, prominent definition block and a direct comparison between the Monroe Doctrine and the Corollary.",
    "title": {
-    "suggested": "Roosevelt Corollary: Definition, Summary & Impact",
-    "why": "Front-loads the primary search term while directly targeting the highest-volume search queries ('roosevelt corollary definition', 'summary', and 'significance') within 49 characters."
+    "suggested": "Roosevelt Corollary: Definition, Purpose, and Impact",
+    "why": "Front-loads the primary search term 'Roosevelt Corollary' and directly targets high-intent search queries like 'roosevelt corollary definition' and 'purpose' within 52 characters."
    },
    "meta_description": {
-    "suggested": "What was the Roosevelt Corollary? See how it expanded the Monroe Doctrine into an international police power and shaped American foreign policy.",
-    "why": "At 145 characters, it targets top query phrasing directly, explains the core concept, and provides an active reason to click."
+    "suggested": "What was the Roosevelt Corollary? Learn how Theodore Roosevelt expanded the Monroe Doctrine into a police power and altered Latin American relations.",
+    "why": "Runs 148 characters, answers the high-volume 'what was' query, and provides a clear incentive for searchers to click."
    },
    "content_additions": [
     {
      "for_query": "roosevelt corollary definition",
-     "suggestion": "Add a highlighted 'Quick Definition' callout box immediately after the main title before diving into the historical background.",
-     "draft": "The Roosevelt Corollary was a 1904 addition to the Monroe Doctrine. It asserted that the United States had the right to act as an international police power in the Western Hemisphere, stepping in to resolve financial troubles or chronic instability in Latin American nations before European powers could intervene."
+     "suggestion": "Add a standalone definition callout near the top of the page under the main heading so search engines and readers instantly find a direct explanation.",
+     "draft": "In short: The Roosevelt Corollary was an addition to the Monroe Doctrine announced in December 1904. While the original 1823 Monroe Doctrine warned European nations to stay out of the Western Hemisphere, Roosevelt asserted that the United States had the right to act as an 'international police power.' Under this policy, the United States would intervene in Latin American nations facing debt crises or political instability to keep European powers from intervening first."
     },
     {
      "for_query": "monroe doctrine vs roosevelt corollary",
-     "suggestion": "Add a side-by-side comparison section or summary table under a dedicated subheading comparing the original 1823 doctrine with Roosevelt's 1904 corollary.",
-     "draft": "Monroe Doctrine (1823) vs. Roosevelt Corollary (1904):\n- Monroe Doctrine: Warned European empires to stay out of the Western Hemisphere and halt new colonization.\n- Roosevelt Corollary: Stated that the United States would actively step into Latin American nations to enforce debt payments and maintain order, keeping European militaries away."
-    },
-    {
-     "for_query": "why was the roosevelt corollary significant",
-     "suggestion": "Add a brief 'Key Takeaways' bulleted list at the end of the 'Justifications and Criticisms' section highlighting its lasting diplomatic significance.",
-     "draft": "Key Takeaways:\n- Shifted U.S. policy from warning foreign powers against colonizing the Americas to actively policing neighboring countries.\n- Justified early interventions in places like the Dominican Republic to manage customs and debts.\n- Set a precedent for military and economic interventions across Latin America until the Good Neighbor Policy took its place in the 1930s."
+     "suggestion": "Add a dedicated comparison subsection or side-by-side breakdown under 'The Monroe Doctrine Reconsidered' highlighting how the Corollary transformed a defensive stance into an active intervention policy.",
+     "draft": "Monroe Doctrine vs. Roosevelt Corollary: What Changed?\n\n- The Monroe Doctrine (1823): Acted as a shield. It warned European powers that colonizing or interfering in newly independent republics in the Americas was off-limits.\n- The Roosevelt Corollary (1904): Acted as a policing tool. It stated that if a Latin American nation fell into chronic instability or debt, the United States would step in directly to enforce order and secure payments before European creditors could intervene."
     }
    ],
    "ai_readiness": [
     {
-     "suggestion": "Convert topical subheadings into explicit question headers (e.g., change 'The Corollary Takes Shape' to 'What Did the Roosevelt Corollary State?' and add 'How Did the Roosevelt Corollary Expand the Monroe Doctrine?').",
-     "why": "AI engines and search snippets look for direct natural-language question-and-answer pairings when answering conversational research queries."
+     "suggestion": "Structure the text with explicit Question-and-Answer subheadings (e.g., 'What was the purpose of the Roosevelt Corollary?' and 'How did it differ from the Monroe Doctrine?').",
+     "why": "AI assistants and search engines pull directly from clear, declarative definitions that match conversational search prompts."
     },
     {
-     "suggestion": "Implement FAQPage structured data wrapping common questions like the definition, the difference from the Monroe Doctrine, and its first application in the Dominican Republic.",
-     "why": "Provides structured, parseable facts that search engines can ingest directly for rich results and conversational AI overviews."
+     "suggestion": "Add FAQ schema markup covering definitions, historical causes (the Venezuelan debt crisis), and first applications (Dominican Republic).",
+     "why": "Enables search engines to parse quick-answer snippets for common student and researcher queries."
     }
    ],
    "technical": [
     {
-     "suggestion": "Correct heading hierarchy so the page contains a single H1, converting section titles (like 'The Monroe Doctrine Reconsidered' and 'The Corollary Takes Shape') into H2s.",
-     "why": "The page currently formats multiple top-level sections as H1 headings (#), which muddles content hierarchy for search engine crawlers and screen readers."
+     "suggestion": "Audit schema markup to remove irrelevant types such as CollegeOrUniversity, PostalAddress, and OpeningHoursSpecification from this historical article.",
+     "why": "Cleaning global template schema off informational pages eliminates noise and strengthens the primary Article entity."
     },
     {
-     "suggestion": "Clean up unrelated schema types like 'CollegeOrUniversity' and ensure 'Article' or 'EducationalArticle' clearly specifies Theodore Roosevelt as the subject.",
-     "why": "Pruning irrelevant structured data types prevents search crawler confusion and strengthens topical relevance."
+     "suggestion": "Add an in-page table of contents with anchor links jumping to key sections (Definition, Venezuela Crisis, Dominican Republic Application, Criticisms).",
+     "why": "Helps search engines generate rich jump-links on SERPs and improves reader navigation across a long historical essay."
     }
    ],
    "needs_verification": [
-    "Verify whether the drafted comparison between the 1823 Monroe Doctrine and 1904 Roosevelt Corollary aligns with the Library's preferred historical interpretation.",
-    "Verify that citing the Dominican Republic customs oversight as the primary first application accurately reflects the Library's educational guidelines."
+    "Verify historical phrasing and date references: Roosevelt Corollary announced in December 1904 Annual Message to Congress as an addition to the 1823 Monroe Doctrine asserting U.S. international police power in Latin America."
    ],
    "checks": [],
    "dropped_claims": []
   },
   {
-   "page": "https://www.trlibrary.com/visit",
+   "page": "https://www.trlibrary.com/tr/family/family-tree",
    "written_by": "Gemini (gemini-3.8-flash)",
-   "summary": "The visit page covers essential ticketing and hours, but it misses high-intent queries from road trippers on I-94 and visitors seeking bad-weather options in Medora, while also retaining hardcoded calendar years that date the content.",
+   "summary": "The page earns over 74,000 monthly impressions for 'roosevelt family' but converts almost none into clicks; adding a direct quick-reference guide explaining how Theodore, Franklin, and Eleanor connect will capture searchers wanting immediate answers.",
    "title": {
-    "suggested": "Plan Your Visit to Medora: Tickets, Hours & Directions",
-    "why": "Stays under 60 characters, front-loads practical visit actions, and incorporates 'Medora', which appears frequently in unbranded and regional search queries."
+    "suggested": "Roosevelt Family Tree: TR, FDR, and Eleanor",
+    "why": "At 43 characters, it places the primary search phrase first and explicitly names the three family figures searchers look for most."
    },
    "meta_description": {
-    "suggested": "Book timed tickets, check seasonal hours, and find directions to Medora off I-94. Plan three and a half hours to explore the indoor galleries and grounds.",
-    "why": "Runs 153 characters, includes clear action verbs, highlights the required 3 1/2 hour duration, and mentions the I-94 corridor."
+    "suggested": "Explore the Roosevelt family tree from Dutch roots to Oyster Bay and Hyde Park. See how Theodore Roosevelt, FDR, and Eleanor connect across generations.",
+    "why": "At 153 characters, this answers search intent for both branches, names the key figures, and gives searchers a clear reason to click."
    },
    "content_additions": [
     {
-     "for_query": "What can we do indoors in Medora if the weather is bad?",
-     "suggestion": "Add a brief note in 'The Experience' or 'Plan Your Day' noting that the museum galleries provide a climate-controlled, indoor experience year-round when Badlands weather turns hot, windy, or cold.",
-     "draft": "When Badlands weather brings summer heat or winter wind, step inside. The permanent and interactive galleries offer a fully indoor experience across eight narrative chapters. Plan about three and a half hours out of the elements."
+     "for_query": "all roosevelt presidents",
+     "suggestion": "Add a quick-reference callout box near the top of the page summarizing how the two presidents and Eleanor Roosevelt connect before diving into the long narrative.",
+     "draft": "Roosevelt Family Quick Reference:\n• Two Presidents: Theodore Roosevelt Jr. (Oyster Bay line) and Franklin Delano Roosevelt (Hyde Park line).\n• How TR and FDR Were Related: Fifth cousins, sharing Nicholas Roosevelt as an ancestor.\n• The Eleanor Connection: Eleanor Roosevelt was Theodore's niece (daughter of his brother Elliott) and married Franklin Delano Roosevelt."
     },
     {
-     "for_query": "What are the best stops along I-94 in North Dakota?",
-     "suggestion": "Add a prominent travel tip under the Directions section highlighting Medora as an easy stop right off Interstate 94 for cross-state road trips and park travelers.",
-     "draft": "Driving I-94 across North Dakota or heading north from the Black Hills? Medora sits just off the interstate at the gateway to Theodore Roosevelt National Park. Set aside at least three and a half hours for the Library stop before continuing your drive."
+     "for_query": "teddy roosevelt descendants",
+     "suggestion": "Add a dedicated summary section or visual list titled 'Theodore Roosevelt's Six Children' grouping his children by his two marriages to help searchers looking specifically for TR's immediate family line.",
+     "draft": "Theodore Roosevelt's Children:\n• Alice Roosevelt Longworth (with Alice Hathaway Lee)\n• Theodore 'Ted' Roosevelt Jr. (with Edith Kermit Carow)\n• Kermit Roosevelt (with Edith Kermit Carow)\n• Ethel Roosevelt Derby (with Edith Kermit Carow)\n• Archibald 'Archie' Roosevelt (with Edith Kermit Carow)\n• Quentin Roosevelt (with Edith Kermit Carow)"
     }
    ],
    "ai_readiness": [
     {
-     "suggestion": "Remove the specific calendar years from the David Hume Kennerly Photography Exhibition heading and body text, updating it to reference months instead.",
-     "why": "AI engines and search snippets de-index or flag content with specific past or future years as stale or unavailable. Writing seasons as months keeps the copy evergreen."
-    },
-    {
-     "suggestion": "Add a concise FAQ section addressing visit length, ticket requirements, and location off I-94.",
-     "why": "Conversational AI engines pull direct answers from structured Q&A formats to answer common road trip and national park itinerary prompts."
+     "suggestion": "Add an explicit FAQ section addressing the relationship between Theodore Roosevelt, FDR, and Eleanor Roosevelt.",
+     "why": "AI answer engines frequently pull direct relationship answers from structured question-and-answer pairs rather than scanning multi-paragraph narrative essays."
     }
    ],
    "technical": [
     {
-     "suggestion": "Fix the typo in the button text under Where to Stay ('View Accomodations' should be 'View Accommodations').",
-     "why": "Correct spelling ensures clean crawl signals and avoids appearing unpolished to search engine quality raters."
+     "suggestion": "Add FAQPage structured data to accompany the relationship summary questions.",
+     "why": "FAQPage schema helps search engines generate rich snippets in organic results and feeds knowledge graph ingestion."
+    },
+    {
+     "suggestion": "Review and clean up page-level schema clutter such as CollegeOrUniversity, PostalAddress, and OpeningHoursSpecification if they are globally injected on this biographical article.",
+     "why": "Entity schema should match the specific content of the page; keeping Article, Person, and BreadcrumbList schemas front and center prevents confusing search engine parsers."
     }
    ],
    "needs_verification": [
-    "Verify the running months for the David Hume Kennerly exhibition if calendar years are removed.",
-    "Confirm that all interior galleries and boardwalk pathways meet current published accessibility accommodations."
+    "Verify that Nicholas Roosevelt is the correct shared ancestor linking Johannes (Oyster Bay) and Jacobus (Hyde Park) lines as stated in the text.",
+    "Confirm whether all six children of Theodore Roosevelt Jr. are listed accurately in the proposed quick-reference draft."
    ],
    "checks": [],
-   "dropped_claims": [
-    {
-     "where": "technical",
-     "claim": "Add Museum or TouristAttraction structured data alongside the existing opening hours and coordinates.",
-     "reason": "the page lists opening times"
-    }
-   ]
-  },
-  {
-   "page": "https://www.trlibrary.com/tr/presidency/panama-canal",
-   "written_by": "Gemini (gemini-3.8-flash)",
-   "summary": "Optimize the page to directly answer high-volume search queries about why the canal was built and Roosevelt's role, using clear question-led subheadings and FAQ markup to capture answer boxes.",
-   "title": {
-    "suggested": "Theodore Roosevelt and the Panama Canal: Why It Was Built",
-    "why": "At 57 characters, this targets the top query ('why was the panama canal built') while keeping Theodore Roosevelt front and center."
-   },
-   "meta_description": {
-    "suggested": "Discover why Theodore Roosevelt backed the Panama Canal, how the U.S. acquired the route in 1903, and how engineers conquered disease to build it.",
-    "why": "At 146 characters, this hits primary search intents ('why was the panama canal built' and 'how did the us get the panama canal') with a clear reason to click."
-   },
-   "content_additions": [
-    {
-     "for_query": "why was the panama canal built",
-     "suggestion": "Add a quick-reference summary callout box at the start of 'The Strategic Dream' section answering why the canal was built and how it benefited the United States.",
-     "draft": "Why did the United States build the canal? Before it opened, ships traveling between New York and San Francisco faced a nearly 13,000-mile journey around South America. A passage across the isthmus cut that route down to weeks, slashed shipping costs for commercial cargo, and allowed naval fleets to move rapidly between the Atlantic and Pacific oceans."
-    },
-    {
-     "for_query": "which president built the panama canal",
-     "suggestion": "Add a brief FAQ section or explicit question heading addressing which president secured and built the canal, clarifying Roosevelt's role and the timeline.",
-     "draft": "Which president was behind the Panama Canal? President Theodore Roosevelt secured American rights to the Canal Zone in 1903 and initiated construction in 1904. Although the canal officially opened in 1914 after he left the White House, Roosevelt considered it one of his greatest presidential achievements."
-    }
-   ],
-   "ai_readiness": [
-    {
-     "suggestion": "Add an FAQ section covering 'Why was the Panama Canal built?', 'How did the U.S. acquire the canal?', and 'Was the Panama Canal an act of imperialism?'.",
-     "why": "AI search engines prioritize structured question-and-answer pairs when summarizing historical events for conversational prompts."
-    },
-    {
-     "suggestion": "Use explicit H2 or H3 question headers instead of purely thematic titles like 'The Strategic Dream' and 'Executive Power Unleashed'.",
-     "why": "Query-matched headings allow AI crawlers to extract targeted paragraphs directly into featured snippets."
-    }
-   ],
-   "technical": [
-    {
-     "suggestion": "Remove unnecessary schema types such as 'CollegeOrUniversity' from the structured data on this article page.",
-     "why": "Extraneous site-wide entities dilute the topical relevance of the page's primary schema."
-    },
-    {
-     "suggestion": "Implement FAQPage structured data matching the key historical questions answered in the text.",
-     "why": "Valid FAQPage schema increases eligibility for rich results in Google search for informational queries."
-    }
-   ],
-   "needs_verification": [
-    "Verify the draft statement that sailing around South America took nearly 13,000 miles before the canal route was completed.",
-    "Verify the draft timeline regarding rights secured in 1903, construction beginning in 1904, and the opening in 1914."
-   ],
-   "checks": [
-    "Suggestion contains a year: check it against the page and the no-years rule"
-   ],
    "dropped_claims": []
   },
   {
-   "page": "https://www.trlibrary.com/visit/hours",
+   "page": "https://www.trlibrary.com/tr/tr-mount-rushmore",
    "written_by": "Gemini (gemini-3.8-flash)",
-   "summary": "The hours page hides schedules inside seasonal tabs that AI and search crawlers struggle to parse, while heading tags skip levels and miss key queries like indoor activities during bad weather.",
+   "summary": "The page earns heavy search impressions for queries asking who is on Mount Rushmore, but lacks a concise quick-answer summary block to win featured snippets and fails to connect Black Hills road-trippers northward to Medora and the Library.",
    "title": {
-    "suggested": "Hours & Seasonal Schedule",
-    "why": "Front-loads the primary search term 'Hours' within the 60-character limit, matching queries for library hours without duplicating the site-wide suffix."
+    "suggested": "Mount Rushmore Presidents: Who Is on It & Why TR Was Chosen",
+    "why": "Front-loads the high-volume query 'Mount Rushmore Presidents' while directly addressing who is on the mountain and why Roosevelt was selected, staying under 60 characters."
    },
    "meta_description": {
-    "suggested": "Check current seasonal hours for the Museum, Retail Store, and Salt + Scoria Restaurant in Medora, ND. Plan about three and a half hours for your visit.",
-    "why": "At 153 characters, this highlights opening schedules for all three on-site venues, sets the 3.5-hour visit expectation, and provides a clear reason to click."
+    "suggested": "Discover which four presidents are on Mount Rushmore and why sculptor Gutzon Borglum chose Theodore Roosevelt to stand alongside Washington and Lincoln.",
+    "why": "Hits 152 characters, includes key search phrases, and gives searchers a clear reason to click."
    },
    "content_additions": [
     {
-     "for_query": "What can we do indoors in Medora if the weather is bad?",
-     "suggestion": "Add a short note under Additional Details clarifying indoor venue access during inclement weather, connecting the indoor museum, store, and dining options.",
-     "draft": "Looking for indoor plans in Medora? The Museum, Retail Store, and Salt + Scoria Restaurant offer indoor spaces out of the elements. Plan about three and a half hours to explore the exhibition, stop for a meal, and browse the store. Please note that operating hours may adjust during severe weather."
+     "for_query": "who is on mount rushmore",
+     "suggestion": "Add a clear bulleted quick-answer block immediately under the main heading defining the four presidents and what each represents, catering directly to search snippets and voice search.",
+     "draft": "Who are the four presidents on Mount Rushmore?\n- George Washington: Represents the founding of the republic.\n- Thomas Jefferson: Represents the growth and expansion of the nation.\n- Abraham Lincoln: Represents the preservation of the Union.\n- Theodore Roosevelt: Represents modern development and world leadership."
     },
     {
-     "for_query": "Earth Day / Seasonal Schedule",
-     "suggestion": "Remove the specific year '2027' from the Earth Day header under Ticket Availability to keep copy evergreen per site standards.",
-     "draft": "Earth Day: April 22 - Free Admission Day"
+     "for_query": "We're driving from Mount Rushmore to Theodore Roosevelt National Park. What's worth stopping for?",
+     "suggestion": "Add a travel section near the bottom connecting visitors exploring Mount Rushmore to Theodore Roosevelt's stomping grounds in the North Dakota Badlands and the Library.",
+     "draft": "Pairing Mount Rushmore with the North Dakota Badlands makes for a classic Northern Plains road trip. Head north from the Black Hills to walk the very landscape that transformed Roosevelt into a conservationist. Plan on about 3 1/2 hours to explore the Theodore Roosevelt Presidential Library in Medora."
     }
    ],
    "ai_readiness": [
     {
-     "suggestion": "Provide a plain-text seasonal summary table or list alongside the seasonal tabs.",
-     "why": "AI answer engines frequently fail to extract opening times nested within client-side tab interfaces. A direct textual overview ensures seasonal times are indexed reliably."
+     "suggestion": "Add FAQPage structured data covering 'Who is on Mount Rushmore?' and 'Why is Theodore Roosevelt on Mount Rushmore?'.",
+     "why": "Search engines and AI assistants extract clean Q&A pairs from FAQ schema to populate quick answers and voice query responses."
     },
     {
-     "suggestion": "Add an explicit 'At a Glance' bulleted summary near the top stating: open year-round, last entry 90 minutes before close, and recommended visit time of 3 1/2 hours.",
-     "why": "Conversational search assistants pull directly from high-level summary blocks when answering queries like 'how long do you need at the roosevelt presidential library' or 'when is last entry'."
+     "suggestion": "Add a subhead specifically addressing 'When was Mount Rushmore built?' using the dates already in the text (carved between October 1927 and October 1941).",
+     "why": "Over 1,900 monthly search impressions target construction dates; calling this out in an H2 helps AI engines cite this page as an authority on the monument's timeline."
     }
    ],
    "technical": [
     {
-     "suggestion": "Fix heading level skips by structuring the page logically: H1 for 'Hours', H2 for each season and major section ('Spring', 'Summer', 'Fall', 'Winter', 'Additional Details', 'Ticket Availability'), and H3 for venues ('Museum', 'Retail Store', 'Salt + Scoria Restaurant', 'Holidays').",
-     "why": "The current page jumps directly from H2 to H4 or uses improper H1 markup across venue subheadings, violating accessibility standards and confusing crawlers."
+     "suggestion": "Audit and clean up page structured data to remove irrelevant types such as CollegeOrUniversity and Occupation.",
+     "why": "Extraneous schema types dilute entity clarity and can confuse search crawlers parsing the main topic of the article."
     }
    ],
    "needs_verification": [
-    "Verify whether the Earth Day free admission on April 22 is an annual policy or only applies to 2027.",
-    "Verify whether the November 26 holiday closure listed under Fall is intended as a fixed annual date or if it represents Thanksgiving, which varies by year."
+    "Verify driving route recommendations and geographical context between Mount Rushmore (Keystone, SD) and the Theodore Roosevelt Presidential Library (Medora, ND).",
+    "Confirm that Doane Robinson envisioned Lewis, Clark, and Buffalo Bill Cody specifically, as stated in the source text, if reformatting historical sections."
    ],
    "checks": [],
-   "dropped_claims": [
-    {
-     "where": "technical",
-     "claim": "Update OpeningHoursSpecification structured data to include distinct entries for each season (Spring, Summer, Fall, Winter) and separate sub-entities for the Retail Store and Salt + Scoria Restaurant.",
-     "reason": "the page lists opening times"
-    }
-   ]
+   "dropped_claims": []
   },
   {
-   "page": "https://www.trlibrary.com/tr/presidency/coal-strike",
+   "page": "https://www.trlibrary.com/tr/family/fdr-connection",
    "written_by": "Gemini (gemini-3.8-flash)",
-   "summary": "Clarify the core historical definition of the 1902 strike upfront to capture high-volume student and search queries, while trimming redundant paragraphs about military seizure.",
+   "summary": "This page already ranks near the top for direct relationship queries, but adding a concise Q&A callout for common search questions like 'How many Roosevelts were president?' and 'How was Eleanor related to FDR?' can capture featured snippets and AI overviews.",
    "title": {
-    "suggested": "Coal Strike of 1902: How Roosevelt Ended the Crisis",
-    "why": "Puts the top search phrase ('Coal Strike of 1902') at the very start and stays well under the 60-character limit."
+    "suggested": "Were FDR and Teddy Roosevelt Related? Family Connections",
+    "why": "Front-loads the highly searched acronyms and nicknames (FDR, Teddy Roosevelt) alongside the core question while staying under 60 characters."
    },
    "meta_description": {
-    "suggested": "When 150,000 coal miners struck in 1902, winter threatened freezing homes. Discover how Theodore Roosevelt stepped in to broker an unprecedented deal.",
-    "why": "Fits the 120-155 character range (152 characters), highlights the high stakes, and gives searchers a direct reason to click."
+    "suggested": "Theodore and Franklin Roosevelt were fifth cousins, linked by blood and Eleanor's marriage. Explore the family tree behind two American presidents.",
+    "why": "At 147 characters, this fits standard search snippets, answers the core question immediately, and gives searchers a clear reason to click."
    },
    "content_additions": [
     {
-     "for_query": "coal strike of 1902 definition us history",
-     "suggestion": "Add a quick-reference summary callout near the top of the article under the main heading. This directly serves students, educators, and search engines looking for a clear definition before diving into the detailed narrative.",
-     "draft": "The Anthracite Coal Strike of 1902 was a five-month work stoppage by 150,000 Pennsylvania miners demanding fair wages and workplace recognition. Facing a winter fuel famine, President Theodore Roosevelt took the unprecedented step of summoning union leaders and mine operators to the White House, acting as an honest referee to broker a settlement."
+     "for_query": "how many roosevelts were president",
+     "suggestion": "Add a highlighted quick-answer callout box near the top of the 'Two Presidents, One Dynasty' section clearly answering how many Roosevelts served as president and naming both.",
+     "draft": "Two Roosevelts have served as President of the United States: Theodore Roosevelt, the 26th president (in office from 1901 to 1909), and his fifth cousin Franklin Delano Roosevelt, the 32nd president (in office from 1933 to 1945)."
+    },
+    {
+     "for_query": "was eleanor roosevelt related to fdr",
+     "suggestion": "Clarify the precise kinship between Eleanor and Franklin in the Eleanor Roosevelt section to target searchers asking if and how they were related before marriage.",
+     "draft": "Eleanor Roosevelt and Franklin Delano Roosevelt were fifth cousins once removed before their marriage. Both descended from Nicholas Roosevelt, making Eleanor part of the Oyster Bay branch and Franklin part of the Hyde Park branch."
+    }
+   ],
+   "ai_readiness": [
+    {
+     "suggestion": "Add an FAQ schema section or structured Q&A accordions answering 'Were Theodore and Franklin Roosevelt related?', 'How were Eleanor and FDR related?', and 'How many Roosevelts were president?'.",
+     "why": "AI engines often extract concise, structured Q&A pairs for direct conversational answers when users ask about presidential family connections."
+    }
+   ],
+   "technical": [
+    {
+     "suggestion": "Audit the structured data schema on this page to remove irrelevant entities like CollegeOrUniversity, EntryPoint, and OpeningHoursSpecification.",
+     "why": "This is an informational article rather than a campus or physical location page; extraneous schemas add unnecessary bloat and may confuse search crawlers about the primary entity."
+    }
+   ],
+   "needs_verification": [
+    "Verify whether the site style guide prefers referring to Theodore as the 26th president and Franklin as the 32nd president in quick-fact callouts."
+   ],
+   "checks": [],
+   "dropped_claims": []
+  },
+  {
+   "page": "https://www.trlibrary.com/tr/presidency/trust-busting",
+   "written_by": "Gemini (gemini-3.8-flash)",
+   "summary": "Clarify direct definitions of 'trust-busting' and 'trust buster' right at the top to capture high-volume definitional searches, while connecting Roosevelt's monopoly-busting record directly to the Square Deal and visitor exhibits.",
+   "title": {
+    "suggested": "Trust-Busting: How Roosevelt Took On Monopolies",
+    "why": "Leads with the highest-volume search term ('trust-busting') and cuts fluff to stay well under the 60-character ceiling."
+   },
+   "meta_description": {
+    "suggested": "What was trust-busting? Discover how Theodore Roosevelt challenged monopolies like Standard Oil and reshaped the balance between government and big business.",
+    "why": "Directly targets top search intent ('what was trust busting') within 154 characters and provides a clear incentive to read."
+   },
+   "content_additions": [
+    {
+     "for_query": "what is trust busting",
+     "suggestion": "Add a clear, concise definition box or introductory paragraph immediately below the main H1 explaining what a trust and trust-busting are in plain language.",
+     "draft": "What was trust-busting? In the late nineteenth and early twentieth centuries, massive corporate combinations called 'trusts' gained near-total control over key American industries, from oil to railroads. Trust-busting meant using federal law, primarily the Sherman Antitrust Act of 1890, to take these corporate monopolies to court and break them into competing businesses."
+    },
+    {
+     "for_query": "how many trusts did roosevelt bust",
+     "suggestion": "Add a short callout or subheading in 'The Scale of Roosevelt's Antitrust Campaign' addressing the exact count and comparing it briefly to his successor William Howard Taft, answering another frequent query.",
+     "draft": "During his presidency, Roosevelt brought more than 40 antitrust suits against industrial giants, targeting rail consolidations, beef processors, tobacco companies, and Standard Oil. While the label 'trust-buster' followed him, his successor, William Howard Taft, pursued even more antitrust cases during his single term."
     },
     {
      "for_query": "Can you explain Theodore Roosevelt's Square Deal domestic policy and its main goals?",
-     "suggestion": "Expand the Square Deal connection in the 'Precedent and Its Constitutional Implications' section to clearly spell out how Roosevelt's action in this strike created the model for his broader domestic agenda.",
-     "draft": "The strike became the proving ground for what Roosevelt called the Square Deal. Rather than backing capital or labor unconditionally, the federal government acted as a steward for the general public, establishing that neither powerful companies nor organized workers could jeopardize national well-being."
+     "suggestion": "Add a short transition in the 'Good Trusts and Bad Trusts' section explicitly tying Roosevelt's antitrust approach to his broader 'Square Deal' philosophy.",
+     "draft": "Roosevelt's antitrust battles formed a cornerstone of what he called the Square Deal—a pledge to treat capital, labor, and the public with fairness. Rather than attacking big enterprise entirely, the goal was to ensure fair competition and protect working families and consumers from unchecked abuse."
     }
    ],
    "ai_readiness": [
     {
-     "suggestion": "Remove the duplicate paragraph discussing constitutional authority to seize mines under '# The Owner's Arrogance and Roosevelt's Defiance'.",
-     "why": "Two consecutive paragraphs repeat nearly identical sentences about the legality of seizing mines under the Constitution, which creates confusion for AI parsers and human readers alike."
+     "suggestion": "Add an FAQ section with schema markup covering key definitional queries: 'What is trust-busting?', 'Which president was known as the trust buster?', and 'Did Roosevelt break up Standard Oil?'.",
+     "why": "AI engines prioritize direct question-and-answer pairings for informational summaries and quick answers."
     },
     {
-     "suggestion": "Add FAQPage structured data addressing 'What was the Coal Strike of 1902?' and 'How did Theodore Roosevelt resolve the 1902 coal strike?'.",
-     "why": "Helps search engines extract quick, authoritative answers directly into AI overviews and rich search result snippets."
+     "suggestion": "Structure the definition of 'good trusts' versus 'bad trusts' using an explicit bulleted comparison.",
+     "why": "Clear structural lists allow large language models to accurately extract and summarize Roosevelt's nuanced regulatory stance."
     }
    ],
    "technical": [
     {
-     "suggestion": "Audit and streamline the page's structured data types.",
-     "why": "The page currently outputs 15 distinct schema types (including CollegeOrUniversity and OpeningHoursSpecification) on an educational history article, which can muddy entity signals."
+     "suggestion": "Remove unnecessary schema markup types such as 'CollegeOrUniversity' if they do not represent this specific page entity.",
+     "why": "Streamlines structured data to keep focus on Article, WebSite, and BreadcrumbList, reducing entity ambiguity for search crawlers."
+    },
+    {
+     "suggestion": "Add FAQPage structured data matching the core definitional queries.",
+     "why": "Enables rich snippets in Google search results and provides clean ingestible data for answer engines."
     }
    ],
    "needs_verification": [
-    "Verify that 150,000 miners and a five-month duration match the historical consensus accepted by the Library's research team.",
-    "Check whether the exact phrasing connecting the 1902 strike to the formal naming of the 'Square Deal' aligns with the Library's curatorial standards."
+    "Verify whether Taft brought more antitrust suits than Roosevelt during his presidency before publishing that comparative claim in visitor copy."
    ],
-   "checks": [
-    "Suggestion contains a year: check it against the page and the no-years rule"
-   ],
+   "checks": [],
    "dropped_claims": []
   },
   {
-   "page": "https://www.trlibrary.com/tr/presidency/railroad-regulation",
+   "page": "https://www.trlibrary.com/tr/presidency/bully-pulpit",
    "written_by": "Gemini (gemini-3.8-flash)",
-   "summary": "High search volume for 'hepburn act' and definitional queries can be captured by adding concise, direct summary definitions for both the Elkins Act and Hepburn Act near the top of the page.",
+   "summary": "The page ranks in the top four for high-volume queries like 'bully pulpit' and 'bully pulpit meaning' but gets low clicks because the core definition is buried in paragraph text rather than highlighted for quick reference and search snippets.",
    "title": {
-    "suggested": "Hepburn Act of 1906 & Elkins Act: Railroad Regulation",
-    "why": "Puts high-volume search queries ('Hepburn Act', 'Hepburn Act of 1906', 'Elkins Act') right at the beginning while staying well under the 60-character limit."
+    "suggested": "Bully Pulpit Meaning & Definition: Roosevelt's Platform",
+    "why": "Leads with the highest-volume search queries ('bully pulpit meaning' and 'definition') within 55 characters."
    },
    "meta_description": {
-    "suggested": "Discover how Theodore Roosevelt curbed railroad monopolies with the Elkins Act of 1903 and Hepburn Act of 1906, giving the ICC power to set fair shipping rates.",
-    "why": "At 154 characters, this provides a clear summary and an active reason to click, targeting top search queries directly."
+    "suggested": "Discover what the bully pulpit means, why Roosevelt coined the phrase, and how he turned the White House into a platform to shape national opinion.",
+    "why": "At 147 characters, it clearly defines the topic, explains the phrase's context, and gives readers a direct reason to click."
    },
    "content_additions": [
     {
-     "for_query": "define hepburn act",
-     "suggestion": "Add a quick-reference definition callout box at the start of 'The Hepburn Act of 1906' section to win featured snippets for definition queries.",
-     "draft": "What was the Hepburn Act of 1906? The Hepburn Act gave the Interstate Commerce Commission (ICC) the legal authority to set railroad shipping rates and inspect company books. It shifted the burden of proof to the railroads in court disputes and expanded federal regulation to sleeping car companies, express companies, and oil pipelines."
+     "for_query": "bully pulpit definition",
+     "suggestion": "Add a standalone definition callout box or dedicated H2 heading near the top of the article. This serves high-intent queries like 'bully pulpit definition ap gov' and gives search engines a clean target for featured snippets.",
+     "draft": "A bully pulpit is a high-profile public position—most notably the presidency—used as a platform to speak directly to the nation and shape public opinion. The phrase traces back to Theodore Roosevelt, who used the word 'bully' in its nineteenth-century meaning of 'excellent' or 'wonderful.' To Roosevelt, the presidency was an excellent platform from which to rally popular support for policy reforms, from conservation to regulating monopolies."
     },
     {
-     "for_query": "what is the elkins act",
-     "suggestion": "Add a quick-reference summary box at the start of 'The Elkins Act of 1903' section for student and homework searchers.",
-     "draft": "What was the Elkins Act of 1903? The Elkins Act outlawed secret rebates that railroads gave to favored corporate shippers. It required all railroads to publish their freight rates and made charging anything other than the published rate illegal for both the railroad and the shipper."
-    },
-    {
-     "for_query": "Can you explain Theodore Roosevelt's Square Deal domestic policy and its main goals?",
-     "suggestion": "Expand the mention of the Square Deal in 'The Transportation Monopoly Problem' section to clarify how railroad regulation formed a pillar of Roosevelt's domestic policy.",
-     "draft": "Federal railroad regulation sat at the center of Roosevelt's Square Deal. Rather than calling for government ownership of rail lines or letting monopolists run unchecked, the Square Deal sought fair ground rules where an administrative agency protected the public and ensured fair rates for small shippers."
+     "for_query": "bully pulpit example",
+     "suggestion": "Insert a clear section or subhead highlighting real examples from Roosevelt's administration, connecting his White House press room, his handling of the 1902 coal strike, and his public speeches to concrete uses of the platform.",
+     "draft": "Examples of Roosevelt using the bully pulpit include giving reporters dedicated work space inside the White House, intervening publicly in the 1902 coal strike, and staging speeches across the country to build popular backing for conservation."
     }
    ],
    "ai_readiness": [
     {
-     "suggestion": "Add an FAQ section or accordion format with clear question headings like 'What is the difference between the Elkins Act and the Hepburn Act?'",
-     "why": "AI engines prefer clear question-and-answer pairs when synthesizing historical summaries for user prompts."
-    },
-    {
-     "suggestion": "Tag key regulatory terms and acts in semantic HTML (<dl> definition lists or distinct summary blocks).",
-     "why": "Search engines and LLMs easily parse definition lists for direct factual retrieval."
+     "suggestion": "Add an FAQ section addressing common search prompts like 'What is the origin of the term bully pulpit?' and 'How did Theodore Roosevelt use the press?'",
+     "why": "AI search engines frequently draw directly from concise question-and-answer pairs when responding to conversational questions about historical terms."
     }
    ],
    "technical": [
     {
-     "suggestion": "Add FAQPage structured data to accompany the proposed FAQ definitions.",
-     "why": "Helps search engines serve rich snippets directly in search engine results pages for definition queries."
-    },
-    {
-     "suggestion": "Ensure the primary entity in the Article schema explicitly identifies the historical acts and regulatory topics covered.",
-     "why": "Connects the document clearly to knowledge graph nodes for the Hepburn Act and Interstate Commerce Commission."
+     "suggestion": "Audit and streamline the page's schema markup to remove irrelevant types like CollegeOrUniversity, OpeningHoursSpecification, and GeoCoordinates, and add FAQPage schema.",
+     "why": "The current page includes multiple campus and business-level structured data entities that dilute relevance for an educational history article."
     }
    ],
    "needs_verification": [
-    "Verify whether the drafted summary text for the Hepburn Act and Elkins Act aligns with the Library's educational guidelines.",
-    "Confirm that the draft callout definitions do not conflict with existing definitions in the linked TR Center Digital Library encyclopedia entries."
-   ],
-   "checks": [
-    "Suggestion contains a year: check it against the page and the no-years rule"
-   ],
-   "dropped_claims": []
-  },
-  {
-   "page": "https://www.trlibrary.com/programs",
-   "written_by": "Gemini (gemini-3.8-flash)",
-   "summary": "Expand the thin program directory into an active hub for online learners, school groups, and Medora visitors with clear section intros and proper heading hierarchy.",
-   "title": {
-    "suggested": "Programs, Events & Educational Resources",
-    "why": "Replaces the single-word title with specific topics visitors search for, meeting the 15-character minimum while staying well under the 60-character limit."
-   },
-   "meta_description": {
-    "suggested": "Tune into the Good Citizen podcast, explore hands-on classroom tools, and find upcoming events in Medora or online. Connect with TR's legacy today.",
-    "why": "Hits 148 characters, highlights concrete offerings (podcast, classroom tools, events), and provides a clear reason to visit."
-   },
-   "content_additions": [
-    {
-     "for_query": "Fun things to do with kids in the North Dakota Badlands?",
-     "suggestion": "Add a dedicated section for family and student engagement above or alongside the Quizzes and Educational Resources entries.",
-     "draft": "Looking for family activities in the Badlands or from home? Test knowledge of conservation and history with interactive quizzes, or dig into classroom-ready guides built for curious minds of all ages."
-    },
-    {
-     "for_query": "What can we do indoors in Medora if the weather is bad?",
-     "suggestion": "Clarify that in-person gatherings and presentations provide indoor community events in Medora alongside digital programming.",
-     "draft": "Whether visiting Medora on a blustery afternoon or planning a Badlands road trip, check the event calendar for live indoor talks, film presentations, and community discussions."
-    }
-   ],
-   "ai_readiness": [
-    {
-     "suggestion": "Format program categories (Podcasts, Videos, Educational Resources, Quizzes, Events) into clearly labeled subsections with a short summary of how to participate (free, online, or in Medora).",
-     "why": "AI answer engines parse organized lists with access types (virtual vs. in-person) more accurately when matching user intent for remote learning or Medora trip planning."
-    },
-    {
-     "suggestion": "Add a brief FAQ block at the bottom addressing virtual participation and school group visits.",
-     "why": "Direct question-and-answer pairs help search engines surface Library resources for educator and travel queries."
-    }
-   ],
-   "technical": [
-    {
-     "suggestion": "Fix heading levels by setting a single H1 for the page title and using H2 tags for 'Digital Learning & Media' and 'Events & Gatherings', followed by H3 tags for specific programs.",
-     "why": "Resolves the reported audit issue where headings skipped levels, improving accessibility and crawler page understanding."
-    },
-    {
-     "suggestion": "Add ItemList structured data to index the podcast series, video archive, and event listings.",
-     "why": "Helps search engines understand that this page is an organized index of distinct digital assets and live experiences."
-    }
-   ],
-   "needs_verification": [
-    "Verify whether quizzes and educational materials are completely free to the public or require account registration before publishing."
+    "Verify that attributing the definition 'excellent or wonderful platform used to rally popular support for policy reforms' aligns with the Library's educational curriculum guidelines."
    ],
    "checks": [],
    "dropped_claims": []
   }
  ],
  "ai_brief": {
-  "headline": "ChatGPT reliably surfaces the Library across general regional travel questions, while Gemini only recommends it when prompted directly about presidential libraries or Roosevelt history.",
-  "how_described": "Engines highlight the Library as an immersive Badlands cultural stop paired with Theodore Roosevelt National Park, accurately citing the 3.5-hour recommended visit window. However, ChatGPT speaks of the Library as having already opened on July 4, 2026, and flattens its identity into generic 'Old West' family entertainment.",
+  "headline": "ChatGPT frequently recommends the Library for Medora visits, rainy days, and museum queries, while Gemini trails behind and both engines completely overlook the Library for history and road-trip itineraries.",
+  "how_described": "Engines highlight the Library as the newest presidential library, a landmark cultural center on the bluffs, and an indoor Badlands destination with interactive galleries. However, ChatGPT incorrectly pegs visit duration on an I-94 driving route at 15 to 45 minutes, and claims an onsite restaurant.",
   "gaps": [
    {
-    "theme": "Regional road trips and interstate highway stops",
-    "who_shows_up_instead": "Theodore Roosevelt National Park, Painted Canyon, Chateau de Mores, Medora Musical, and North Dakota Cowboy Hall of Fame",
+    "theme": "Historical and presidential legacy questions",
+    "who_shows_up_instead": "Mount Rushmore and general historical reference sites",
+    "prompt_ids": [
+     "auto-what-were-theodore-roosevelt-s-major-accomplishmen",
+     "auto-can-you-explain-theodore-roosevelt-s-square-deal-d",
+     "auto-what-years-was-theodore-roosevelt-in-office-and-wh",
+     "auto-which-presidents-are-carved-on-mount-rushmore-and-",
+     "auto-what-years-was-theodore-roosevelt-president-and-wh",
+     "auto-which-four-presidents-are-on-mount-rushmore-and-wh",
+     "auto-what-is-the-meaning-and-origin-of-the-term-bully-p",
+     "auto-what-was-the-roosevelt-corollary-to-the-monroe-doc"
+    ]
+   },
+   {
+    "theme": "Western North Dakota road trips and travel routes",
+    "who_shows_up_instead": "Theodore Roosevelt National Park, Chateau de Mores, Maltese Cross Cabin, Medora Musical, Pitchfork Steak Fondue",
     "prompt_ids": [
      "nd-road-trip",
-     "i94-stops",
      "rushmore-to-trnp"
     ]
    },
    {
-    "theme": "Bad weather and indoor Medora activities",
-    "who_shows_up_instead": "North Dakota Cowboy Hall of Fame, Chateau de Mores, and Theodore Roosevelt National Park visitor centers",
+    "theme": "Broad presidential library roundups and historic sites",
+    "who_shows_up_instead": "National Archives presidential libraries (FDR, Reagan, LBJ, Truman, Bush) and historic sites like Elkhorn Ranch",
     "prompt_ids": [
-     "rainy-day-medora"
-    ]
-   },
-   {
-    "theme": "National historic trails, presidential library tours, and TR historic landmarks",
-    "who_shows_up_instead": "Maltese Cross Cabin, Elkhorn Ranch, Mount Rushmore, FDR Library, and Reagan Library",
-    "prompt_ids": [
-     "tr-sites",
-     "presidential-libraries-visit"
-    ]
-   },
-   {
-    "theme": "Curriculum-level Theodore Roosevelt history and policy queries",
-    "who_shows_up_instead": "Miller Center, White House historical pages, National Park Service, and Wikipedia",
-    "prompt_ids": [
-     "auto-can-you-explain-theodore-roosevelt-s-square-deal-d",
-     "auto-what-years-was-theodore-roosevelt-in-office-and-wh",
-     "auto-which-presidents-are-carved-on-mount-rushmore-and-",
-     "auto-what-is-the-meaning-and-origin-of-the-term-bully-p",
-     "auto-what-was-the-roosevelt-corollary-to-the-monroe-doc"
+     "presidential-libraries-visit",
+     "tr-sites"
     ]
    }
   ],
   "actions": [
    {
-    "action": "Publish a dedicated rainy-day and climate-controlled visit guide showing visitors how to spend a full bad-weather morning or afternoon in Medora.",
-    "why": "Both engines fail to surface the Library for indoor activity searches in Medora, sending visitors to outdoor park trails instead.",
+    "action": "Reinforce the recommended 3 1/2 hour dwell time across road-trip and driving route pages so AI crawlers stop treating the Library as a quick roadside photo stop.",
+    "why": "ChatGPT told road-trippers driving between Mount Rushmore and the national park that the stop takes only 15 to 45 minutes.",
     "effort": "low",
-    "where": "trlibrary.com/visit/plan-your-visit"
+    "where": "trlibrary.com/visit/i-94 and trlibrary.com/visit/hours"
    },
    {
-    "action": "Build itinerary landing copy targeting I-94 travelers and cross-state road trippers driving between Fargo, Bismarck, and the Badlands, outlining a 3 1/2 hour stop.",
-    "why": "Interstate 94 travel roundups bypass the Library completely, pulling legacy stops from tourism board lists.",
+    "action": "Publish structured 3-day western North Dakota itinerary guides that integrate the Badlands, Medora, and a half-day stop at the Library.",
+    "why": "Both AI engines leave out the Library entirely when users ask for North Dakota road trip itineraries.",
     "effort": "medium",
-    "where": "trlibrary.com/visit/itineraries"
+    "where": "trlibrary.com/visit"
    },
    {
-    "action": "Clarify opening timeline language on the press and visit hub pages using explicit tense to prevent AI summaries from treating target opening milestones as already past.",
-    "why": "ChatGPT states that the Library opened to the public in July 2026 as an accomplished past event.",
-    "effort": "low",
-    "where": "trlibrary.com/about/press"
-   },
-   {
-    "action": "Pitch inclusion and update attraction profiles on North Dakota Tourism and Medora Chamber partner pages to explicitly mention indoor galleries and the standard 3 1/2 hour visit duration.",
-    "why": "Gemini relies heavily on ndtourism.com and medora.com for western North Dakota planning queries where the Library currently misses.",
-    "effort": "medium",
-    "where": "ndtourism.com and medora.com partner listings"
+    "action": "Build out concise legacy topic guides covering Roosevelt's conservation milestones, the Square Deal, and his time in the Badlands.",
+    "why": "AI engines currently rely on third-party domains for fundamental historical queries and cite none of the Library's educational materials.",
+    "effort": "high",
+    "where": "trlibrary.com/tr/legacy"
    }
   ],
   "inaccuracies": [
    {
     "engine": "ChatGPT",
-    "claim": "The Library 'opened to the public on July 4, 2026.'",
-    "correction_source": "trlibrary.com/about/press"
+    "claim": "Suggests a stop duration of 15–45 minutes for travelers on the I-94 route from Mount Rushmore.",
+    "correction_source": "trlibrary.com/visit/hours"
    },
    {
     "engine": "ChatGPT",
-    "claim": "Describes the Library visit experience under activities as 'very Old West.'",
-    "correction_source": "trlibrary.com/visit/exhibits"
+    "claim": "States the Library features an onsite restaurant.",
+    "correction_source": "trlibrary.com/visit"
    }
   ],
   "written_by": "Gemini (gemini-3.8-flash)"
  },
  "errors": [],
  "held_back": [
-  "/about/foundation",
-  "/about/mission",
-  "/about/presidential-library-system",
-  "/about/press/press-releases",
-  "/about/press/press-releases/harold-hamm-donates-50-million-trpl",
-  "/about/press/press-releases/roosevelt-family-acquires-903-acres-trpl",
-  "/about/press/press-releases/sarah-and-ross-perot-jr-foundation-gifts-5-million-theodore-roosevelt",
-  "/about/press/press-releases/theodore-roosevelt-presidential-library-launches-good-citizen-podcast",
-  "/about/press/press-releases/theodore-roosevelt-presidential-library-opening-celebrations-july-4-2026",
-  "/about/press/press-releases/theodore-roosevelt-presidential-library-welcomes-doris-kearns-goodwin",
-  "/about/press/press-releases/theodore-roosevelts-groundbreaking-firsts-and-feats-celebration",
-  "/about/press/press-releases/trplf-announces-100-million-commitments-unlocks-50-million-state",
-  "/about/press/press-releases/trplf-elects-spencer-zwick-board",
-  "/about/trustees",
-  "/about/trustees/beth-laski",
-  "/about/trustees/doris-kearns-goodwin",
-  "/about/trustees/douglas-brinkley",
-  "/about/trustees/kermit-roosevelt",
-  "/beam-signing-ceremony",
-  "/bullet-speech",
-  "/contact",
-  "/events/teddycon",
-  "/join-us",
-  "/llms.txt",
-  "/podcast/good-citizen",
-  "/podcast/good-citizen/adam-met-climate-action-musical-stardom-and-art-building-movement",
-  "/podcast/good-citizen/ben-jealous",
-  "/podcast/good-citizen/call-adventure-charlie-melcher-ed-okeefe-and-brand-new-theodore-roosevelt",
-  "/podcast/good-citizen/candice-millard",
-  "/podcast/good-citizen/carly-fiorina",
-  "/podcast/good-citizen/dan-harris",
-  "/podcast/good-citizen/doris-kearns-goodwin-presidential-stories-trpl-and-enduring-lessons-theodore",
-  "/podcast/good-citizen/douglas-brinkley",
-  "/podcast/good-citizen/dr-vivek-murthy-loneliness-staying-human-and-what-true-success-looks",
-  "/podcast/good-citizen/edward-okeefe",
-  "/podcast/good-citizen/eric-liu",
-  "/podcast/good-citizen/jeffrey-rosen",
-  "/podcast/good-citizen/karl-rove-historic-redemption-hard-work-politics-and-essential-nature",
-  "/podcast/good-citizen/katharine-hayhoe",
-  "/podcast/good-citizen/katherine-gehl",
-  "/podcast/good-citizen/live-trpl-1-doris-kearns-goodwin-finding-hope-history",
-  "/podcast/good-citizen/matthew-barzun",
-  "/podcast/good-citizen/meg-whitman",
-  "/podcast/good-citizen/secretary-deb-haaland",
-  "/podcast/good-citizen/senator-mitt-romney-formative-moments-presidential-leadership-and-question",
-  "/podcast/good-citizen/susan-berfield",
-  "/podcast/good-citizen/susannah-cahalan",
-  "/podcast/good-citizen/ted-leonsis",
-  "/project",
-  "/project/design",
-  "/project/native-plant-project",
-  "/research",
-  "/research/archives",
   "/tickets",
-  "/tr",
-  "/tr/10-myths-teddy-bear",
-  "/tr/5-big-adventures",
-  "/tr/badlands",
-  "/tr/badlands-timeline",
-  "/tr/badlands/bad-lands-cow-boy",
-  "/tr/badlands/elkhorn-ranch",
-  "/tr/badlands/frontier-life",
-  "/tr/badlands/landscape",
-  "/tr/badlands/maltese-cross",
-  "/tr/badlands/medora",
-  "/tr/badlands/ten-facts",
-  "/tr/books-and-writings",
-  "/tr/books-and-writings/autobiography",
-  "/tr/books-and-writings/complete-list",
-  "/tr/books-and-writings/reader",
-  "/tr/complex-legacy",
-  "/tr/complex-legacy/equestrian-statue",
-  "/tr/complex-legacy/eugenics",
-  "/tr/complex-legacy/imperialism",
-  "/tr/complex-legacy/race",
-  "/tr/conservation",
-  "/tr/conservation/by-the-numbers",
-  "/tr/conservation/quotes",
-  "/tr/early-life",
-  "/tr/early-life/childhood-illness",
-  "/tr/early-life/civil-war",
-  "/tr/early-life/day-in-the-life",
-  "/tr/early-life/family-roots",
-  "/tr/early-life/family-travels",
-  "/tr/early-life/father",
-  "/tr/early-life/harvard",
-  "/tr/early-life/mother",
-  "/tr/early-life/siblings",
-  "/tr/early-life/ten-facts",
-  "/tr/early-life/young-naturalist",
-  "/tr/elkhorn",
-  "/tr/elkhorn-timeline",
-  "/tr/fake-quotes",
-  "/tr/family",
-  "/tr/family/children",
-  "/tr/family/elliott-roosevelt",
-  "/tr/family/family-tree",
-  "/tr/family/fdr-connection",
-  "/tr/for-educators/elementary",
-  "/tr/for-educators/high-school",
-  "/tr/for-educators/middle-school",
-  "/tr/homes-and-places",
-  "/tr/homes-and-places/sagamore-hill",
-  "/tr/homes-and-places/tr-national-park",
-  "/tr/kids-timeline",
-  "/tr/legacy",
-  "/tr/legacy/mount-rushmore",
-  "/tr/legacy/rankings",
-  "/tr/legacy/the-library",
-  "/tr/legacy/words-he-coined",
-  "/tr/myths",
-  "/tr/myths/misquotes",
-  "/tr/new-york-politics",
-  "/tr/new-york-politics/alice-lee",
-  "/tr/new-york-politics/convention-1884",
-  "/tr/new-york-politics/double-tragedy",
-  "/tr/people",
-  "/tr/people/alice-lee",
-  "/tr/people/alice-longworth",
-  "/tr/people/archibald",
-  "/tr/people/bamie",
-  "/tr/people/bill-sewall",
-  "/tr/people/booker-t-washington",
-  "/tr/people/corinne",
-  "/tr/people/edith-roosevelt",
-  "/tr/people/eleanor",
-  "/tr/people/elliott",
-  "/tr/people/ethel",
-  "/tr/people/gifford-pinchot",
-  "/tr/people/henry-cabot-lodge",
-  "/tr/people/jacob-riis",
-  "/tr/people/john-muir",
-  "/tr/people/kermit",
-  "/tr/people/leonard-wood",
-  "/tr/people/mittie",
-  "/tr/people/quentin",
-  "/tr/people/ted-jr",
-  "/tr/people/theodore-sr",
-  "/tr/people/william-howard-taft",
-  "/tr/post-presidency",
-  "/tr/post-presidency/african-safari",
-  "/tr/post-presidency/assassination-attempt",
-  "/tr/post-presidency/bull-moose",
-  "/tr/post-presidency/bull-moose/platform",
-  "/tr/post-presidency/death",
-  "/tr/post-presidency/man-in-the-arena",
-  "/tr/post-presidency/new-nationalism",
-  "/tr/post-presidency/quentin",
-  "/tr/post-presidency/river-of-doubt",
-  "/tr/post-presidency/ten-facts",
-  "/tr/post-presidency/world-war-i",
-  "/tr/pre-presidency-political-accomplishments",
-  "/tr/presidency",
-  "/tr/presidency-timeline",
-  "/tr/presidency/bully-pulpit",
-  "/tr/presidency/cabinet",
-  "/tr/presidency/conservation/antiquities-act",
-  "/tr/presidency/conservation/bird-reserves",
-  "/tr/presidency/conservation/gifford-pinchot",
-  "/tr/presidency/conservation/governors-conference",
-  "/tr/presidency/conservation/john-muir",
-  "/tr/presidency/conservation/midnight-forests",
-  "/tr/presidency/conservation/national-forests",
-  "/tr/presidency/conservation/national-monuments",
-  "/tr/presidency/conservation/national-parks",
-  "/tr/presidency/conservation/reclamation",
-  "/tr/presidency/elections",
-  "/tr/presidency/executive-power",
-  "/tr/presidency/first-term",
-  "/tr/presidency/food-and-drug",
   "/tr/presidency/foreign-policy",
-  "/tr/presidency/great-white-fleet",
   "/tr/presidency/nobel-peace-prize",
-  "/tr/presidency/race",
-  "/tr/presidency/second-term",
-  "/tr/presidency/square-deal",
-  "/tr/presidency/ten-facts",
-  "/tr/presidency/trust-busting",
-  "/tr/presidency/white-house-family",
-  "/tr/presidency/white-house-family/pets",
-  "/tr/presidency/white-house-family/white-house-gang",
-  "/tr/presidency/white-house-workers",
-  "/tr/quotes",
-  "/tr/quotes/citizenship",
-  "/tr/quotes/conservation",
-  "/tr/quotes/family",
-  "/tr/quotes/leadership",
-  "/tr/quotes/misquotes",
-  "/tr/quotes/strenuous-life",
-  "/tr/rise-to-power/becoming-president",
-  "/tr/rise-to-power/buffalo-soldiers",
-  "/tr/rise-to-power/civil-service",
-  "/tr/rise-to-power/edith-roosevelt",
-  "/tr/rise-to-power/jacob-riis",
-  "/tr/rise-to-power/police-commissioner",
-  "/tr/rise-to-power/sagamore-hill",
-  "/tr/rise-to-power/san-juan-hill",
-  "/tr/rise-to-power/spanish-american-war",
-  "/tr/rise-to-power/ten-facts",
-  "/tr/rise-to-power/vice-presidency",
-  "/tr/speeches/confession-of-faith",
-  "/tr/speeches/inaugural",
-  "/tr/speeches/man-in-the-arena",
-  "/tr/speeches/new-nationalism",
-  "/tr/speeches/strenuous-life",
-  "/tr/square-deal",
-  "/tr/strenuous-life/explorer",
-  "/tr/strenuous-life/hunter",
-  "/tr/teddy-nickname",
-  "/tr/timeline",
-  "/tr/tr-importance",
-  "/tr/tr-mount-rushmore",
-  "/tr/tr-save-the-bison",
-  "/tr/tr-shot",
-  "/virtual",
-  "/visit/activities",
-  "/visit/biking",
-  "/visit/camping",
-  "/visit/directions",
-  "/visit/eat",
-  "/visit/exhibits",
-  "/visit/exhibits/kennerly",
-  "/visit/exhibits/main",
-  "/visit/hiking",
-  "/visit/hunting-fishing",
-  "/visit/itineraries",
-  "/visit/itineraries/13-day-denver-wyoming",
-  "/visit/itineraries/7-day-billings-bismarck",
-  "/visit/itineraries/7-day-bismarck-rapid-city",
-  "/visit/itineraries/black-hills-loop",
-  "/visit/itineraries/chicago-badlands",
   "/visit/itineraries/enchanted-highway",
-  "/visit/itineraries/north-on-29",
   "/visit/itineraries/presidential-libraries",
-  "/visit/itineraries/river-road",
   "/visit/itineraries/sturgis-medora",
-  "/visit/itineraries/weekend-drives/bismarck",
-  "/visit/itineraries/weekend-drives/fargo",
-  "/visit/little-missouri-river",
-  "/visit/lodging",
-  "/visit/maps",
-  "/visit/medora",
-  "/visit/medora/history",
-  "/visit/national-park",
-  "/visit/outdoors",
-  "/visit/roosevelt-in-medora",
-  "/visit/scenic-drives",
-  "/visit/shopping",
-  "/visit/stargazing",
-  "/visit/teddy-trail",
-  "/visit/tickets/plan-ahead",
-  "/visit/trolley",
-  "/visit/wildlife"
+  "/visit/scenic-drives"
  ],
  "provider": "gemini",
  "provider_label": "Gemini",
  "model": "gemini-3.8-flash",
  "fallbacks": [],
- "claims_dropped": 2
+ "claims_dropped": 0
 }

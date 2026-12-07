@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-30T13:12:39+00:00",
+ "generated": "2026-12-07T13:16:12+00:00",
  "summary": {
-  "pages_read": 1058,
-  "pages_with_own_markup": 377,
-  "typed_pages": 900,
-  "typed_pages_done": 352,
+  "pages_read": 1067,
+  "pages_with_own_markup": 381,
+  "typed_pages": 907,
+  "typed_pages_done": 355,
   "coverage_pct": 39,
   "faq_pages": 21,
-  "faq_questions": 149,
+  "faq_questions": 150,
   "sitewide_issues": 9,
   "high": 1,
   "llms_txt": true
@@ -29,7 +29,7 @@
    "id": "mixed_hours",
    "severity": "medium",
    "title": "Restaurant and store hours are listed as the museum's hours",
-   "detail": "The museum entity carries 15 hours entries, including restaurant, store hours. Machines can't tell which hours mean the museum is open.",
+   "detail": "The museum entity carries 9 hours entries, including restaurant, store hours. Machines can't tell which hours mean the museum is open.",
    "fix": "Keep only museum hours on the Library entity. Give the restaurant and the store their own entities (Restaurant, Store) with their hours, linked with containsPlace.",
    "snippet": {
     "containsPlace": [
@@ -94,30 +94,30 @@
   {
    "id": "date_format",
    "severity": "low",
-   "title": "273 pages have dates without a colon in the time zone",
+   "title": "274 pages have dates without a colon in the time zone",
    "detail": "For example datePublished “2020-10-27T06:00:00-0600” on /about/press/press-releases/trplf-announces-100-million-commitments-unlocks-50-million-state. Strict ISO 8601 wants “-06:00”, and some validators reject the short form.",
    "fix": "In the Drupal schema templates, format dateModified, datePublished, endDate, startDate with the PHP date format “c” (e.g. 2020-10-27T06:00:00-06:00)."
   },
   {
    "id": "llms_drift",
    "severity": "low",
-   "title": "The live llms.txt has drifted from the site: 19 pages to add",
-   "detail": "www.trlibrary.com/llms.txt lists 200 pages; this week's draft from the sitemap lists 216. Sections added by hand in Drupal are left alone.",
+   "title": "The live llms.txt has drifted from the site: 24 pages to add",
+   "detail": "www.trlibrary.com/llms.txt lists 200 pages; this week's draft from the sitemap lists 220. Sections added by hand in Drupal are left alone.",
    "fix": "Edit the sections at /admin/content/llms-txt/sections: add the new pages under their heading and remove or repoint the links that left the sitemap. The draft has the wording for each new line.",
    "file": "data/site-llms.txt",
    "examples": [
     "/visit/gateway-trails",
     "/visit/medora-traditions",
     "/visit/survey",
+    "/podcast/good-citizen/abby-phillip-jesse-jackson-getting-authentic-answers-and-why-action-better",
     "/calendar/special-event/911-whca-remembers-historic-tragedies-and-near-tragedies",
     "/calendar/special-event/american-conservation-coalition-2026-public-programs",
     "/calendar/special-event/artist-demonstration-shane-balkowitsch",
     "/calendar/special-event/artist-talk-chad-ziemendorf",
     "/calendar/special-event/bill-bleyer-presents-sagamore-hill-theodore-roosevelts-summer-white-house",
     "/calendar/special-event/book-signing-and-meet-greet",
-    "/calendar/special-event/downward-bull-moose-yoga-tr",
-    "/calendar/special-event/governor-kelly-armstrong-and-karl-rove-conversation",
-    "/calendar/special-event/hamilton-speaks"
+    "/calendar/special-event/cowboy-christmas-eats-streets-and-ornament-decorating",
+    "/calendar/special-event/cowboy-christmas-storytelling"
    ]
   },
   {
@@ -137,7 +137,7 @@
   {
    "id": "og_type",
    "severity": "low",
-   "title": "91 articles are labelled og:type “website”",
+   "title": "93 articles are labelled og:type “website”",
    "detail": "Social and AI previews treat them as generic pages rather than articles.",
    "fix": "Set og:type to “article” on /tr, press release and podcast templates (Drupal Metatag)."
   }
@@ -151,9 +151,9 @@
    "schema_type": "VideoObject",
    "why": "Video markup lets search and AI tools show and cite the Library's videos, with title, length and date.",
    "drupal": "Add VideoObject JSON-LD to the video view template from the stored YouTube data (title, description, thumbnail, publish date, duration).",
-   "pages": 414,
+   "pages": 416,
    "done": 0,
-   "missing": 414,
+   "missing": 416,
    "example": {
     "path": "/video/view/-QfzHHXPYqM",
     "jsonld": {
@@ -2453,6 +2453,12 @@
      "done": false
     },
     {
+     "path": "/video/view/uCFSKL1o-2g",
+     "title": "Good Citizen Ep. 79: Scott Jennings on Political Debate, Blunt Force Action, and American Patriotism",
+     "has": [],
+     "done": false
+    },
+    {
      "path": "/video/view/uJwA0eFpZ60",
      "title": "It's Been Real - Ford White House Photographer David Hume Kennerly",
      "has": [],
@@ -2633,6 +2639,12 @@
      "done": false
     },
     {
+     "path": "/video/view/zFqqJebpr7s",
+     "title": "Good Citizen Ep. 80: Abby Phillip on Jesse Jackson and Why Action is Better Than Perfection",
+     "has": [],
+     "done": false
+    },
+    {
      "path": "/video/view/zRPJAdE-IBI",
      "title": "Walking the Badlands Without Leaving the Trail — The TR Library Boardwalk",
      "has": [],
@@ -2666,19 +2678,19 @@
    "schema_type": "PodcastEpisode",
    "why": "Ties each episode to the Good Citizen series and its guest so AI tools can cite the right episode.",
    "drupal": "Add PodcastEpisode JSON-LD to the podcast episode template (title, summary, release date, Simplecast player).",
-   "pages": 72,
+   "pages": 74,
    "done": 0,
-   "missing": 72,
+   "missing": 74,
    "example": {
-    "path": "/podcast/good-citizen/adam-met-climate-action-musical-stardom-and-art-building-movement",
+    "path": "/podcast/good-citizen/abby-phillip-jesse-jackson-getting-authentic-answers-and-why-action-better",
     "jsonld": {
      "@context": "https://schema.org",
      "@type": "PodcastEpisode",
-     "@id": "https://www.trlibrary.com/podcast/good-citizen/adam-met-climate-action-musical-stardom-and-art-building-movement#main",
-     "name": "Adam Met: Climate Action, Musical Stardom, and the Art of Building a Movement",
-     "url": "https://www.trlibrary.com/podcast/good-citizen/adam-met-climate-action-musical-stardom-and-art-building-movement",
-     "description": "Adam Met is a musician, climate policy writer, and genuine problem-solver – not your typical celebrity activist. This bass guitarist spent years building a",
-     "image": "https://www.trlibrary.com/sites/default/files/2026-03/Adam-Met_0.png",
+     "@id": "https://www.trlibrary.com/podcast/good-citizen/abby-phillip-jesse-jackson-getting-authentic-answers-and-why-action-better#main",
+     "name": "Abby Phillip on Jesse Jackson, Getting to Authentic Answers, and Why Action is Better Than Perfection",
+     "url": "https://www.trlibrary.com/podcast/good-citizen/abby-phillip-jesse-jackson-getting-authentic-answers-and-why-action-better",
+     "description": "Abby Phillip confronts the controversies and complexities of Jesse Jackson with insightful detail and important context. In conversation about her book, A Dream",
+     "image": "https://www.trlibrary.com/sites/default/files/2026-12/Abby-Phillip.png",
      "partOfSeries": {
       "@type": "PodcastSeries",
       "name": "Good Citizen",
@@ -2687,7 +2699,7 @@
      "datePublished": "TODO: release date, e.g. 2025-05-28",
      "associatedMedia": {
       "@type": "MediaObject",
-      "embedUrl": "https://player.simplecast.com/aecf97ac-4ac2-48a0-a1a1-d016aed84893"
+      "embedUrl": "https://player.simplecast.com/fa0c0a4c-bc32-4ecc-a718-b4f71ca33a78"
      },
      "publisher": {
       "@id": "https://www.trlibrary.com/#organization"
@@ -2695,6 +2707,12 @@
     }
    },
    "items": [
+    {
+     "path": "/podcast/good-citizen/abby-phillip-jesse-jackson-getting-authentic-answers-and-why-action-better",
+     "title": "Abby Phillip on Jesse Jackson, Getting to Authentic Answers, and Why Action is Better Than Perfection",
+     "has": [],
+     "done": false
+    },
     {
      "path": "/podcast/good-citizen/adam-met-climate-action-musical-stardom-and-art-building-movement",
      "title": "Adam Met: Climate Action, Musical Stardom, and the Art of Building a Movement",
@@ -3052,6 +3070,12 @@
     {
      "path": "/podcast/good-citizen/sarabeth-berman-what-dies-when-local-news-does-crisis-nobodys-covering",
      "title": "Sarabeth Berman on What Dies When Local News Does: The Crisis Nobody's Covering",
+     "has": [],
+     "done": false
+    },
+    {
+     "path": "/podcast/good-citizen/scott-jennings-political-debate-blunt-force-action-and-american-patriotism",
+     "title": "Scott Jennings on Political Debate, Blunt Force Action, and American Patriotism",
      "has": [],
      "done": false
     },
@@ -4324,7 +4348,7 @@
       "Question"
      ],
      "done": true,
-     "questions": 10
+     "questions": 11
     },
     {
      "path": "/visit/gateway-trails",
@@ -5218,8 +5242,8 @@
    "schema_type": "Event",
    "why": "Lets Google and AI assistants answer 'what's happening at the Library this weekend' with the date, time and ticket link.",
    "drupal": "Add Event JSON-LD to the Event content type template, filled from the event's date, time, price and ticket fields. One template change covers every event.",
-   "pages": 28,
-   "done": 28,
+   "pages": 31,
+   "done": 31,
    "missing": 0,
    "example": null,
    "items": [
@@ -5340,6 +5364,36 @@
     {
      "path": "/calendar/special-event/butchery-workshop",
      "title": "Butchery Workshop",
+     "has": [
+      "Event",
+      "Offer",
+      "Place"
+     ],
+     "done": true
+    },
+    {
+     "path": "/calendar/special-event/cowboy-christmas-eats-streets-and-ornament-decorating",
+     "title": "Cowboy Christmas: Eats on the Streets and Ornament Decorating",
+     "has": [
+      "Event",
+      "Offer",
+      "Place"
+     ],
+     "done": true
+    },
+    {
+     "path": "/calendar/special-event/cowboy-christmas-storytelling",
+     "title": "Cowboy Christmas: Storytelling",
+     "has": [
+      "Event",
+      "Offer",
+      "Place"
+     ],
+     "done": true
+    },
+    {
+     "path": "/calendar/special-event/cowboy-christmas-sugar-cookie-decorating",
+     "title": "Cowboy Christmas: Sugar Cookie Decorating",
      "has": [
       "Event",
       "Offer",
@@ -8483,7 +8537,7 @@
  "llms_txt_draft": "data/site-llms.txt",
  "llms_txt_live": {
   "live_links": 200,
-  "draft_links": 216,
+  "draft_links": 220,
   "sections": [
    "Key facts for visitors",
    "Plan a visit",
@@ -8498,12 +8552,16 @@
    "/visit/gateway-trails",
    "/visit/medora-traditions",
    "/visit/survey",
+   "/podcast/good-citizen/abby-phillip-jesse-jackson-getting-authentic-answers-and-why-action-better",
    "/calendar/special-event/911-whca-remembers-historic-tragedies-and-near-tragedies",
    "/calendar/special-event/american-conservation-coalition-2026-public-programs",
    "/calendar/special-event/artist-demonstration-shane-balkowitsch",
    "/calendar/special-event/artist-talk-chad-ziemendorf",
    "/calendar/special-event/bill-bleyer-presents-sagamore-hill-theodore-roosevelts-summer-white-house",
    "/calendar/special-event/book-signing-and-meet-greet",
+   "/calendar/special-event/cowboy-christmas-eats-streets-and-ornament-decorating",
+   "/calendar/special-event/cowboy-christmas-storytelling",
+   "/calendar/special-event/cowboy-christmas-sugar-cookie-decorating",
    "/calendar/special-event/downward-bull-moose-yoga-tr",
    "/calendar/special-event/governor-kelly-armstrong-and-karl-rove-conversation",
    "/calendar/special-event/hamilton-speaks",
@@ -8513,7 +8571,8 @@
    "/calendar/special-event/virtual-learning-session-reconstruction-and-second-founding",
    "/calendar/special-event/white-house-communications-agency-alumni-wives-tales-and-war-stories",
    "/calendar/specialty-tour/badlands-landscape-tour",
-   "/calendar/specialty-tour/member-behind-arena-tour"
+   "/calendar/specialty-tour/member-behind-arena-tour",
+   "/about/community-giving"
   ],
   "not_in_sitemap": []
  }

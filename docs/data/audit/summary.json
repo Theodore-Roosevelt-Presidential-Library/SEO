@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T12:35:32+00:00",
+ "updated": "2026-12-07T12:34:28+00:00",
  "site": "https://www.trlibrary.com",
- "sitemap_urls": 1189,
- "crawled": 1149,
+ "sitemap_urls": 1198,
+ "crawled": 1158,
  "score": 95,
  "ai_score": 61,
  "issues": [
@@ -46,19 +46,19 @@
    "code": "title_too_long",
    "severity": "low",
    "label": "Title over 60 characters, not counting the site-name suffix",
-   "pages": 263
+   "pages": 268
   },
   {
    "code": "thin_content",
    "severity": "low",
    "label": "Under 150 words of body text",
-   "pages": 237
+   "pages": 240
   },
   {
    "code": "heading_skip",
    "severity": "low",
    "label": "Heading levels skip (e.g. H2 straight to H4)",
-   "pages": 153
+   "pages": 156
   },
   {
    "code": "title_too_short",
@@ -70,13 +70,13 @@
    "code": "deep_page",
    "severity": "low",
    "label": "More than 4 clicks from the homepage",
-   "pages": 136
+   "pages": 140
   },
   {
    "code": "meta_duplicate",
    "severity": "low",
    "label": "Same meta description as another page",
-   "pages": 131
+   "pages": 133
   },
   {
    "code": "meta_too_short",
@@ -94,52 +94,52 @@
    "code": "slow",
    "severity": "low",
    "label": "Took over 3 seconds to respond",
-   "pages": 4
+   "pages": 6
   }
  ],
  "status_codes": {
-  "200": 1149
+  "200": 1158
  },
  "slowest": [
   {
-   "url": "https://www.trlibrary.com/video/in-the-news",
-   "seconds": 3.36
+   "url": "https://www.trlibrary.com/video/view/f6vMgSjDDw8",
+   "seconds": 3.37
   },
   {
-   "url": "https://www.trlibrary.com/video/view/8KMZtJnSz3Y",
-   "seconds": 3.19
+   "url": "https://www.trlibrary.com/video/view/jKQoYEPX860",
+   "seconds": 3.29
   },
   {
-   "url": "https://www.trlibrary.com/video/view/XLKx-CiJYVk",
-   "seconds": 3.03
+   "url": "https://www.trlibrary.com/video/view/38eoqKxRCMM",
+   "seconds": 3.18
   },
   {
-   "url": "https://www.trlibrary.com/video/view/QXYaidrlXPA",
-   "seconds": 3.02
+   "url": "https://www.trlibrary.com/video/view/BS3yKf3afxc",
+   "seconds": 3.16
   },
   {
-   "url": "https://www.trlibrary.com/video/view/c2zmpunFGYk",
-   "seconds": 2.99
+   "url": "https://www.trlibrary.com/video/view/BF6ZHFqp2Qg",
+   "seconds": 3.12
   },
   {
-   "url": "https://www.trlibrary.com/video/view/YCD3KPFXCUE",
+   "url": "https://www.trlibrary.com/video/view/TOhUuCqEduw",
+   "seconds": 3.06
+  },
+  {
+   "url": "https://www.trlibrary.com/video/view/vJ7zBp3eOig",
+   "seconds": 2.97
+  },
+  {
+   "url": "https://www.trlibrary.com/video/view/BDcEYopmVyU",
+   "seconds": 2.93
+  },
+  {
+   "url": "https://www.trlibrary.com/video/view/E23B_0-zEBc",
    "seconds": 2.92
   },
   {
-   "url": "https://www.trlibrary.com/video/view/liSRJUqFaD4",
-   "seconds": 2.91
-  },
-  {
-   "url": "https://www.trlibrary.com/video/view/XZ0AY8Y05Pw",
-   "seconds": 2.88
-  },
-  {
-   "url": "https://www.trlibrary.com/video/view/Bwh7AGECvWk",
-   "seconds": 2.86
-  },
-  {
-   "url": "https://www.trlibrary.com/video/view/qR8xwIkw_TA",
-   "seconds": 2.84
+   "url": "https://www.trlibrary.com/video/view/MHKc_3BMejQ",
+   "seconds": 2.92
   }
  ],
  "robots": {
@@ -160,26 +160,26 @@
  },
  "llms_txt": true,
  "structured_data_types": {
-  "SearchAction": 1149,
-  "PostalAddress": 1149,
-  "WebSite": 1149,
-  "GeoCoordinates": 1149,
-  "OpeningHoursSpecification": 1149,
-  "EntryPoint": 1149,
-  "ImageObject": 1149,
-  "BreadcrumbList": 1148,
-  "ListItem": 1148,
-  "Place": 321,
+  "ImageObject": 1158,
+  "SearchAction": 1158,
+  "EntryPoint": 1158,
+  "OpeningHoursSpecification": 1158,
+  "WebSite": 1158,
+  "PostalAddress": 1158,
+  "GeoCoordinates": 1158,
+  "BreadcrumbList": 1157,
+  "ListItem": 1157,
+  "Place": 325,
   "Person": 310,
+  "CollegeOrUniversity": 256,
   "Occupation": 256,
   "Country": 256,
-  "CollegeOrUniversity": 256,
   "Article": 251,
-  "Event": 67,
-  "Offer": 28,
+  "Event": 71,
+  "Offer": 31,
+  "Answer": 20,
   "Question": 20,
   "FAQPage": 20,
-  "Answer": 20,
   "NewsArticle": 19,
   "Schedule": 9
  },
@@ -194,6 +194,6 @@
   "SearchAction",
   "WebSite"
  ],
- "page_specific_structured_data": 412,
+ "page_specific_structured_data": 416,
  "title_suffix": " | Theodore Roosevelt Presidential Library"
 }

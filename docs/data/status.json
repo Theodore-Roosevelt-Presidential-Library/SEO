@@ -1,64 +1,64 @@
 {
  "audit": {
   "state": "ok",
-  "message": "Crawled 1149 pages, health 95/100",
-  "updated": "2026-11-30T12:35:32+00:00"
+  "message": "Crawled 1158 pages, health 95/100",
+  "updated": "2026-12-07T12:34:28+00:00"
  },
  "ranks": {
   "state": "ok",
   "message": "45 keywords checked",
-  "updated": "2026-11-30T12:42:19+00:00"
+  "updated": "2026-12-07T12:45:46+00:00"
  },
  "opportunities": {
   "state": "ok",
-  "message": "117 striking-distance queries, 52 low-CTR pages; 13 recently changed pages held back",
-  "updated": "2026-12-06T13:22:44+00:00"
+  "message": "123 striking-distance queries, 55 low-CTR pages; 4 recently changed pages held back",
+  "updated": "2026-12-07T12:51:43+00:00"
  },
  "gsc": {
   "state": "ok",
-  "message": "24253 queries, 2569 pages (2026-11-06 to 2026-12-03); 270 changed pages tracked",
-  "updated": "2026-12-06T13:22:43+00:00"
+  "message": "24334 queries, 2544 pages (2026-11-07 to 2026-12-04); 270 changed pages tracked",
+  "updated": "2026-12-07T12:32:45+00:00"
  },
  "ai_visibility": {
   "state": "error",
   "message": "46 answers from ChatGPT, Gemini, Perplexity; 23 failed: Perplexity 403: {\"error\":{\"message\":\"The Agent API requires paid credits. Sign-up credits and Perplexity Pro or Max subscriptions do not count. Add cr",
-  "updated": "2026-11-30T12:49:59+00:00"
+  "updated": "2026-12-07T12:51:43+00:00"
  },
  "tips": {
   "state": "ok",
   "message": "Gemini wrote tips for 8 pages",
-  "updated": "2026-11-30T13:16:37+00:00"
+  "updated": "2026-12-07T13:21:42+00:00"
  },
  "digest": {
   "state": "ok",
   "message": "llms.txt, digest.md and digest.json rebuilt",
-  "updated": "2026-12-06T13:23:05+00:00"
+  "updated": "2026-12-07T13:21:43+00:00"
  },
  "checkout": {
   "state": "ok",
   "message": "Checkout completion n/a; steps not tracked: view_item, add_to_cart, begin_checkout, add_payment_info",
-  "updated": "2026-12-06T13:23:04+00:00"
+  "updated": "2026-12-07T13:17:50+00:00"
  },
  "curate": {
   "state": "ok",
   "message": "25 discovered keywords and 8 discovered questions tracked; 0 changes today",
-  "updated": "2026-11-30T12:35:32+00:00"
+  "updated": "2026-12-07T12:34:29+00:00"
  },
  "ux": {
   "state": "ok",
-  "message": "82 pages; PageSpeed on 80; AI task check by gemini (gemini-3.8-flash); GA4 on; Clarity off; 2 errors, e.g. PageSpeed /visit/maps: PageSpeed 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Lighthouse returned error: PAGE_HUNG. Lighthouse was unable to reliably load the URL you requeste",
-  "updated": "2026-11-30T13:09:30+00:00"
+  "message": "82 pages; PageSpeed on 79; AI task check by gemini (gemini-3.8-flash); GA4 on; Clarity off; 3 errors, e.g. PageSpeed /visit/maps: PageSpeed 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Lighthouse returned error: PAGE_HUNG. Lighthouse was unable to reliably load the URL you requeste",
+  "updated": "2026-12-07T13:14:09+00:00"
  },
  "links": {
   "state": "ok",
-  "message": "1184 pages crawled; 8 broken internal links (redirects proposed); 683 suggested links; 42 orphan pages; 27 related pairs without links",
-  "updated": "2026-11-30T13:11:14+00:00"
+  "message": "1193 pages crawled; 8 broken internal links (redirects proposed); 686 suggested links; 41 orphan pages; 27 related pairs without links",
+  "updated": "2026-12-07T13:15:23+00:00"
  },
  "schema": {
   "state": "ok",
-  "message": "352/900 content pages have their own markup; 9 sitewide issues",
-  "updated": "2026-11-30T13:12:39+00:00",
-  "pages": 1058
+  "message": "355/907 content pages have their own markup; 9 sitewide issues",
+  "updated": "2026-12-07T13:16:12+00:00",
+  "pages": 1067
  },
  "indexnow": {
   "state": "skipped",

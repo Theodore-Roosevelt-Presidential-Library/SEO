@@ -1,6 +1,6 @@
 # TRPL Search & AI Visibility
 
-> How www.trlibrary.com (Theodore Roosevelt Presidential Library, Medora, North Dakota) performs in Google Search and in AI assistants, with ranked opportunities and drafted fixes. Refreshed daily (Search Console) and weekly (site audit, rankings, AI answers, recommendations). Last built 2026-12-06T13:23:05+00:00.
+> How www.trlibrary.com (Theodore Roosevelt Presidential Library, Medora, North Dakota) performs in Google Search and in AI assistants, with ranked opportunities and drafted fixes. Refreshed daily (Search Console) and weekly (site audit, rankings, AI answers, recommendations). Last built 2026-12-07T13:21:42+00:00.
 
 The dashboard at https://seo.labs.trlibrary.com/ is rendered with JavaScript. AI tools should read the digest below instead.
 
@@ -24,12 +24,12 @@ Top of the queue now:
 - Same topic on two pages (merge or differentiate) (TRPL, 20)
 
 ## Snapshot
-- Google: 36,711 clicks, avg position 5.8 (28 days to 2026-12-03)
+- Google: 36,517 clicks, avg position 5.8 (28 days to 2026-12-04)
 - Site audit: health 95/100, AI readiness 61/100
-- AI assistants mentioning the Library: ChatGPT 48%, Gemini 22%
-- Links: 8 broken internal addresses with 301 redirects proposed, 683 internal links worth adding, 42 pages with no links in
-- Recently changed: 18 pages held back from recommendations (see 'Recently changed' in the digest for before/after numbers)
-- Structured data: 352/900 content pages carry schema.org markup; 9 sitewide markup issues; trlibrary.com llms.txt: yes
+- AI assistants mentioning the Library: ChatGPT 52%, Gemini 26%
+- Links: 8 broken internal addresses with 301 redirects proposed, 686 internal links worth adding, 41 pages with no links in
+- Recently changed: 7 pages held back from recommendations (see 'Recently changed' in the digest for before/after numbers)
+- Structured data: 355/907 content pages carry schema.org markup; 9 sitewide markup issues; trlibrary.com llms.txt: yes
 
 ## Raw data
 - [changes.json](https://seo.labs.trlibrary.com/data/changes.json): Change log: pages changed recently (held back from recommendations) with Search Console before/after numbers
