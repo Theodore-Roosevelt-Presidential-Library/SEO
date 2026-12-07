@@ -1,5 +1,5 @@
 # trlibrary.com search & AI visibility digest
-Generated 2026-12-07T13:21:42+00:00 from https://seo.labs.trlibrary.com. Full data: see 'Raw data' at the end.
+Generated 2026-12-07T13:27:08+00:00 from https://seo.labs.trlibrary.com. Full data: see 'Raw data' at the end.
 
 ## How to use this
 This briefing is for doing the work, not only describing it. An assistant pointed here has four jobs, in this order:
@@ -284,17 +284,17 @@ House rules for any change:
 |---|---|---|---|
 | audit | ok | 2026-12-07T12:34:28+00:00 | Crawled 1158 pages, health 95/100 |
 | ranks | ok | 2026-12-07T12:45:46+00:00 | 45 keywords checked |
-| opportunities | ok | 2026-12-07T12:51:43+00:00 | 123 striking-distance queries, 55 low-CTR pages; 4 recently changed pages held back |
-| gsc | ok | 2026-12-07T12:32:45+00:00 | 24334 queries, 2544 pages (2026-11-07 to 2026-12-04); 270 changed pages tracked |
+| opportunities | ok | 2026-12-07T13:25:06+00:00 | 123 striking-distance queries, 55 low-CTR pages; 4 recently changed pages held back |
+| gsc | ok | 2026-12-07T13:25:06+00:00 | 24334 queries, 2544 pages (2026-11-07 to 2026-12-04); 270 changed pages tracked |
 | ai_visibility | error | 2026-12-07T12:51:43+00:00 | 46 answers from ChatGPT, Gemini, Perplexity; 23 failed: Perplexity 403: {"error":{"message":"The Agent API requires paid credits. Sign-up credits and Perplexity Pro or Max subscriptions do not count. Add cr |
 | tips | ok | 2026-12-07T13:21:42+00:00 | Gemini wrote tips for 8 pages |
-| digest | ok | 2026-12-06T13:23:05+00:00 | llms.txt, digest.md and digest.json rebuilt |
-| checkout | ok | 2026-12-07T13:17:50+00:00 | Checkout completion n/a; steps not tracked: view_item, add_to_cart, begin_checkout, add_payment_info |
+| digest | ok | 2026-12-07T13:21:43+00:00 | llms.txt, digest.md and digest.json rebuilt |
+| checkout | ok | 2026-12-07T13:27:08+00:00 | Checkout completion n/a; steps not tracked: view_item, add_to_cart, begin_checkout, add_payment_info |
 | curate | ok | 2026-12-07T12:34:29+00:00 | 25 discovered keywords and 8 discovered questions tracked; 0 changes today |
 | ux | ok | 2026-12-07T13:14:09+00:00 | 82 pages; PageSpeed on 79; AI task check by gemini (gemini-3.8-flash); GA4 on; Clarity off; 3 errors, e.g. PageSpeed /visit/maps: PageSpeed 500: {   "error": {     "code": 500,     "message": "Lighthouse returned error: PAGE_HUNG. Lighthouse was unable to reliably load the URL you requeste |
 | links | ok | 2026-12-07T13:15:23+00:00 | 1193 pages crawled; 8 broken internal links (redirects proposed); 686 suggested links; 41 orphan pages; 27 related pairs without links |
 | schema | ok | 2026-12-07T13:16:12+00:00 | 355/907 content pages have their own markup; 9 sitewide issues |
-| indexnow | skipped | 2026-12-06T13:23:04+00:00 | No IndexNow key yet: see the work queue task 'Turn on IndexNow'. |
+| indexnow | skipped | 2026-12-07T13:27:08+00:00 | No IndexNow key yet: see the work queue task 'Turn on IndexNow'. |
 
 ## Google Search (Search Console)
 2026-11-07 to 2026-12-04 vs the prior 28 days: **36,517 clicks** (prior 42,794), 2,917,520 impressions (prior 2,734,314), CTR 1.2% (prior 1.6%), average position 5.8 (prior 5.9). Branded clicks 7231, non-branded 10144, search term hidden by Google 19142.
@@ -992,156 +992,6 @@ Most fixes are one change to a Drupal template per content type (ask FiveJars); 
 
 ## Ticket checkout (GA4, rates only)
 Checkout completion – (prior –); store visitors who buy 12% (prior 31%); ticket page to store 39%. Steps the store doesn't report: view_item, add_to_cart, begin_checkout, add_payment_info.
-
-Store frustration signals (last 3 days, Clarity): dead clicks 5.4% of sessions, rage clicks 0.2%, quick backs 3.6%, scroll depth 31.3%.
-
-| Store page | Dead % | Rage % | Quick back % | Scroll % |
-|---|---|---|---|---|
-| visit/national-park | 0 | 0 | 0 | 15 |
-| private-events/inquiry | 0 | 0 | 0 | 100 |
-| visit/itineraries/north-on-29 | 0 | 0 | 0 | 9 |
-| holidaytrees | 0 | 0 | 0 | 2 |
-| search | 100 | 0 | 0 | 100 |
-| tickets | 0 | 0 | 0 | 13 |
-| holiday-2026 | 0 | 0 | 0 | 11 |
-| video/view/FZ7CvBHvj4I | 0 | 0 | 0 | 100 |
-| visit/itineraries/presidential-libraries | 0 | 0 | 0 | 21 |
-| calendar/special-event/elkhorn-evenings | 0 | 0 | 0 | 27 |
-| support/donor-advised-fund | 0 | 0 | 0 | 12 |
-| orders/tickets | 0 | 0 | 0 | 100 |
-| visit/itineraries/13-day-denver-wyoming | 0 | 0 | 0 | 3 |
-| events/detail | 0 | 0 | 0 | 100 |
-| tr/quotes | 0 | 0 | 0 | 63 |
-| tr/presidency/race | 0 | 0 | 0 | 34 |
-| visit/scenic-drives | 0 | 0 | 0 | 7 |
-| membership/profile | 50 | 0 | 0 | 100 |
-| visit/itineraries/chicago-badlands | 0 | 0 | 0 | 6 |
-| calendar | 20 | 0 | 0 | 65.5 |
-| calendar/special-event/america-beautiful-film-screening | 0 | 0 | 100 | 78.5 |
-| calendar/special-event/visit-santa-claus | 100 | 0 | 0 | 50 |
-| tr/rise-to-power/spanish-american-war | 50 | 0 | 0 | 29 |
-| tr/people | 0 | 0 | 14.3 | 33 |
-| visit/stargazing | 0 | 0 | 0 | 3 |
-| pay-balance/CTg_tzXAstNmAkOIH-yhOmsJYlB7jawuCY020y34Zt-WOKztidW4bVfFhQ0fCPrK | 0 | 0 | 0 | 97 |
-| tr/people/william-howard-taft | 50 | 0 | 0 | 77 |
-| staff-members/rachel-moats | 0 | 0 | 0 | 64 |
-| visit/biking | 0 | 0 | 0 | 5 |
-| tr/fake-quotes | 11.1 | 0 | 0 | 53.3 |
-| calendar/special-event/cowboy-christmas-eats-streets-and-ornament-decorating | 0 | 0 | 0 | 98.5 |
-| private-events | 0 | 0 | 0 | 7 |
-| membership/join | 100 | 0 | 0 | 100 |
-| calendar/specialty-tour | 0 | 0 | 0 | 24 |
-| tr/post-presidency/new-nationalism | 100 | 0 | 0 | 85.7 |
-| tr/people/leonard-wood | 0 | 0 | 0 | 59.5 |
-| tr/tr-mount-rushmore | 33.3 | 0 | 0 | 38.8 |
-| / | 0 | 0 | 0 | 10 |
-| visit/planner | 0 | 0 | 0 | 95 |
-| tr/for-educators/middle-school | 100 | 0 | 0 | 70.5 |
-| quiz/myths | 0 | 0 | 0 | 71 |
-| video/view/FH2iglgaMZE | 0 | 0 | 0 | 91 |
-| tr/rise-to-power/jacob-riis | 25 | 0 | 0 | 53.5 |
-| visit/itineraries/3-days-medora | 0 | 0 | 0 | 35 |
-| visit | 0 | 0 | 0 | 40 |
-| membership | 100 | 0 | 0 | 93 |
-| tr/early-life/mother | 0 | 0 | 0 | 17 |
-| tr/presidency/foreign-policy | 0 | 0 | 0 | 24.7 |
-| visit/one-medora | 0 | 0 | 0 | 100 |
-| quiz/gilded-age | 0 | 0 | 0 | 90 |
-| orders/forms | 50 | 0 | 0 | 96.5 |
-| visit/tours | 0 | 0 | 16.7 | 58.2 |
-| quiz/presidency | 0 | 0 | 0 | 100 |
-| tr/presidency/railroad-regulation | 42.9 | 0 | 0 | 46.3 |
-| tr/early-life/harvard | 0 | 0 | 0 | 37.8 |
-| tr/presidency/conservation/national-forests | 100 | 0 | 0 | 12 |
-| tr/presidency | 25 | 0 | 0 | 51.1 |
-| tr/presidency/strenuous-life-in-office | 0 | 0 | 0 | 9.5 |
-| tr/kids-timeline | 0 | 0 | 0 | 41.8 |
-| visit/camping | 0 | 0 | 100 | 40 |
-| tr/complex-legacy/equestrian-statue | 0 | 0 | 0 | 31.5 |
-| support | 0 | 0 | 0 | 10 |
-| visit/maps/print | 0 | 0 | 20 | 60.7 |
-| calendar/special-event | 0 | 0 | 0 | 93 |
-| tr/presidency/conservation | 33.3 | 0 | 0 | 46.8 |
-| visit/maps/campus | 0 | 0 | 0 | 100 |
-| tr/post-presidency | 0 | 0 | 0 | 17.7 |
-| about/trustees | 0 | 0 | 100 | 97 |
-| contact | 0 | 0 | 0 | 66 |
-| podcast/good-citizen/michael-d-smith | 0 | 0 | 0 | 93 |
-| visit/hunting-fishing | 0 | 0 | 0 | 22 |
-| visit/itineraries/weekend-drives | 0 | 0 | 0 | 9 |
-| tr/badlands | 0 | 0 | 0 | 67 |
-| tr/presidency/elections | 0 | 0 | 0 | 49.5 |
-| tr/quotes/citizenship | 100 | 33.3 | 0 | 40.8 |
-| staff-members/addison-olson | 0 | 0 | 0 | 71 |
-| tr/family/fdr-connection | 18.2 | 9.1 | 0 | 35 |
-| visit/weather | 0 | 0 | 0 | 61 |
-| about/presidential-library-system | 0 | 0 | 100 | 18 |
-| auth/members | 16.6 | 0 | 8.3 | 93.8 |
-| tr | 0 | 0 | 0 | 47 |
-| calendar/specialty-tour/architecture-and-sustainability-tour | 0 | 0 | 0 | 79.5 |
-| video/view/Hjg-Lz0WqnA | 0 | 0 | 0 | 36 |
-| video/view/yEEsRy7sdng | 0 | 0 | 0 | 37 |
-| tr/presidency/panama-canal | 20 | 0 | 0 | 43 |
-| video/view/Tb8My3-LeEU | 0 | 0 | 0 | 68 |
-| tr/quotes/strenuous-life | 0 | 0 | 0 | 4 |
-| visit/exhibits/main | 0 | 0 | 0 | 86 |
-| tr/people/theodore-sr | 0 | 0 | 0 | 62.3 |
-| visit/directions | 10 | 0 | 0 | 14.8 |
-| tr/new-york-politics/alice-lee | 50 | 0 | 50 | 77.6 |
-| visit/eat | 0 | 0 | 0 | 29.5 |
-| tr/conservation | 0 | 0 | 0 | 100 |
-| tr/presidency/executive-actions/action | 0 | 0 | 0 | 100 |
-| membership/detail | 0 | 0 | 0 | 97.7 |
-| tr/people/quentin | 0 | 0 | 0 | 97 |
-| tr/presidency/conservation/national-monuments | 0 | 0 | 0 | 24 |
-| video | 0 | 0 | 0 | 100 |
-| visit/hiking | 0 | 0 | 0 | 15 |
-| visit/tickets/plan-ahead | 33.3 | 0 | 0 | 47 |
-| about/trustees/john-palfrey | 0 | 0 | 0 | 96 |
-| visit/itineraries | 0 | 0 | 0 | 49 |
-| calendar/special-event/butchery-workshop | 100 | 0 | 0 | 87 |
-| tr/presidency/brownsville | 0 | 0 | 0 | 59 |
-| tr/early-life/family-roots | 50 | 0 | 0 | 45 |
-| podcast/good-citizen/eric-liu | 0 | 0 | 0 | 15 |
-| staff-members | 0 | 0 | 0 | 45.2 |
-| tr/presidency/nobel-peace-prize | 0 | 0 | 0 | 71 |
-| about | 0 | 0 | 0 | 36 |
-| tr/people/alice-longworth/washington-power-broker | 0 | 0 | 0 | 99 |
-| podcast/good-citizen/live-trpl-2-johnny-morris-and-gov-kelly-armstrong-conservation-commerce-and | 0 | 0 | 0 | 9 |
-| tr/people/edith-roosevelt | 0 | 0 | 0 | 62 |
-| research/family-tree | 0 | 0 | 0 | 100 |
-| tr/people/edith-roosevelt/in-her-words | 0 | 0 | 0 | 60.5 |
-| midwinter-table | 0 | 0 | 0 | 100 |
-| visit/itineraries/7-day-bismarck-rapid-city/print | 0 | 0 | 0 | 77 |
-| video/view/1nogFWdneOw | 0 | 0 | 0 | 54 |
-| tr/presidency/executive-actions | 0 | 0 | 16.7 | 31.6 |
-| tr/timeline | 42.9 | 0 | 0 | 56.1 |
-| digital-guide | 0 | 0 | 50 | 78.5 |
-| quiz/coal-strike | 0 | 0 | 0 | 78 |
-| quiz | 0 | 0 | 0 | 69 |
-| bullet-speech | 0 | 0 | 0 | 19 |
-| visit/exhibits | 0 | 0 | 0 | 17 |
-| tr/tr-shot | 0 | 0 | 0 | 39.3 |
-| staff-members/jacob-simpson | 0 | 0 | 0 | 65 |
-| tr/speeches/confession-of-faith | 100 | 0 | 0 | 43 |
-| quiz/early-life-family | 0 | 0 | 0 | 91 |
-| calendar/specialty-tour/badlands-landscape-tour | 0 | 0 | 0 | 99 |
-| about/trustees/dr-chevy-humphrey | 0 | 0 | 0 | 94 |
-| tr/rise-to-power/rough-riders | 50 | 0 | 0 | 46.8 |
-| tr/christmas | 0 | 0 | 0 | 31.7 |
-| join-us | 0 | 0 | 0 | 71 |
-| tr/pre-presidency-political-accomplishments | 0 | 0 | 0 | 97 |
-| video/view/3y-8aHZr0Nk | 0 | 0 | 0 | 30.7 |
-| visit/trolley | 0 | 0 | 0 | 23 |
-| tr/people/medora-de-mores | 0 | 0 | 0 | 73 |
-| tr/early-life/childhood-illness | 75 | 0 | 0 | 65.9 |
-| tr/complex-legacy/race | 0 | 0 | 0 | 82 |
-| about/reports/2023-impact-report | 0 | 0 | 0 | 70 |
-| tr/badlands/frontier-life | 0 | 0 | 0 | 52.5 |
-| visit/lodging | 0 | 0 | 0 | 24.3 |
-| tr/presidency/white-house-family/pets | 50 | 0 | 0 | 89 |
-| tr/presidency/conservation/reclamation | 33.3 | 0 | 0 | 63.5 |
-| tr/rise-to-power | 0 | 0 | 0 | 59.7 |
 
 ## Tracking changes made automatically
 Rules and caps: config/tracking.yml. Keep an item permanently by copying it into config/keywords.yml or config/ai_prompts.yml; block it via tracking.yml exclude.
