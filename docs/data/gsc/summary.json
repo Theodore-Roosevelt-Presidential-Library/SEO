@@ -1,30 +1,30 @@
 {
  "property": "sc-domain:trlibrary.com",
- "updated": "2026-12-07T13:23:37+00:00",
+ "updated": "2026-12-08T13:22:38+00:00",
  "period": {
-  "start": "2026-11-07",
-  "end": "2026-12-04"
+  "start": "2026-11-08",
+  "end": "2026-12-05"
  },
  "previous": {
-  "start": "2026-10-10",
-  "end": "2026-11-06"
+  "start": "2026-10-11",
+  "end": "2026-11-07"
  },
  "current_totals": {
-  "clicks": 36517,
-  "impressions": 2917520,
-  "ctr": 0.0125,
+  "clicks": 36493,
+  "impressions": 2951180,
+  "ctr": 0.0124,
   "position": 5.8
  },
  "previous_totals": {
-  "clicks": 42794,
-  "impressions": 2734314,
-  "ctr": 0.0157,
+  "clicks": 42454,
+  "impressions": 2738008,
+  "ctr": 0.0155,
   "position": 5.9
  },
- "branded_clicks": 7231,
- "nonbranded_clicks": 10144,
- "unattributed_clicks": 19142,
- "query_count": 24334,
+ "branded_clicks": 7219,
+ "nonbranded_clicks": 10075,
+ "unattributed_clicks": 19199,
+ "query_count": 24464,
  "query_list_capped": false,
- "page_count": 2544
+ "page_count": 2537
 }
