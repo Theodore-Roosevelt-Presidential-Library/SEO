@@ -11,13 +11,13 @@
  },
  "opportunities": {
   "state": "ok",
-  "message": "124 striking-distance queries, 55 low-CTR pages; 4 recently changed pages held back",
-  "updated": "2026-12-09T13:28:11+00:00"
+  "message": "123 striking-distance queries, 55 low-CTR pages; 4 recently changed pages held back",
+  "updated": "2026-12-10T13:27:49+00:00"
  },
  "gsc": {
   "state": "ok",
-  "message": "24616 queries, 2557 pages (2026-11-09 to 2026-12-06); 270 changed pages tracked",
-  "updated": "2026-12-09T13:28:11+00:00"
+  "message": "24739 queries, 2582 pages (2026-11-10 to 2026-12-07); 270 changed pages tracked",
+  "updated": "2026-12-10T13:27:49+00:00"
  },
  "ai_visibility": {
   "state": "error",
@@ -32,12 +32,12 @@
  "digest": {
   "state": "ok",
   "message": "llms.txt, digest.md and digest.json rebuilt",
-  "updated": "2026-12-09T13:28:21+00:00"
+  "updated": "2026-12-10T13:27:58+00:00"
  },
  "checkout": {
   "state": "ok",
   "message": "Checkout completion n/a; steps not tracked: view_item, add_to_cart, begin_checkout, add_payment_info",
-  "updated": "2026-12-09T13:28:21+00:00"
+  "updated": "2026-12-10T13:27:58+00:00"
  },
  "curate": {
   "state": "ok",
@@ -63,6 +63,6 @@
  "indexnow": {
   "state": "skipped",
   "message": "No IndexNow key yet: see the work queue task 'Turn on IndexNow'.",
-  "updated": "2026-12-09T13:28:21+00:00"
+  "updated": "2026-12-10T13:27:58+00:00"
  }
 }
