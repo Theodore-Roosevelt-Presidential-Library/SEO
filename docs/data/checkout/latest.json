@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:24:44+00:00",
+ "updated": "2026-12-13T13:24:14+00:00",
  "store": "access.trlibrary.com",
  "period": "last 28 days",
  "note": "Rates only; counts are never published. Users who triggered each step on the ticket store, from GA4.",
@@ -22,13 +22,13 @@
    "add_payment_info"
   ],
   "of_store_visitors": {
-   "purchase": 0.111
+   "purchase": 0.11
   },
   "step_to_step": {
-   "store_visit->purchase": 0.111
+   "store_visit->purchase": 0.11
   },
   "checkout_completion": null,
-  "store_conversion": 0.111
+  "store_conversion": 0.11
  },
  "previous": {
   "tracked_steps": [
@@ -41,13 +41,13 @@
    "add_payment_info"
   ],
   "of_store_visitors": {
-   "purchase": 0.255
+   "purchase": 0.245
   },
   "step_to_step": {
-   "store_visit->purchase": 0.255
+   "store_visit->purchase": 0.245
   },
   "checkout_completion": null,
-  "store_conversion": 0.255
+  "store_conversion": 0.245
  },
  "by_device": {
   "mobile": {
@@ -80,13 +80,13 @@
     "add_payment_info"
    ],
    "of_store_visitors": {
-    "purchase": 0.157
+    "purchase": 0.153
    },
    "step_to_step": {
-    "store_visit->purchase": 0.157
+    "store_visit->purchase": 0.153
    },
    "checkout_completion": null,
-   "store_conversion": 0.157
+   "store_conversion": 0.153
   },
   "tablet": {
    "tracked_steps": [
@@ -99,21 +99,21 @@
     "add_payment_info"
    ],
    "of_store_visitors": {
-    "purchase": 0.05
+    "purchase": 0.046
    },
    "step_to_step": {
-    "store_visit->purchase": 0.05
+    "store_visit->purchase": 0.046
    },
    "checkout_completion": null,
-   "store_conversion": 0.05
+   "store_conversion": 0.046
   }
  },
- "ticket_page_to_store": 0.368,
+ "ticket_page_to_store": 0.364,
  "weekly": [
   {
    "week": "202638",
    "checkout_completion": null,
-   "store_conversion": 0.345
+   "store_conversion": 0.308
   },
   {
    "week": "202639",
@@ -173,26 +173,19 @@
   {
    "week": "202650",
    "checkout_completion": null,
-   "store_conversion": 0.101
+   "store_conversion": 0.1
   }
  ],
  "store_friction": {
   "period": "last 3 days",
   "overall": {
-   "dead_clicks": 7.7,
+   "dead_clicks": 7.0,
    "excessive_scroll": 0.0,
-   "rage_clicks": 0.2,
-   "quick_backs": 4.3,
-   "scroll_depth": 35.8
+   "rage_clicks": 0.1,
+   "quick_backs": 4.4,
+   "scroll_depth": 34.9
   },
   "pages": {
-   "tickets": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 10.0,
-    "excessive_scroll": 0.0
-   },
    "private-events/inquiry": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
@@ -200,25 +193,32 @@
     "scroll_depth": 100.0,
     "excessive_scroll": 0.0
    },
-   "membership/join": {
+   "calendar/specialty-tour": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 99.0,
+    "scroll_depth": 50.0,
+    "excessive_scroll": 0.0
+   },
+   "tickets": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 14.0,
     "excessive_scroll": 0.0
    },
    "search": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 92.0,
+    "scroll_depth": 100.0,
     "excessive_scroll": 0.0
    },
-   "visit/biking": {
+   "visit/national-park": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 6.0,
+    "scroll_depth": 4.0,
     "excessive_scroll": 0.0
    },
    "visit/itineraries/one-day": {
@@ -228,53 +228,74 @@
     "scroll_depth": 59.0,
     "excessive_scroll": 0.0
    },
-   "visit/national-park": {
+   "membership/join": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 15.0,
-    "excessive_scroll": 0.0
-   },
-   "visit/itineraries/north-on-29": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 5.0,
-    "excessive_scroll": 0.0
-   },
-   "visit/itineraries/presidential-libraries": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 8.0,
+    "scroll_depth": 99.0,
     "excessive_scroll": 0.0
    },
    "holidaytrees": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 2.0,
+    "scroll_depth": 1.0,
+    "excessive_scroll": 0.0
+   },
+   "visit/itineraries/north-on-29": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 7.0,
+    "excessive_scroll": 0.0
+   },
+   "private-events": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 38.0,
+    "excessive_scroll": 0.0
+   },
+   "calendar/special-event/elkhorn-evenings": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 27.0,
+    "excessive_scroll": 0.0
+   },
+   "visit/itineraries/presidential-libraries": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 13.0,
     "excessive_scroll": 0.0
    },
    "orders/tickets": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 99.5,
+    "scroll_depth": 91.5,
     "excessive_scroll": 0.0
    },
    "visit/itineraries/3-days-medora": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 8.0,
+    "scroll_depth": 24.0,
     "excessive_scroll": 0.0
    },
    "tr/presidency/race": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 9.0,
+    "scroll_depth": 82.0,
+    "excessive_scroll": 0.0
+   },
+   "holiday-2026": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 99.0,
     "excessive_scroll": 0.0
    },
    "tr/presidency/executive-actions/story": {
@@ -288,14 +309,14 @@
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 55.2,
+    "scroll_depth": 50.8,
     "excessive_scroll": 0.0
    },
-   "tr/people": {
+   "quiz/pets": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 9.0,
+    "scroll_depth": 100.0,
     "excessive_scroll": 0.0
    },
    "tr/people/alice-longworth/1905-asia-mission": {
@@ -303,13 +324,6 @@
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
     "scroll_depth": 60.0,
-    "excessive_scroll": 0.0
-   },
-   "tr/for-educators/elementary": {
-    "dead_clicks": 100.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 96.0,
     "excessive_scroll": 0.0
    },
    "tr/presidency/executive-actions/action": {
@@ -330,42 +344,14 @@
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 100.0,
-    "excessive_scroll": 0.0
-   },
-   "visit/scenic-drives": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 8.0,
-    "excessive_scroll": 0.0
-   },
-   "calendar/special-event/elkhorn-evenings": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 59.0,
+    "scroll_depth": 45.8,
     "excessive_scroll": 0.0
    },
    "visit/itineraries/chicago-badlands": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 4.0,
-    "excessive_scroll": 0.0
-   },
-   "tr/badlands/where-to-see": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 12.0,
-    "excessive_scroll": 0.0
-   },
-   "tr/fake-quotes": {
-    "dead_clicks": 25.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 42.8,
+    "scroll_depth": 11.0,
     "excessive_scroll": 0.0
    },
    "calendar/special-event/visit-santa-claus": {
@@ -375,32 +361,25 @@
     "scroll_depth": 76.0,
     "excessive_scroll": 0.0
    },
+   "tr/badlands/where-to-see": {
+    "dead_clicks": 100.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 17.0,
+    "excessive_scroll": 0.0
+   },
+   "tr/fake-quotes": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 67.7,
+    "excessive_scroll": 0.0
+   },
    "orders/calendar": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 99.8,
-    "excessive_scroll": 0.0
-   },
-   "checkout/confirm": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 99.8,
-    "excessive_scroll": 0.0
-   },
-   "tr/tr-mount-rushmore": {
-    "dead_clicks": 22.2,
-    "rage_clicks": 11.1,
-    "quick_backs": 0.0,
-    "scroll_depth": 73.9,
-    "excessive_scroll": 0.0
-   },
-   "/": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 100.0,
-    "scroll_depth": 49.3,
+    "scroll_depth": 100.0,
     "excessive_scroll": 0.0
    },
    "tr/people/leonard-wood": {
@@ -408,6 +387,20 @@
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
     "scroll_depth": 15.0,
+    "excessive_scroll": 0.0
+   },
+   "tr/tr-mount-rushmore": {
+    "dead_clicks": 14.3,
+    "rage_clicks": 14.3,
+    "quick_backs": 0.0,
+    "scroll_depth": 65.0,
+    "excessive_scroll": 0.0
+   },
+   "/": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 100.0,
     "excessive_scroll": 0.0
    },
    "tr/people/john-muir": {
@@ -421,21 +414,14 @@
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 9.0,
-    "excessive_scroll": 0.0
-   },
-   "visit/planner": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 99.5,
+    "scroll_depth": 7.5,
     "excessive_scroll": 0.0
    },
    "tr/for-educators/middle-school": {
-    "dead_clicks": 66.7,
+    "dead_clicks": 100.0,
     "rage_clicks": 0.0,
-    "quick_backs": 33.3,
-    "scroll_depth": 75.0,
+    "quick_backs": 100.0,
+    "scroll_depth": 96.0,
     "excessive_scroll": 0.0
    },
    "tr/valentines-day-timeline": {
@@ -445,32 +431,25 @@
     "scroll_depth": 91.0,
     "excessive_scroll": 0.0
    },
-   "holiday-2026": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 99.0,
-    "excessive_scroll": 0.0
-   },
    "next-250": {
-    "dead_clicks": 6.2,
+    "dead_clicks": 5.3,
     "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 53.3,
+    "quick_backs": 10.5,
+    "scroll_depth": 61.2,
     "excessive_scroll": 0.0
    },
    "orders/forms": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 98.7,
+    "scroll_depth": 100.0,
     "excessive_scroll": 0.0
    },
-   "visit": {
+   "visit/biking": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 35.0,
+    "scroll_depth": 4.0,
     "excessive_scroll": 0.0
    },
    "tr/new-york-politics/double-tragedy": {
@@ -481,10 +460,10 @@
     "excessive_scroll": 0.0
    },
    "tr/rise-to-power/jacob-riis": {
-    "dead_clicks": 20.0,
+    "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 23.6,
+    "scroll_depth": 28.0,
     "excessive_scroll": 0.0
    },
    "quiz/who-was-tr": {
@@ -505,7 +484,7 @@
     "dead_clicks": 21.4,
     "rage_clicks": 0.0,
     "quick_backs": 7.2,
-    "scroll_depth": 94.0,
+    "scroll_depth": 99.5,
     "excessive_scroll": 0.0
    },
    "tr/presidency/foreign-policy": {
@@ -519,14 +498,7 @@
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 87.5,
-    "excessive_scroll": 0.0
-   },
-   "visit/groups/field-trips": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 55.0,
+    "scroll_depth": 89.0,
     "excessive_scroll": 0.0
    },
    "visit/one-medora": {
@@ -546,43 +518,36 @@
    "checkout/process": {
     "dead_clicks": 100.0,
     "rage_clicks": 0.0,
-    "quick_backs": 100.0,
-    "scroll_depth": 100.0,
-    "excessive_scroll": 0.0
-   },
-   "quiz/gilded-age": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
     "quick_backs": 0.0,
     "scroll_depth": 100.0,
-    "excessive_scroll": 0.0
-   },
-   "teach-tr": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 60.0,
     "excessive_scroll": 0.0
    },
    "visit/faq/tickets": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 100.0,
-    "scroll_depth": 85.0,
+    "scroll_depth": 78.5,
     "excessive_scroll": 0.0
    },
-   "tr/presidency/railroad-regulation": {
-    "dead_clicks": 25.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 26.2,
-    "excessive_scroll": 0.0
-   },
-   "tr/presidency/executive-power": {
+   "visit": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 62.0,
+    "scroll_depth": 4.0,
+    "excessive_scroll": 0.0
+   },
+   "quiz/presidency": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 100.0,
+    "excessive_scroll": 0.0
+   },
+   "tr/presidency/railroad-regulation": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 8.0,
     "excessive_scroll": 0.0
    },
    "visit/stargazing/northern-lights": {
@@ -593,10 +558,10 @@
     "excessive_scroll": 0.0
    },
    "tr/presidency": {
-    "dead_clicks": 0.0,
+    "dead_clicks": 20.0,
     "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 6.0,
+    "quick_backs": 20.0,
+    "scroll_depth": 17.0,
     "excessive_scroll": 0.0
    },
    "tr/presidency/strenuous-life-in-office": {
@@ -606,18 +571,11 @@
     "scroll_depth": 15.0,
     "excessive_scroll": 0.0
    },
-   "tr/kids-timeline": {
-    "dead_clicks": 25.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 63.8,
-    "excessive_scroll": 0.0
-   },
-   "visit/camping": {
+   "visit/planner": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
-    "quick_backs": 100.0,
-    "scroll_depth": 100.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 99.5,
     "excessive_scroll": 0.0
    },
    "tr/5-big-adventures": {
@@ -625,20 +583,6 @@
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
     "scroll_depth": 78.0,
-    "excessive_scroll": 0.0
-   },
-   "tr/complex-legacy/equestrian-statue": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 13.0,
-    "excessive_scroll": 0.0
-   },
-   "tr/presidency/conservation/john-muir": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 100.0,
     "excessive_scroll": 0.0
    },
    "visit/maps/print": {
@@ -655,11 +599,18 @@
     "scroll_depth": 73.0,
     "excessive_scroll": 0.0
    },
+   "calendar/daily-activity/room-sixty-years-front-lines-history": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 43.0,
+    "excessive_scroll": 0.0
+   },
    "tr/presidency/conservation": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 64.2,
+    "scroll_depth": 74.7,
     "excessive_scroll": 0.0
    },
    "video/view/gPqE13bB8YI": {
@@ -669,18 +620,18 @@
     "scroll_depth": 17.0,
     "excessive_scroll": 0.0
    },
-   "about/press/press-releases/theodore-roosevelt-presidential-library-welcomes-new-trustees-ahead-2026": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 72.0,
-    "excessive_scroll": 0.0
-   },
    "tr/tr-save-the-bison": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
     "scroll_depth": 51.0,
+    "excessive_scroll": 0.0
+   },
+   "about/press/press-releases/theodore-roosevelt-presidential-library-welcomes-new-trustees-ahead-2026": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 72.0,
     "excessive_scroll": 0.0
    },
    "tr/post-presidency": {
@@ -694,7 +645,7 @@
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 80.5,
+    "scroll_depth": 66.0,
     "excessive_scroll": 0.0
    },
    "calendar": {
@@ -712,24 +663,24 @@
     "excessive_scroll": 0.0
    },
    "tr/badlands": {
-    "dead_clicks": 0.0,
+    "dead_clicks": 20.0,
     "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 19.2,
+    "quick_backs": 20.0,
+    "scroll_depth": 20.6,
     "excessive_scroll": 0.0
    },
    "tr/presidency/elections": {
-    "dead_clicks": 40.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 48.8,
-    "excessive_scroll": 20.0
-   },
-   "tr/quotes/citizenship": {
     "dead_clicks": 33.3,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 42.3,
+    "scroll_depth": 38.6,
+    "excessive_scroll": 0.0
+   },
+   "tr/quotes/citizenship": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 18.0,
     "excessive_scroll": 0.0
    },
    "about/press/press-releases/equestrian-statue-heading-trpl": {
@@ -737,13 +688,6 @@
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
     "scroll_depth": 80.0,
-    "excessive_scroll": 0.0
-   },
-   "visit/exhibits/artificial-intelligence": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 26.0,
     "excessive_scroll": 0.0
    },
    "tr/early-life/family-travels": {
@@ -764,14 +708,7 @@
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 10.0,
-    "excessive_scroll": 0.0
-   },
-   "visit/itineraries/13-day-denver-wyoming": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 9.0,
+    "scroll_depth": 12.9,
     "excessive_scroll": 0.0
    },
    "staff-members/clancy-griggs": {
@@ -782,24 +719,31 @@
     "excessive_scroll": 0.0
    },
    "visit/tours": {
-    "dead_clicks": 33.3,
+    "dead_clicks": 16.7,
     "rage_clicks": 0.0,
-    "quick_backs": 33.3,
-    "scroll_depth": 76.3,
+    "quick_backs": 50.0,
+    "scroll_depth": 77.7,
+    "excessive_scroll": 0.0
+   },
+   "calendar/specialty-tour/architecture-and-sustainability-tour": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 89.0,
     "excessive_scroll": 0.0
    },
    "about/trustees": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
-    "quick_backs": 37.5,
-    "scroll_depth": 71.9,
+    "quick_backs": 20.0,
+    "scroll_depth": 67.7,
     "excessive_scroll": 0.0
    },
    "research/archives": {
-    "dead_clicks": 33.3,
+    "dead_clicks": 50.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 95.0,
+    "scroll_depth": 99.0,
     "excessive_scroll": 0.0
    },
    "staff-members/susan-sarna": {
@@ -811,44 +755,44 @@
    },
    "tr/presidency/panama-canal": {
     "dead_clicks": 33.3,
-    "rage_clicks": 2.8,
-    "quick_backs": 2.8,
-    "scroll_depth": 48.5,
+    "rage_clicks": 0.0,
+    "quick_backs": 3.3,
+    "scroll_depth": 51.9,
     "excessive_scroll": 0.0
    },
    "tr/quotes/strenuous-life": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 28.6,
+    "scroll_depth": 22.6,
     "excessive_scroll": 0.0
    },
    "project/sustainability": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
-    "quick_backs": 14.3,
-    "scroll_depth": 67.2,
-    "excessive_scroll": 0.0
-   },
-   "private-events": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 11.0,
+    "quick_backs": 20.0,
+    "scroll_depth": 76.8,
     "excessive_scroll": 0.0
    },
    "visit/directions": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
+    "quick_backs": 100.0,
+    "scroll_depth": 14.0,
+    "excessive_scroll": 0.0
+   },
+   "visit/scenic-drives": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 13.7,
+    "scroll_depth": 19.0,
     "excessive_scroll": 0.0
    },
    "visit/eat": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 21.9,
+    "scroll_depth": 99.0,
     "excessive_scroll": 0.0
    },
    "tr/people/quanah-parker": {
@@ -861,22 +805,15 @@
    "tr/conservation": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
-    "quick_backs": 50.0,
-    "scroll_depth": 65.2,
+    "quick_backs": 25.0,
+    "scroll_depth": 66.4,
     "excessive_scroll": 0.0
    },
    "membership/detail": {
     "dead_clicks": 50.0,
     "rage_clicks": 0.0,
-    "quick_backs": 33.3,
+    "quick_backs": 50.0,
     "scroll_depth": 100.0,
-    "excessive_scroll": 0.0
-   },
-   "podcast/good-citizen/rahm-emanuel-fight-center-and-winning-lottery-life": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 39.0,
     "excessive_scroll": 0.0
    },
    "about/trustees/john-palfrey": {
@@ -884,6 +821,20 @@
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
     "scroll_depth": 71.0,
+    "excessive_scroll": 0.0
+   },
+   "calendar/specialty-tour/theodore-roosevelt-and-american-empire-tour": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 66.0,
+    "excessive_scroll": 0.0
+   },
+   "visit/itineraries/13-day-denver-wyoming": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 9.0,
     "excessive_scroll": 0.0
    },
    "tr/presidency/brownsville": {
@@ -901,10 +852,10 @@
     "excessive_scroll": 0.0
    },
    "staff-members": {
-    "dead_clicks": 14.3,
+    "dead_clicks": 0.0,
     "rage_clicks": 0.0,
-    "quick_backs": 42.9,
-    "scroll_depth": 59.7,
+    "quick_backs": 37.5,
+    "scroll_depth": 66.0,
     "excessive_scroll": 0.0
    },
    "about/trustees/victoria-chambers": {
@@ -915,10 +866,10 @@
     "excessive_scroll": 0.0
    },
    "tr/presidency/nobel-peace-prize": {
-    "dead_clicks": 12.5,
+    "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 63.6,
+    "scroll_depth": 62.8,
     "excessive_scroll": 0.0
    },
    "about": {
@@ -926,6 +877,13 @@
     "rage_clicks": 0.0,
     "quick_backs": 50.0,
     "scroll_depth": 81.0,
+    "excessive_scroll": 0.0
+   },
+   "checkout/confirm": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 100.0,
     "excessive_scroll": 0.0
    },
    "research/family-tree": {
@@ -963,13 +921,6 @@
     "scroll_depth": 99.0,
     "excessive_scroll": 0.0
    },
-   "calendar/special-event": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 89.4,
-    "excessive_scroll": 0.0
-   },
    "visit/itineraries/weekend-drives": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
@@ -977,39 +928,39 @@
     "scroll_depth": 10.0,
     "excessive_scroll": 0.0
    },
+   "video/view/k3U8V1HmKDs": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 44.0,
+    "excessive_scroll": 0.0
+   },
    "tr/legacy/the-library": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 18.6,
+    "scroll_depth": 14.7,
     "excessive_scroll": 0.0
    },
    "tr/presidency/executive-actions": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
-    "quick_backs": 20.0,
-    "scroll_depth": 37.8,
+    "quick_backs": 25.0,
+    "scroll_depth": 46.2,
     "excessive_scroll": 0.0
    },
    "tr/timeline": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 29.5,
+    "scroll_depth": 7.0,
     "excessive_scroll": 0.0
    },
    "digital-guide": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 79.5,
-    "excessive_scroll": 0.0
-   },
-   "quiz/progressive-era": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 88.0,
+    "scroll_depth": 78.0,
     "excessive_scroll": 0.0
    },
    "tr/legacy": {
@@ -1019,25 +970,39 @@
     "scroll_depth": 89.0,
     "excessive_scroll": 0.0
    },
+   "calendar/special-event/butchery-workshop": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 23.0,
+    "excessive_scroll": 0.0
+   },
    "visit/exhibits": {
-    "dead_clicks": 100.0,
-    "rage_clicks": 100.0,
+    "dead_clicks": 50.0,
+    "rage_clicks": 50.0,
     "quick_backs": 0.0,
-    "scroll_depth": 19.0,
+    "scroll_depth": 18.5,
     "excessive_scroll": 0.0
    },
-   "tr": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 100.0,
-    "scroll_depth": 27.0,
-    "excessive_scroll": 0.0
-   },
-   "tr/speeches/confession-of-faith": {
+   "tr/tr-shot": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 28.0,
+    "scroll_depth": 22.3,
+    "excessive_scroll": 0.0
+   },
+   "tr/quotes": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 96.0,
+    "excessive_scroll": 0.0
+   },
+   "visit/itineraries/roosevelt-triangle": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 32.0,
     "excessive_scroll": 0.0
    },
    "about/trustees/dr-chevy-humphrey": {
@@ -1065,7 +1030,7 @@
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 42.5,
+    "scroll_depth": 37.0,
     "excessive_scroll": 0.0
    },
    "staff-members/chris-blackwell": {
@@ -1086,14 +1051,21 @@
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 47.0,
+    "scroll_depth": 38.5,
+    "excessive_scroll": 0.0
+   },
+   "visit/medora": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 7.0,
     "excessive_scroll": 0.0
    },
    "about/trustees/doris-kearns-goodwin": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 86.0,
+    "scroll_depth": 89.5,
     "excessive_scroll": 0.0
    },
    "tr/people/medora-de-mores": {
@@ -1103,39 +1075,32 @@
     "scroll_depth": 100.0,
     "excessive_scroll": 0.0
    },
-   "tr/myths": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 80.0,
-    "excessive_scroll": 0.0
-   },
    "tr/early-life/childhood-illness": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 57.5,
+    "scroll_depth": 74.0,
     "excessive_scroll": 0.0
    },
-   "membership": {
+   "tr/myths": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 54.0,
+    "scroll_depth": 86.0,
     "excessive_scroll": 0.0
    },
    "video/view/FH2iglgaMZE": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 58.3,
+    "scroll_depth": 38.0,
     "excessive_scroll": 0.0
    },
    "tr/complex-legacy/race": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 23.2,
+    "scroll_depth": 27.0,
     "excessive_scroll": 0.0
    },
    "tr/post-presidency/final-visit-medora": {
@@ -1163,14 +1128,14 @@
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 36.6,
+    "scroll_depth": 33.9,
     "excessive_scroll": 0.0
    },
-   "tr/presidency/white-house-family/pets": {
+   "visit/activities": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 81.0,
+    "scroll_depth": 94.0,
     "excessive_scroll": 0.0
    },
    "tr/presidency-timeline": {
@@ -1198,14 +1163,21 @@
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 78.3,
+    "scroll_depth": 84.0,
     "excessive_scroll": 0.0
    },
    "tr/post-presidency/river-of-doubt": {
-    "dead_clicks": 11.1,
+    "dead_clicks": 25.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 52.5,
+    "scroll_depth": 36.2,
+    "excessive_scroll": 0.0
+   },
+   "visit/exhibits/kennerly": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 24.0,
     "excessive_scroll": 0.0
    },
    "tr/new-york-politics": {
@@ -1213,20 +1185,6 @@
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
     "scroll_depth": 26.0,
-    "excessive_scroll": 0.0
-   },
-   "visit/itineraries/roosevelt-triangle": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 32.0,
-    "excessive_scroll": 0.0
-   },
-   "visit/medora": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 7.0,
     "excessive_scroll": 0.0
    },
    "video/view/Hjg-Lz0WqnA": {
@@ -1240,14 +1198,21 @@
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 96.0,
+    "scroll_depth": 97.5,
     "excessive_scroll": 0.0
    },
    "tr/teddy-nickname": {
-    "dead_clicks": 50.0,
+    "dead_clicks": 100.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 31.3,
+    "scroll_depth": 33.0,
+    "excessive_scroll": 0.0
+   },
+   "tr/people/henry-cabot-lodge": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 10.0,
     "excessive_scroll": 0.0
    },
    "staff-members/sigrid-letcher": {
@@ -1258,10 +1223,10 @@
     "excessive_scroll": 0.0
    },
    "tr/presidency/food-and-drug": {
-    "dead_clicks": 26.7,
+    "dead_clicks": 31.8,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 33.6,
+    "scroll_depth": 44.6,
     "excessive_scroll": 0.0
    },
    "tr/badlands/bad-lands-cow-boy": {
@@ -1275,14 +1240,14 @@
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 18.0,
+    "scroll_depth": 25.0,
     "excessive_scroll": 0.0
    },
    "visit/exhibits/main": {
-    "dead_clicks": 0.0,
+    "dead_clicks": 33.3,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 63.4,
+    "scroll_depth": 20.3,
     "excessive_scroll": 0.0
    },
    "tr/presidency/japan": {
@@ -1291,58 +1256,6 @@
     "quick_backs": 0.0,
     "scroll_depth": 9.0,
     "excessive_scroll": 0.0
-   },
-   "quiz/back-to-school": {
-    "dead_clicks": 100.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 69.0,
-    "excessive_scroll": 0.0
-   },
-   "staff-members/barbara-shockey": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 71.0,
-    "excessive_scroll": 0.0
-   },
-   "tr/homes-and-places": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 35.0,
-    "excessive_scroll": 0.0
-   },
-   "tr/complex-legacy/native-americans": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 33.0,
-    "excessive_scroll": 0.0
-   },
-   "tr/quotes/conservation": {
-    "dead_clicks": 33.3,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 41.6,
-    "excessive_scroll": 0.0
-   },
-   "calendar/daily-activity/room-sixty-years-front-lines-history": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 100.0,
-    "excessive_scroll": 0.0
-   },
-   "tr/legacy/mount-rushmore": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 12.0,
-    "excessive_scroll": 0.0
-   },
-   "tr/early-life/civil-war": {
-    "scroll_depth": 96.0
    }
   }
  }
