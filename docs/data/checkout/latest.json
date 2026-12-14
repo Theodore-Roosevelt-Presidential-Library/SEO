@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:07:52+00:00",
+ "updated": "2026-12-14T13:29:15+00:00",
  "store": "access.trlibrary.com",
  "period": "last 28 days",
  "note": "Rates only; counts are never published. Users who triggered each step on the ticket store, from GA4.",
@@ -178,7 +178,7 @@
    "excessive_scroll": 0.0,
    "rage_clicks": 0.1,
    "quick_backs": 4.3,
-   "scroll_depth": 31.9
+   "scroll_depth": 31.8
   },
   "pages": {
    "tickets": {
@@ -206,7 +206,7 @@
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 5.0,
+    "scroll_depth": 8.0,
     "excessive_scroll": 0.0
    },
    "membership/join": {
@@ -384,18 +384,18 @@
     "scroll_depth": 100.0,
     "excessive_scroll": 0.0
    },
-   "tr/people/leonard-wood": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 100.0,
-    "excessive_scroll": 0.0
-   },
    "tr/tr-mount-rushmore": {
     "dead_clicks": 33.3,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
     "scroll_depth": 60.5,
+    "excessive_scroll": 0.0
+   },
+   "tr/people/leonard-wood": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 100.0,
     "excessive_scroll": 0.0
    },
    "/": {
@@ -454,18 +454,18 @@
     "scroll_depth": 27.0,
     "excessive_scroll": 0.0
    },
-   "tr/rise-to-power/jacob-riis": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 9.0,
-    "excessive_scroll": 0.0
-   },
    "quiz/who-was-tr": {
     "dead_clicks": 100.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
     "scroll_depth": 93.0,
+    "excessive_scroll": 0.0
+   },
+   "tr/rise-to-power/jacob-riis": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 9.0,
     "excessive_scroll": 0.0
    },
    "search": {
@@ -479,7 +479,7 @@
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 22.0,
+    "scroll_depth": 22.3,
     "excessive_scroll": 0.0
    },
    "about/press/press-releases/theodore-roosevelt-presidential-library-opening-celebrations-july-4-2026": {
@@ -644,10 +644,10 @@
     "excessive_scroll": 0.0
    },
    "tr/quotes/citizenship": {
-    "dead_clicks": 0.0,
+    "dead_clicks": 50.0,
     "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 18.0,
+    "quick_backs": 25.0,
+    "scroll_depth": 43.2,
     "excessive_scroll": 0.0
    },
    "tr/family/fdr-connection": {
@@ -686,10 +686,10 @@
     "excessive_scroll": 0.0
    },
    "tr/presidency/panama-canal": {
-    "dead_clicks": 28.6,
+    "dead_clicks": 30.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 57.7,
+    "scroll_depth": 56.6,
     "excessive_scroll": 0.0
    },
    "tr/quotes/strenuous-life": {
@@ -944,18 +944,18 @@
     "scroll_depth": 6.0,
     "excessive_scroll": 0.0
    },
-   "tr/early-life/childhood-illness": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 76.0,
-    "excessive_scroll": 0.0
-   },
    "tr/myths": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
     "scroll_depth": 98.0,
+    "excessive_scroll": 0.0
+   },
+   "tr/early-life/childhood-illness": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 76.0,
     "excessive_scroll": 0.0
    },
    "tr/post-presidency/final-visit-medora": {
@@ -1018,7 +1018,7 @@
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 29.5,
+    "scroll_depth": 29.7,
     "excessive_scroll": 0.0
    },
    "visit/exhibits/kennerly": {

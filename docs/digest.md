@@ -1,5 +1,5 @@
 # trlibrary.com search & AI visibility digest
-Generated 2026-12-14T13:10:42+00:00 from https://seo.labs.trlibrary.com. Full data: see 'Raw data' at the end.
+Generated 2026-12-14T13:29:27+00:00 from https://seo.labs.trlibrary.com. Full data: see 'Raw data' at the end.
 
 ## How to use this
 This briefing is for doing the work, not only describing it. An assistant pointed here has four jobs, in this order:
@@ -277,17 +277,17 @@ House rules for any change:
 |---|---|---|---|
 | audit | ok | 2026-12-14T12:41:21+00:00 | Crawled 1162 pages, health 95/100 |
 | ranks | ok | 2026-12-14T12:48:45+00:00 | 45 keywords checked |
-| opportunities | ok | 2026-12-14T12:51:48+00:00 | 129 striking-distance queries, 58 low-CTR pages |
-| gsc | ok | 2026-12-14T12:39:05+00:00 | 24946 queries, 3100 pages (2026-11-14 to 2026-12-11); 270 changed pages tracked |
+| opportunities | ok | 2026-12-14T13:29:12+00:00 | 129 striking-distance queries, 58 low-CTR pages |
+| gsc | ok | 2026-12-14T13:29:12+00:00 | 24946 queries, 3100 pages (2026-11-14 to 2026-12-11); 270 changed pages tracked |
 | ai_visibility | error | 2026-12-14T12:51:48+00:00 | 23 answers from ChatGPT, Gemini, Perplexity; 46 failed: OpenAI 404: {   "error": {     "message": "The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations" |
 | tips | ok | 2026-12-14T13:10:42+00:00 | Gemini wrote tips for 8 pages |
-| digest | ok | 2026-12-13T13:24:23+00:00 | llms.txt, digest.md and digest.json rebuilt |
-| checkout | ok | 2026-12-14T13:08:16+00:00 | Checkout completion n/a; steps not tracked: view_item, add_to_cart, begin_checkout, add_payment_info |
+| digest | ok | 2026-12-14T13:10:42+00:00 | llms.txt, digest.md and digest.json rebuilt |
+| checkout | ok | 2026-12-14T13:29:27+00:00 | Checkout completion n/a; steps not tracked: view_item, add_to_cart, begin_checkout, add_payment_info |
 | curate | ok | 2026-12-14T12:41:21+00:00 | 25 discovered keywords and 8 discovered questions tracked; 0 changes today |
 | ux | ok | 2026-12-14T13:05:32+00:00 | 82 pages; PageSpeed on 81; AI task check by gemini (gemini-3.8-flash); GA4 on; Clarity off; 1 errors, e.g. PageSpeed /visit/maps: PageSpeed 500: {   "error": {     "code": 500,     "message": "Lighthouse returned error: PAGE_HUNG. Lighthouse was unable to reliably load the URL you requeste |
 | links | ok | 2026-12-14T13:06:47+00:00 | 1198 pages crawled; 8 broken internal links (redirects proposed); 686 suggested links; 42 orphan pages; 27 related pairs without links |
 | schema | ok | 2026-12-14T13:07:49+00:00 | 774/911 content pages have their own markup; 9 sitewide issues |
-| indexnow | skipped | 2026-12-13T13:24:23+00:00 | No IndexNow key yet: see the work queue task 'Turn on IndexNow'. |
+| indexnow | skipped | 2026-12-14T13:29:27+00:00 | No IndexNow key yet: see the work queue task 'Turn on IndexNow'. |
 
 ## Google Search (Search Console)
 2026-11-14 to 2026-12-11 vs the prior 28 days: **37,602 clicks** (prior 41,040), 3,200,529 impressions (prior 2,836,057), CTR 1.2% (prior 1.5%), average position 5.8 (prior 5.8). Branded clicks 7176, non-branded 10401, search term hidden by Google 20025.
@@ -935,14 +935,14 @@ Most fixes are one change to a Drupal template per content type (ask FiveJars); 
 ## Ticket checkout (GA4, rates only)
 Checkout completion – (prior –); store visitors who buy 11% (prior 24%); ticket page to store 36%. Steps the store doesn't report: view_item, add_to_cart, begin_checkout, add_payment_info.
 
-Store frustration signals (last 3 days, Clarity): dead clicks 5.2% of sessions, rage clicks 0.1%, quick backs 4.3%, scroll depth 31.9%.
+Store frustration signals (last 3 days, Clarity): dead clicks 5.2% of sessions, rage clicks 0.1%, quick backs 4.3%, scroll depth 31.8%.
 
 | Store page | Dead % | Rage % | Quick back % | Scroll % |
 |---|---|---|---|---|
 | tickets | 0 | 0 | 0 | 5 |
 | holidaytrees | 0 | 0 | 0 | 2 |
 | calendar/specialty-tour | 0 | 0 | 0 | 56 |
-| visit/national-park | 0 | 0 | 0 | 5 |
+| visit/national-park | 0 | 0 | 0 | 8 |
 | membership/join | 0 | 0 | 0 | 71.3 |
 | private-events | 0 | 0 | 0 | 38 |
 | visit/itineraries/north-on-29 | 0 | 0 | 0 | 30 |
@@ -968,8 +968,8 @@ Store frustration signals (last 3 days, Clarity): dead clicks 5.2% of sessions, 
 | checkout/process | 100 | 0 | 0 | 99.5 |
 | auth/members | 0 | 0 | 0 | 100 |
 | orders/calendar | 0 | 0 | 100 | 100 |
-| tr/people/leonard-wood | 0 | 0 | 0 | 100 |
 | tr/tr-mount-rushmore | 33.3 | 0 | 0 | 60.5 |
+| tr/people/leonard-wood | 0 | 0 | 0 | 100 |
 | / | 0 | 0 | 0 | 100 |
 | tr/people/john-muir | 0 | 0 | 0 | 96 |
 | quiz | 0 | 0 | 0 | 7.5 |
@@ -978,10 +978,10 @@ Store frustration signals (last 3 days, Clarity): dead clicks 5.2% of sessions, 
 | orders/forms | 0 | 0 | 0 | 100 |
 | next-250 | 0 | 0 | 14.3 | 61.9 |
 | tr/new-york-politics/double-tragedy | 0 | 0 | 0 | 27 |
-| tr/rise-to-power/jacob-riis | 0 | 0 | 0 | 9 |
 | quiz/who-was-tr | 100 | 0 | 0 | 93 |
+| tr/rise-to-power/jacob-riis | 0 | 0 | 0 | 9 |
 | search | 0 | 0 | 0 | 48.3 |
-| tr/presidency/foreign-policy | 0 | 0 | 0 | 22 |
+| tr/presidency/foreign-policy | 0 | 0 | 0 | 22.3 |
 | about/press/press-releases/theodore-roosevelt-presidential-library-opening-celebrations-july-4-2026 | 0 | 0 | 0 | 89 |
 | visit/one-medora | 0 | 0 | 0 | 97 |
 | membership | 0 | 0 | 0 | 92 |
@@ -1005,13 +1005,13 @@ Store frustration signals (last 3 days, Clarity): dead clicks 5.2% of sessions, 
 | tr/badlands | 33.3 | 0 | 66.7 | 20 |
 | tr/presidency/elections | 0 | 0 | 0 | 42.8 |
 | calendar | 0 | 0 | 0 | 60.1 |
-| tr/quotes/citizenship | 0 | 0 | 0 | 18 |
+| tr/quotes/citizenship | 50 | 0 | 25 | 43.2 |
 | tr/family/fdr-connection | 0 | 0 | 0 | 4 |
 | calendar/special-event | 0 | 0 | 0 | 95 |
 | visit/tours | 25 | 0 | 37.5 | 81 |
 | calendar/specialty-tour/architecture-and-sustainability-tour | 0 | 0 | 0 | 89 |
 | about/trustees | 0 | 0 | 14.3 | 72.9 |
-| tr/presidency/panama-canal | 28.6 | 0 | 0 | 57.7 |
+| tr/presidency/panama-canal | 30 | 0 | 0 | 56.6 |
 | tr/quotes/strenuous-life | 20 | 0 | 0 | 35 |
 | project/sustainability | 0 | 0 | 0 | 97 |
 | visit/directions | 0 | 0 | 100 | 14 |
@@ -1048,8 +1048,8 @@ Store frustration signals (last 3 days, Clarity): dead clicks 5.2% of sessions, 
 | visit/medora | 0 | 0 | 0 | 7 |
 | about/trustees/doris-kearns-goodwin | 0 | 0 | 0 | 93 |
 | tr/elkhorn-timeline | 0 | 0 | 0 | 6 |
-| tr/early-life/childhood-illness | 0 | 0 | 0 | 76 |
 | tr/myths | 0 | 0 | 0 | 98 |
+| tr/early-life/childhood-illness | 0 | 0 | 0 | 76 |
 | tr/post-presidency/final-visit-medora | 0 | 0 | 0 | 100 |
 | tr/badlands/frontier-life | 0 | 0 | 0 | 7 |
 | visit/lodging | 9.1 | 0 | 27.3 | 37 |
@@ -1058,7 +1058,7 @@ Store frustration signals (last 3 days, Clarity): dead clicks 5.2% of sessions, 
 | tr/presidency/conservation/reclamation | 0 | 0 | 0 | 8 |
 | tr/rise-to-power | 0 | 0 | 0 | 10.5 |
 | tr/complex-legacy | 0 | 0 | 0 | 100 |
-| tr/post-presidency/river-of-doubt | 0 | 0 | 0 | 29.5 |
+| tr/post-presidency/river-of-doubt | 0 | 0 | 0 | 29.7 |
 | visit/exhibits/kennerly | 0 | 0 | 0 | 22.5 |
 | tr/new-york-politics | 0 | 0 | 0 | 47 |
 | visit/itineraries/13-day-denver-wyoming | 0 | 0 | 0 | 4 |

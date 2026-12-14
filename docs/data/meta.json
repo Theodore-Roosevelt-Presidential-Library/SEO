@@ -1,17 +1,10 @@
 {
- "updated": "2026-12-14T13:10:42+00:00",
+ "updated": "2026-12-14T13:29:27+00:00",
  "last_run": [
   "gsc",
-  "audit",
-  "curate",
-  "ranks",
-  "ai_visibility",
   "opportunities",
-  "ux",
-  "links",
-  "schema",
   "checkout",
-  "tips",
+  "indexnow",
   "digest"
  ],
  "failed": []
