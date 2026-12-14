@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-07T13:16:12+00:00",
+ "generated": "2026-12-14T13:07:49+00:00",
  "summary": {
-  "pages_read": 1067,
-  "pages_with_own_markup": 381,
-  "typed_pages": 907,
-  "typed_pages_done": 355,
-  "coverage_pct": 39,
-  "faq_pages": 21,
-  "faq_questions": 150,
+  "pages_read": 1072,
+  "pages_with_own_markup": 800,
+  "typed_pages": 911,
+  "typed_pages_done": 774,
+  "coverage_pct": 85,
+  "faq_pages": 22,
+  "faq_questions": 155,
   "sitewide_issues": 9,
   "high": 1,
   "llms_txt": true
@@ -29,7 +29,7 @@
    "id": "mixed_hours",
    "severity": "medium",
    "title": "Restaurant and store hours are listed as the museum's hours",
-   "detail": "The museum entity carries 9 hours entries, including restaurant, store hours. Machines can't tell which hours mean the museum is open.",
+   "detail": "The museum entity carries 18 hours entries, including restaurant, store hours. Machines can't tell which hours mean the museum is open.",
    "fix": "Keep only museum hours on the Library entity. Give the restaurant and the store their own entities (Restaurant, Store) with their hours, linked with containsPlace.",
    "snippet": {
     "containsPlace": [
@@ -101,8 +101,8 @@
   {
    "id": "llms_drift",
    "severity": "low",
-   "title": "The live llms.txt has drifted from the site: 24 pages to add",
-   "detail": "www.trlibrary.com/llms.txt lists 200 pages; this week's draft from the sitemap lists 220. Sections added by hand in Drupal are left alone.",
+   "title": "The live llms.txt has drifted from the site: 25 pages to add",
+   "detail": "www.trlibrary.com/llms.txt lists 200 pages; this week's draft from the sitemap lists 221. Sections added by hand in Drupal are left alone.",
    "fix": "Edit the sections at /admin/content/llms-txt/sections: add the new pages under their heading and remove or repoint the links that left the sitemap. The draft has the wording for each new line.",
    "file": "data/site-llms.txt",
    "examples": [
@@ -143,2533 +143,6 @@
   }
  ],
  "groups": [
-  {
-   "incomplete": 0,
-   "property_gaps": {},
-   "key": "videos",
-   "label": "Video pages",
-   "schema_type": "VideoObject",
-   "why": "Video markup lets search and AI tools show and cite the Library's videos, with title, length and date.",
-   "drupal": "Add VideoObject JSON-LD to the video view template from the stored YouTube data (title, description, thumbnail, publish date, duration).",
-   "pages": 416,
-   "done": 0,
-   "missing": 416,
-   "example": {
-    "path": "/video/view/-QfzHHXPYqM",
-    "jsonld": {
-     "@context": "https://schema.org",
-     "@type": "VideoObject",
-     "@id": "https://www.trlibrary.com/video/view/-QfzHHXPYqM#main",
-     "name": "Vice President J.D. Vance lands in Dickinson and motorcade to Theodore Roosevelt Library site",
-     "url": "https://www.trlibrary.com/video/view/-QfzHHXPYqM",
-     "image": "https://i.ytimg.com/vi/-QfzHHXPYqM/maxresdefault.jpg",
-     "thumbnailUrl": "https://i.ytimg.com/vi/-QfzHHXPYqM/maxresdefault.jpg",
-     "embedUrl": "https://www.youtube.com/embed/-QfzHHXPYqM",
-     "uploadDate": "TODO: YouTube publish date",
-     "publisher": {
-      "@id": "https://www.trlibrary.com/#organization"
-     }
-    }
-   },
-   "items": [
-    {
-     "path": "/video/view/-QfzHHXPYqM",
-     "title": "Vice President J.D. Vance lands in Dickinson and motorcade to Theodore Roosevelt Library site",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/-TNqu1aIePM",
-     "title": "Good Citizen - Ep 16 with Susan Berfield",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/-fP_84JgLdM",
-     "title": "TR Trivia: Birthday Edition",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/-hAbH24Ia_w",
-     "title": "Senate passes legislation to support establishment of Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/-ly77R5Pszo",
-     "title": "Good Citizen Ep. 51 with Ruth Whippman",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/-mcN1M3ZEps",
-     "title": "In the Room: Photographs by David Hume Kennerly | Exhibition Preview",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/-udCxePoWgE",
-     "title": "Curator Talk: Honoring the Military Service of Theodore Roosevelt's Sons",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/0NiRkijqLGw",
-     "title": "President Trump Participates in a Freedom 250 Train Ride and Welcome Ceremony",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/0dZOcXcYJo0",
-     "title": "From the Cradle of Conservation to the Next Era",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/15dkv17Wk38",
-     "title": "Hardcore Facts About Teddy Roosevelt",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/1SfkNHpi7dU",
-     "title": "May 2024 Construction Update",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/1SqdaUrbU7U",
-     "title": "Native Plant Project",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/1ftA6rWo1NA",
-     "title": "Book Talk: Jean Flahive's Teddy Roosevelt, Millie, and the Elegant Ride with Phil Morse",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/1jhn1Zx3rK0",
-     "title": "Book Talk: David Gessner's Leave It As It Is",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/1lvMPK_4MAg",
-     "title": "Panel 1: Nature’s Sanctuaries Protection of Public Lands",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/1nogFWdneOw",
-     "title": "The Holiday Trees at the Library: The Material Inspiration",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/1w_lJZ2mIxw",
-     "title": "2026.08.20 - Carry a Big Stick Forum with General Guetlein",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/24wRaw13N-E",
-     "title": "Theodore Roosevelt Presidential Library Opens in Medora, North Dakota Ahead of July 4th",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/2AWoe6mRBus",
-     "title": "Artist Panel: Kennerly, Balkowitsch, And Ziemendorf",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/2LuyRNg_7Zs",
-     "title": "Bismarck artist commissioned to paint piece for Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/2RDLAWCZOSc",
-     "title": "Book Talk: James Blase's Theodore Roosevelt's Brotherhood of America",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/2XhNlRgkT1w",
-     "title": "North Dakota - Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/2ZatbH6VDbg",
-     "title": "The Tragic Truth About Theodore Roosevelt",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/2fc5xBlPPQ4",
-     "title": "Elkhorn | Sneak Peek | Fight | INSP | Theodore Roosevelt",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/2uiwf9SJlsU",
-     "title": "Family Life at Sagamore Hill",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/32pd_ni6Y_8",
-     "title": "February Highlights",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/33-ACG6xEfo",
-     "title": "Good Citizen - Ep 18 with Richard Haass",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/38eoqKxRCMM",
-     "title": "State leaders gather at Teddy Roosevelt Library site",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/3AKVAf1VYMA",
-     "title": "Raising of the \"Man in the Arena\" Beam",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/3e1EkDK5ZKQ",
-     "title": "Theodore Roosevelt Reviewing and Speaking to 13th Regiment at Sagmore Hill, 1917",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/3eA6UmYevWM",
-     "title": "Good Citizen - Ep 27 with Carly Fiorina",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/3i6j26fH7JE",
-     "title": "TR at Baltimore [1918]",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/3uWrQWSzrGA",
-     "title": "The Square Deal at 250: Business, Community & the American Promise",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/3y-8aHZr0Nk",
-     "title": "Theodore Roosevelt | 60-Second Presidents | PBS",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/4E3MfO6oO00",
-     "title": "Book Talk: Theodore Roosevelt in California: The Presidential Adventure That Saved the Wilderness",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/4R0NPmxJReI",
-     "title": "Teddy Roosevelt and the \"Rough Riders\" in Cuba",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/4aV_PXDDTVA",
-     "title": "Good Citizen Ep. 59 with Karl Rove",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/5-mP3KQw-Pw",
-     "title": "Teddy Roosevelt Presidential Library Medora North Dakota video #2481",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/52sV__9zfpE",
-     "title": "Elkhorn | Sneak Peek | Fight | INSP | Theodore Roosevelt",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/577EQKwCZsY",
-     "title": "Meet Us in the Middle, Virtually: A Conversation with Ed O'Keefe",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/5bAVYk4m6QY",
-     "title": "Things to do in Theodore Roosevelt National Park, North Dakota!",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/5hp-HQWodTU",
-     "title": "Construction underway for Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/5yQGpC18v1U",
-     "title": "Theodore Roosevelt: The Old Lion",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/6KcpuRy1xr4",
-     "title": "Theodore Roosevelt & the Navy: 5 Facts | USS Theodore Roosevelt Crew",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/6T25p1GrUb8",
-     "title": "Hoeven Secures Commitment for Development of Teddy Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/6UskbjcbWZg",
-     "title": "Panel 2: Braving the Elements Woods, Water, and the City in Roosevelt’s Time",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/6jpzK1EZvw8",
-     "title": "Edmund & Sylvia Morris Collection arrives at Theodore Roosevelt Center at Dickinson State University",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/77WeuNissrE",
-     "title": "BADLANDS: Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/7JLs9vhR_Sw",
-     "title": "The American President: Expanding Power",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/7Rcsv5uYzro",
-     "title": "Living Roof and Rising Galleries | Summer 2025 Progress Update",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/7UYYpUBJDUA",
-     "title": "Maah Daah Hey Trail Guide | From Theodore Roosevelt National Park North to South",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/7_2jfLT6qzk",
-     "title": "Book Talk: Rolf Sletten's Roosevelt's Ranches",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/7j72fAlhKSE",
-     "title": "Theodore Roosevelt Presidential Library on track for July 4 opening",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/7ukgEW1WoTM",
-     "title": "Holt Collier Documentary (Famous Hunting Guide of Theodore Roosevelt)",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/7zPnNxh5S-0",
-     "title": "\"The Loves of Theodore Roosevelt\" shares the story of the important women in his life",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/82savcaM9Q0",
-     "title": "Governor Burgum testifies about Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/88J39-TLM7o",
-     "title": "Theodore Roosevelt: The Conservationist",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/88oGjZFmIVg",
-     "title": "Teddy Roosevelt's pursuit in building the Panama Canal",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/8KMZtJnSz3Y",
-     "title": "UPDATE: Construction Of Theodore Roosevelt Presidential Library, Medora, North Dakota",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/8Pmk1kvMasU",
-     "title": "What Happened To Theodore Roosevelt's 6 Children?",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/8_QQhZ7RAKQ",
-     "title": "Badlands Wildlife with Roosevelt - NDGF - 07-02-2026",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/9VASDKW0Zbg",
-     "title": "Teddy Talks - Police Commissioner Roosevelt",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/9ikBE45W2w0",
-     "title": "Full Movie: Teddy Roosevelt A Cowboys Ride To The White House",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/9os3vftUa2M",
-     "title": "Taste of History: Dessert Edition",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/A9VuKTZIDvQ",
-     "title": "Theodore Roosevelt Presidential Library & A.I. Interview With T.R.",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/AnfBDO1gBOM",
-     "title": "That Time Teddy Roosevelt Got Shot in the Chest But Gave a 90 Minute Speech Anyway",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/AxLddKqzDFY",
-     "title": "Good Citizen - Ep 14 with Benji Backer",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/B16CkDO7gsw",
-     "title": "Book Talk: Michael Patrick Cullinane and Michael Sacopulos's Birding with TR",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/B1o-RmPhS-A",
-     "title": "Good Citizen - Ep 20 with Anne Therese Gennari",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/BDcEYopmVyU",
-     "title": "The final beam",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/BF6ZHFqp2Qg",
-     "title": "Theodore Roosevelt Presidential Library takes shape amid Badlands hills",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/BLn2BM4DvFg",
-     "title": "Elkhorn | Sneak Peek | Helpless | Theodore Roosevelt | INSP",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/BS3yKf3afxc",
-     "title": "Episode 9 - Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/BmCtAO7SOk8",
-     "title": "What I Feared | Exclusive Clip | Elkhorn | Theodore Roosevelt | INSP",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/BpWhnLXmbBM",
-     "title": "Good Citizen Ep. 35 with Judith Shulevitz",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Bv2NVhvInUo",
-     "title": "Good Citizen - Ep 29 with Daniel Levitin",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Bwh7AGECvWk",
-     "title": "Roosevelt Library LookLive",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/CCHvJ3yUTMk",
-     "title": "What books did Theodore Roosevelt read?",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/CDHoZa7ZKb8",
-     "title": "Arthur Brooks on the Strenuous Life & the Search for Happiness",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/CGc6w5ryVHk",
-     "title": "Good Citizen Ep. 36 with Sharon McMahon",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/CRJyRfk7ll4",
-     "title": "Introducing the Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/CTHN22B1PUM",
-     "title": "Theodore Roosevelt's Legacy in Government Today | A Bipartisan Conversation",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/CataVnTL1vk",
-     "title": "America In Pursuit: An Evening with NPR's Steve Inskeep | June 24, 2026",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Cp3wtxCOJXM",
-     "title": "History meets high tech at Roosevelt site",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/CpkJWLNgpuc",
-     "title": "How Theodore Roosevelt Used His Energy to Power the Presidency | Biography",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/CqDAWfKUikw",
-     "title": "Good Citizen - Ep 26 with Kermit Roosevelt",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/DWjjmFbNZwo",
-     "title": "Chef Candace Stock: Indigenous Corn Pudding | Prairie Mosaic",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/DawKsd2fPdY",
-     "title": "ND Today: LIVE in Medora: Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/E23B_0-zEBc",
-     "title": "Senator Hoeven Talks to NPS Director Nominee at Senate Committee Hearing",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/ELBwCpPTmEQ",
-     "title": "Good Citizen - Ep 19 with Katherine Gehl",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/EWtqhHSJdPA",
-     "title": "Theodore Roosevelt Presidential Library Steel Erection Animation | Anatomic Iron Steel Detailing",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/EkDijgLen-g",
-     "title": "Common Sense | Sneak Peek | Elkhorn",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/F1vei9VkyM4",
-     "title": "Teddy Talks - Citizenship in a Republic",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/F5Ft8634DbI",
-     "title": "Theodore Roosevelt in Africa 1909",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/FH2iglgaMZE",
-     "title": "The Holiday Trees at the Library: The Installation",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/FLrGvb6xMR8",
-     "title": "Theodore Roosevelt on Love, Ladies, and Conservation | The MeatEater Podcast Ep. 841",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/FNO5jhKjHfM",
-     "title": "Arlington company’s boardwalk featured at Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/FZ7CvBHvj4I",
-     "title": "Good Citizen Ep. 65 with Dr Vivek Murthy on Loneliness, Staying Human, and What True Success Is Like",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/FifB-mUKrOA",
-     "title": "Business Development: Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Fjp8_BuydfY",
-     "title": "Hadara Talks With David Hume Kennerly",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/FvBnk-aRcAs",
-     "title": "Construction underway at Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/GErm0LMSAqk",
-     "title": "Good Citizen - Ep 05 Ambassador Meg Whitman",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/GHM7Y66lCBk",
-     "title": "Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/GpKHsBZXubE",
-     "title": "The Holiday Trees at the Library: The Idea",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/GrvufrGcQGQ",
-     "title": "Q&A with the cast of Elkhorn",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Gs7kVRYvdHM",
-     "title": "How North Dakota Transformed Theodore Roosevelt",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/HJxLVmaKb10",
-     "title": "Eyes on the Stars - 1776 Drones Over the Badlands",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/H_-XhdBVvOs",
-     "title": "The Five Loves of Theodore Roosevelt",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Hfr1_zZTi_8",
-     "title": "Theodore Roosevelt Presidential Library: Construction Highlights (Feb 2024 - July 2024)",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Hjg-Lz0WqnA",
-     "title": "The Rough Riders: Teddy Roosevelt and Legends of Old West War | 2024 Documentary",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Hmq2NFdIAk8",
-     "title": "An unprecedented lens on the White House",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/HrXmxJGpljE",
-     "title": "The Theodore Roosevelt Presidential Library on WDAY",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/I-yavew2zpQ",
-     "title": "Good Citizen Ep. 45 with Benji Backer (re release)",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/I6F_A7dQbvw",
-     "title": "Living Building Challenge: Health + Happiness | Designing a Library for People & Nature",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/IGDJuGDnUCI",
-     "title": "Harold Hamm on Energy, Enterprise & What We Pass On",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/IQzx5hsjig4",
-     "title": "The First Lady Who Tamed the Bull Moose | HISTORY This Week",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/IpsGhGXObGg",
-     "title": "Why We love Theodore Roosevelt National Park in North Dakota",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/IqZhLmAeOFw",
-     "title": "Theodore Roosevelt Presidential Library CEO leaving for new job",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/IsP-PrFq8nk",
-     "title": "Happy Earth Day 2026",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/IweEqPAOl_w",
-     "title": "Good Citizen Ep. 37 with Mark Bittman",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/IykSvT3KeXs",
-     "title": "Living Building Challenge: Materials | Building With Mass Timber and Rammed Earth",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/J4sc8IWk-14",
-     "title": "Theodore Roosevelt National Park blew us away! We explored the North and South Units in ONE Day",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/J82hjGTuUZA",
-     "title": "ACC Summit 2025: Matt Briney of the Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Jalya_Y9XEk",
-     "title": "Theodore Roosevelt Presidential Library Update: Construction Progress and Opening Plans",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/JxNk0ppsJjM",
-     "title": "Sagamore Hill Grounds Tour: Edith's Rose Arbor",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/K47b9sqvzpY",
-     "title": "Exploring the hidden gems of Theodore Roosevelt National Park",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/KRj81Cqm09I",
-     "title": "The Leadership of President Theodore Roosevelt with Robbie Lauf",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/KUHixTeKW_k",
-     "title": "Ed O’Keefe talks new book ‘The Loves of Theodore Roosevelt’",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/KWIVmpvn2x8",
-     "title": "Good Citizen - Ep 25 with Dan Harris",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/KpA9oY_1HZ8",
-     "title": "IPW 2025 Edward O'Keefe Announcement of Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Krzsw4_tj5I",
-     "title": "Rahm Emanuel: America and the World Stage",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/L-kmlngY3xc",
-     "title": "Good Citizen Ep. 57 with Michael Luo",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/L08bDsNwOOE",
-     "title": "Roosevelt’s Maltese Cross Brand Comes Home to the Badlands",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/LC4J8FvYH_Y",
-     "title": "An Evening with Arthur Brooks - TR in North Dakota",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/LL9KvJFNH0s",
-     "title": "Theodore Roosevelt's Animals",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Lk8bs9ilpLI",
-     "title": "Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/LlO5Sw4Tn3A",
-     "title": "The Loves of Theodore Roosevelt—Edward F. O’Keefe with Douglas Brinkley",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/LoEIPA3UbiU",
-     "title": "Panel 3: Executive Power and American Conservation",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/LpiloxPk0wU",
-     "title": "Good Citizen Ep. 40 with Leah Hunt Hendrix",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Lz1yKz3qN7I",
-     "title": "Theodore Roosevelt Wins Nobel Peace Prize",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/M0yg7wFyy1M",
-     "title": "Teddy Talks - Ted, Jr. & Kermit",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/M53atJw6U70",
-     "title": "Theodore Roosevelt Speaking at Sagamore Hill [1916-1918]",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/MBWEuEXxdkI",
-     "title": "On designing a presidential library | Craig Dykers | TEDxFargo",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/MHKc_3BMejQ",
-     "title": "Theodore Roosevelt V offers support for Teddy Roosevelt Library and Museum in Medora",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/MI-wL605iE8",
-     "title": "Living Building Challenge: Beauty | Architecture Inspired by the Badlands",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/MJu_-hiK_qk",
-     "title": "Doris Kearns Goodwin meets Teddy Roosevelt",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/McO5zOhYu9c",
-     "title": "TR in San Francisco, 1903",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/N40FrDWTYfk",
-     "title": "Stunning! Theodore Roosevelt Presidential Library To Be Built In Dickinson, North Dakota",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/N9kHPu4Ei9U",
-     "title": "Theodore Roosevelt Presidential Library – It's NOT What You Think!",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/NNhr9UvcOuI",
-     "title": "Bismarck gallery highlights making of Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/NWex9HaMV8Q",
-     "title": "Alan Siegel conversation with David Hume Kennerly",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/NdWkrRKyhiY",
-     "title": "Trump Cuts Ribbon, Donates Theodore Roosevelt Medal of Honor at Historic Library Opening | AC1N",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/NmKAr9No--g",
-     "title": "Introduction - A Brief Introduction to Theodore Roosevelt and the Gilded Age",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/NoLhSWhiCpA",
-     "title": "President Trump Participates in an Event at Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/NpG3gTcttyQ",
-     "title": "Good Citizen - Ep 06 Jehmu Greene",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/OGAU1U2GwJI",
-     "title": "Tribute To Theodore Roosevelt",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/OPln5y9ZA90",
-     "title": "2024 Year in Review",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/OvtRg2Hb1s0",
-     "title": "28 Theodore Roosevelt Facts | Mental Floss",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Oxn6SpWQzgw",
-     "title": "President Trump Delivers Remarks, Jul. 1, 2026",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Oz9vQWmHQy8",
-     "title": "Theodore Roosevelt National Library releases target opening date",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/P38N-m3T_Jk",
-     "title": "Teddy Talks - Grand Canyon",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/PC4ebYYLGBY",
-     "title": "Built to Endure: Sustainability, Stewardship & the Making of TRPL",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/PV7mK0ZKoUk",
-     "title": "Why Teddy Roosevelt Left the Republicans...then came back.",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Pj-SqRNP4Wk",
-     "title": "Theodore Roosevelt Presidential Library under construction more than a century after his death",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/QLoISVrANbk",
-     "title": "Good Citizen - Ep 11 with Beth Silvers & Sarah Stewart Holland",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/QUKpb3bStX8",
-     "title": "Theodore Roosevelt - Shall We Prepare?",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/QXYaidrlXPA",
-     "title": "First Look: Theodore Roosevelt Presidential Library to Open for America’s 250th Anniversary",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/QgNuaVNyhA4",
-     "title": "716: 'We built what I think is one of the most beautiful buildings in the world'",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/QgRJ8fA_sCQ",
-     "title": "Theodore Roosevelt Presidential Library opens to the public",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/QmEqwAWUd-k",
-     "title": "Theodore Roosevelt Presidential Library update",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/QrSCjQ2xl3g",
-     "title": "Episode 31 - Theodore Roosevelt Center Staff",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/QzClGRDa-XE",
-     "title": "Good Citizen - Ep 17 with David Maraniss",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/RfjoDspFBLw",
-     "title": "Theodore Roosevelt Library Coin",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Ri1R5AK7oh4",
-     "title": "Edward O'Keefe, \"The Loves of Theodore Roosevelt\"",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/RqFOa0Ec9SQ",
-     "title": "The Loves of Theodore Roosevelt: A Book Event with Edward F. O’Keefe",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Rzd-BXSGYHk",
-     "title": "Prince Henry of Prussia & President Theodore Roosevelt",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/SArL5hpIsxE",
-     "title": "Sagamore Hill: Inside the Roosevelt Family Home",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/SCcY7TBRVR8",
-     "title": "Good Citizen - Ep 07 with Bill Kristol",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/SDBh9xZCRhI",
-     "title": "Good Citizen Ep. 38 with Anna Jane Joyner",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/SOO-FgtY3IU",
-     "title": "Good Citizen - Ep 23 with Spencer Glendon",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/SZ5fnXyok-c",
-     "title": "Good Citizen - Ep 04 Secretary Deb Haaland",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/SagTw8pvC9I",
-     "title": "Teddy Talks - Where the Tall Corn Grows",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Slt11aQy9H4",
-     "title": "Theodore Roosevelt Presidential Library Opens to the Public",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/SnjbILJMlsk",
-     "title": "Teddy Talks - The Boat Thieves",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/SwyjfZYd6Hc",
-     "title": "Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/T7obepkvuZk",
-     "title": "Good Citizen Ep. 53 with Douglas Brinkley",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/TDIvZaY-MDA",
-     "title": "Sneak Peek | Stampede | Elkhorn | Theodore Roosevelt | INSP",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/TOhUuCqEduw",
-     "title": "The history of Teddy Roosevelt with TRPL intern",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/TQwWoDBrhts",
-     "title": "Good Citizen - Ep 27 with Dr. Carla Hayden",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/TZ0-lwH4_h4",
-     "title": "2025 Theodore Roosevelt Symposium - Day 1",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Tb8My3-LeEU",
-     "title": "Edward O'Keefe | Full Episode 6.28.24 | Firing Line with Margaret Hoover | PBS",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/ToqblXc05us",
-     "title": "Theodore Roosevelt - The River of Doubt, Part 2",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Tv_qZ2Vx478",
-     "title": "Funeral procession for President Theodore Roosevelt in Oyster Bay, New York. HD Stock Footage.",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/U6EG-MfOd9c",
-     "title": "Was Roosevelt the Real-Life Inspiration Behind this Cuddly Toy?",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/V1y8L5WL4ws",
-     "title": "Discover Medora Podcast Trailer",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/V4q6UJCYduU",
-     "title": "Book Talk: Nancy Churnin's A Teddy Bear for Emily—and President Roosevelt, Too",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/VVYSIOSIKzI",
-     "title": "Elkhorn Season 2 Teaser | INSP",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/VXGApEChk7Y",
-     "title": "Theodore Roosevelt Symposium 2020 - Elkhorn Ranch",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Vf8ee-gccpc",
-     "title": "Inside the Theodore Roosevelt Presidential Library That Doesn't Want to Be a Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Vp3hmGIYdzk",
-     "title": "Inside the Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/VtqXtMjkTnw",
-     "title": "Theodore Roosevelt and North Dakota",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/W5I-KlvyaLM",
-     "title": "Good Citizen Ep. 67 with Dana Milbank: Retreat, Restore, Rehumanize",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/W9sq8PuGQVo",
-     "title": "Discover the Theodore Roosevelt Presidential Library | Medora, North Dakota",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/WOpsWHRIcmc",
-     "title": "Foraging for exciting flavors with chef Candace Stock",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/WZ9QWz7KP9U",
-     "title": "5 Ways Theodore Roosevelt Changed America",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/WnnW1vPUh1s",
-     "title": "Theodore Roosevelt: A Cowboy's Ride to the White House",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/WtudRvSwG3w",
-     "title": "How Much Do You Know About Theodore Roosevelt? | Elkhorn | INSP",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/WvDKNShcdmI",
-     "title": "2025 Theodore Roosevelt Symposium - Day 2",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/X1--DdLbSWM",
-     "title": "Good Citizen Ep. 31 with Katharine Hayhoe",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/XLKx-CiJYVk",
-     "title": "North Dakota Oil Tycoon Donates $50-Million To T.R. Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/XM9ONlpQx7A",
-     "title": "Good Citizen - Ep 01 Candice Millard",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/XOteyfIHT1w",
-     "title": "Taste of History: Cocktail Edition",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/XWavBYKE5Ec",
-     "title": "Funeral of Theodore Roosevelt at Oyster Bay, New York - 1919",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/XZ0AY8Y05Pw",
-     "title": "Theodore Roosevelt presidential library under construction in North Dakota",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/XhsuP269izM",
-     "title": "North Dakota Made Him: A Governors' Conversation on TR & the Badlands",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/XmtF0-bPwDI",
-     "title": "Michelle Delk | @ARCHITECT-ING_PODCAST",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Y3jQTzNVVFY",
-     "title": "TR library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/YBgXfxhtsl0",
-     "title": "Grand Opening Ceremony of the Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/YC1qwFurRV0",
-     "title": "Good Citizen Ep. 58 with Dwayne Fields",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/YCD3KPFXCUE",
-     "title": "AI Teddy Roosevelt Greets Library Visitors",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/YDjubszLWTE",
-     "title": "Doris Kearns Goodwin: Finding Hope in History",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/YJ_qzszUZUA",
-     "title": "TR Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/YcJtisBGjnE",
-     "title": "Good Citizen - Ep 09 with Laurie Leshin",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/YtGk0XLNoc0",
-     "title": "Elkhorn Season 2 Episode 1 Sneak Peek | INSP | Theodore Roosevelt",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/Z-QSHj7VGO8",
-     "title": "NECA and the IBEW Build a Legacy Project in the North Dakota Badlands",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/ZB4vvVGz8OI",
-     "title": "Taste of History: Holiday Edition",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/ZDixWF-jRjs",
-     "title": "Live from the Badlands — Theodore Roosevelt Presidential Library Grand Opening | July 4, 2026",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/ZPIMZGL-qyg",
-     "title": "Teddy Roosevelt Hunts A Man Eating Grizzly Bear | Elkhorn",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/_AiNoppYqWw",
-     "title": "Book Talk: Jeffrey Rosen's The Pursuit of Liberty",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/_Eiybv9KgeI",
-     "title": "Teddy Talks - Salute to Minnesota",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/_NMibIec0rY",
-     "title": "The First Lady & the Modern Presidency | From Edith Roosevelt Forward",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/_QiUubZAMX8",
-     "title": "Next Level Scholarship - Dr. Cullinane and President Easton, Dickinson State University",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/_UF6GoOxeLs",
-     "title": "Scenes from Theodore Roosevelt's East African Expedition",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/_WIkVmhf0w0",
-     "title": "Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/_XUd9A801xc",
-     "title": "Good Citizen - Ep 30 with Ted Leonsis",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/_Zu6d5rSsQ0",
-     "title": "Living Building Challenge: Energy | How the TR Presidential Library Powers Itself",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/_mH0f1SPqGI",
-     "title": "Virtual Talk: Bill Bleyer Presents \"Robert B. Roosevelt: The Black Sheep Roosevelt\"",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/_qMpxHDS4FM",
-     "title": "Good Citizen Ep. 34 with Matthew Barzun",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/aNzv4trzNNE",
-     "title": "Theodore Roosevelt: The Sagamore Years",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/a_UiXan-AX0",
-     "title": "Good Citizen - Ep 12 with Michael D. Smith",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/a_vJy33Un0s",
-     "title": "Edmund and Sylvia Morris Collection",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/aaxaXMCvjB0",
-     "title": "Elkhorn | Official Trailer | Theodore Roosevelt | INSP",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/auTieWxlCIU",
-     "title": "Teddy Talks - Marquis de Morès",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/ay16ArC01FU",
-     "title": "Medora, North Dakota",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/bDk45YjSBQc",
-     "title": "Medora's Theodore Roosevelt, Joe Wiegand, Entertains Thousands Each Year",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/bNpkcnRSmmQ",
-     "title": "The Spanish-American War 1898 (Documentary)",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/bOYQU4HjpSw",
-     "title": "Theodore Roosevelt Attends His Son Archies Wedding at Boston, 1917",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/b_qkJUPuafU",
-     "title": "Theodore Roosevelt: Political Beginnings",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/bblYAN5H6yY",
-     "title": "How a Camping Trip Created our National Parks | History Honors 250",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/biA_67nJQpE",
-     "title": "Good Citizen Ep. 63 with Adam Met",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/bjiTEu_zG-s",
-     "title": "Good Citizen - Ep 24 with Mike Rowe",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/c22t8zesYIg",
-     "title": "Progressive covenant with the people",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/c2zmpunFGYk",
-     "title": "Theodore Roosevelt Presidential Library opens to the public",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/cOvMVsK5QlY",
-     "title": "Good Citizen Podcast Trailer",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/cWKIpRcVppI",
-     "title": "Theodore Roosevelt Ends Major Coal Strike | History",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/cYSI-h4OpUc",
-     "title": "2015 Lucie Awards Honoree: David Kennerly, Achievement in Photojournalism",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/caM39tk-WIo",
-     "title": "The Theodore Roosevelt Presidential Library! It's Worth The Drive!",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/cjC-K8rkuMM",
-     "title": "Theodore Roosevelt Presidential Library Construction Tour (4/25)",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/coiXi059ySs",
-     "title": "Unveiling the Edmund and Sylvia Morris Collection: Insights into Theodore Roosevelt Studies",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/crDc7G_VLuQ",
-     "title": "'INSPIRATION FOR THE FUTURE': Sec Burgum shares backstory of Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/cztQVr_fAz4",
-     "title": "Who Were the Rough Riders? | Explorer",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/dD83eHTH6t8",
-     "title": "North Dakota Travels with Darley Episode: Explore Theodore Roosevelt National Park & Watford City",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/dFGrXz7Nj8s",
-     "title": "Eyes on the Stars: Theodore Roosevelt and the West — Drone Show LIVE from the Badlands | July 4",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/dMSUAH5EZAI",
-     "title": "Theodore Roosevelt Calls on Neighbors at Christmas, 1917",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/dRIXs_adw7U",
-     "title": "Book Talk: Candice Millard's The River of Doubt",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/duICpw_mkqk",
-     "title": "North Dakota to create ‘digital, world-class’ library for Teddy Roosevelt",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/dxd-_B-8xQs",
-     "title": "Good Citizen - Ep 10 with Liz Cheney",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/dygTIx64zaE",
-     "title": "The Teddy Roosevelt You May Not Know",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/e-9LOmU1JK0",
-     "title": "Sagamore Hill Grounds Tour: The Pet Cemetery",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/e9Q4TbcwXmo",
-     "title": "An amazing project is coming to Medora",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/eNCMmLGK5Lw",
-     "title": "Theodore Roosevelt with Rough Rider Friends",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/eOESRWJJ-00",
-     "title": "Theodore Roosevelt—Edward F. O’Keefe and Karl Rove",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/e_lc4th0w7I",
-     "title": "Theodore Roosevelt and the Western Experience (1991) | Documentary | KSPS PBS",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/eb2v8aZvyfQ",
-     "title": "How Teddy Roosevelt Got Shot and Still Did an 84 Minute Speech",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/f6vMgSjDDw8",
-     "title": "Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/fBDKVvnOntA",
-     "title": "Living Building Challenge: Place | Building With the Land in the North Dakota Badlands",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/fEsgh2ArsqY",
-     "title": "North Dakota tourism director reflects on Theodore Roosevelt’s legacy | Prairie Pulse",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/fHCyNfqxPbw",
-     "title": "Peter Greenberg in Medora | What's On Your Mind with Scott Hennen",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/fKXOtJeaTEQ",
-     "title": "Theodore Roosevelt - The River of Doubt, Part 1",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/fNkbx1Vgs6Y",
-     "title": "Nick Kennerly, Violin | In the Room Opening | Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/fPZD2xLBXZs",
-     "title": "The Holiday Trees at the Library: The People",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/fXsW00JN9Ho",
-     "title": "Theodore Roosevelt Library Opening Trip",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/fdvh5TkOBKQ",
-     "title": "Teddy Roosevelt’s Daily Routine | How to be the president of the USA",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/flN2nWPozCk",
-     "title": "Acting Secretary of the Navy Attends the Opening of the Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/g9a0_YpUdu0",
-     "title": "Finding Roosevelt",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/gFlYlWqzRNo",
-     "title": "Theodore Roosevelt Presidential Library opens 107 years after his death",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/gPqE13bB8YI",
-     "title": "The Holiday Trees at the Library: Spirit of the Land",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/g_bLZyruHAw",
-     "title": "Curator Talk: Top 10 Documents from Theodore Roosevelt's Presidency",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/gjy4XjgMEVU",
-     "title": "NDT Theodore Roosevelt Presidential Library July 14",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/gtDTwBMTn2Q",
-     "title": "\"Resolute\" — Theodore Roosevelt in His Own Words",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/hAcuqHMDUr4",
-     "title": "Living Building Challenge: Water | Net-Zero Water Design at the TR Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/hEPpzwOSQC4",
-     "title": "Twin sisters, descendants of Theodore Roosevelt, travel from New York City to experience his Pres...",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/hKbIjys5bLo",
-     "title": "Your Guide to Outdoor Adventure in Medora with Mike Jensen | Ep. 2 | Discover Medora Podcast",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/hizEyx-SHks",
-     "title": "Taste of History: Camping Edition",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/hl7VEhR2P0s",
-     "title": "State of the State: Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/i5skb9D3fTg",
-     "title": "Seamless Scalability and Future Growth – the Role of DAM to Aggregate Collections",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/iTlA73sDt2k",
-     "title": "Elkhorn Teaser | Theodore Roosevelt | INSP",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/iZNTkHl0WUM",
-     "title": "A Summer Like No Other： Medora Prepares for TRPL Opening",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/iaakvJCCQaI",
-     "title": "The right of the people to rule",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/idUn-JPr6BM",
-     "title": "Theodore Roosevelt's Conservation Influences",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/ipUdTv_fHgM",
-     "title": "Here's How the National Park Service Got Started | History",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/ituU4YcPzLA",
-     "title": "North Dakota Today – Theodore Roosevelt Presidential Library – August 16",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/jKQoYEPX860",
-     "title": "Riding to the Badlands with Teddy Roosevelt | Ed O'Keefe",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/jYZeEP3suD4",
-     "title": "Building TR's Library in the Badlands With Robbie Lauf | Ep. 1 | Discover Medora Podcast",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/k0WyMR8RJBg",
-     "title": "Theodore Roosevelt National Park and Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/k3-pV0HbIRU",
-     "title": "Elkhorn | Sneak Peek | The Marquis | INSP | Theodore Roosevelt",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/k3U8V1HmKDs",
-     "title": "\"Arena\" — JFK Reads Roosevelt's \"Man in the Arena\"",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/k8xMrZc6mWg",
-     "title": "From Theodore Roosevelt's Desk To Yours - A Demonstration of the TRC Digital Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/kEdC_jTHyx4",
-     "title": "Preview of Theodore Roosevelt Presidential Library ahead of July 4 opening",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/kcChppiRXCI",
-     "title": "Theodore Roosevelt and the American Century | Historical Documentary | Lucasfilm",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/keI8LTjqrs4",
-     "title": "Good Citizen Ep. 61 with Doris Kearns Goodwin",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/keuIKAkGqVs",
-     "title": "Exploring Theodore Roosevelt's legacy as the conservation president",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/kihrWY57lGI",
-     "title": "Unveiling Historical Mysteries: Verifying Theodore Roosevelt’s Presence at Lincoln’s Funeral",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/kn-w6oPQCDA",
-     "title": "Good Citizen Ep. 39 with Carrie Besnette Hauser",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/kokgw1ZTBD4",
-     "title": "Campfire & Prairie Talks - July 3",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/kwxEi6ds_F0",
-     "title": "Good Citizen - Ep 03 Baratunde Thurston",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/l1DH4LpBl_E",
-     "title": "Teddy Talks - Roosevelt in Utah",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/l48F_BA4YMA",
-     "title": "Good Citizen - Ep 21 with Senator Chris Murphy",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/lBhNOeithwg",
-     "title": "THEODORE ROOSEVELT PRESIDENTIAL LIBRARY | INSIDE TOUR | MEDORA ND",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/lK2X0xyhtfs",
-     "title": "Good Citizen Ep. 32 with Eric Liu",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/lPnE-bKve_U",
-     "title": "In the Room | David Hume Kennerly at the Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/lRqnqk6Vj08",
-     "title": "Teddy Roosevelt's ranch",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/lRx-iuHLgYM",
-     "title": "Witness to the End, Photographer Reflects on Vietnam",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/lUrOTRzNT4M",
-     "title": "Theodore Roosevelt: Youngest U.S. President & Nobel Peace Prize Winner | Mini Bio | BIO",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/lfN4zBFgOGc",
-     "title": "TrueNorth Steel Structural | Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/lgvwRZFLvdw",
-     "title": "Good Citizen Ep. 68 with Admiral Stavridis on NATO and the World of 2084: The Future is a Warning",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/liSRJUqFaD4",
-     "title": "'50 Weeks in 50 States' visits North Dakota",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/ln0ojkXJ0Vg",
-     "title": "Gov. Kelly Armstrong and Karl Rove in Conversation | Live from Bismarck",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/lvKgI12sOvQ",
-     "title": "The Business Blueprint Episode 019: Navigating the New AI Frontier",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/lw4LahAdtds",
-     "title": "Theodore Roosevelt Cracks Down on NYC Corruption | History",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/m0apsoICMrQ",
-     "title": "Good Citizen Ep. 59 with Jane Carpenter Rock",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/mMpM4SOiIP4",
-     "title": "Theodore Roosevelt's Inaugural Ceremony, 1905",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/n4HLm_dLrkU",
-     "title": "Coming soon: The Teddy Roosevelt Museum! Hugh talks with Ed O’Keefe",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/nCoGX9_NUU8",
-     "title": "2025 Year in Review: Building the Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/nLgu5jcinsE",
-     "title": "Edmund Morris on Theodore Roosevelt",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/nQdbuiCfYBg",
-     "title": "Sixty Years in the Room | David Hume Kennerly on What's On Your Mind",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/ncgsrf85Rus",
-     "title": "Theodore Roosevelt & the Secret Power of Sisters | Ed O'Keefe | TEDxFargo",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/nemvsIJFoGs",
-     "title": "Theodore Roosevelt Pushes for Expansion",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/nw28bCFGMow",
-     "title": "Taking a look inside the Theodore Roosevelt Presidential Library ahead of opening",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/o5bjl9NJlts",
-     "title": "Good Citizen Ep. 41 with Ed O'Keefe",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/o6y6LF_tdPY",
-     "title": "Earth Day Celebration",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/o7X2oPGLGq8",
-     "title": "Theodore Roosevelt National Park North Dakota 8K (Visually Stunning Tour)",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/oU7t130yM80",
-     "title": "Giving Hearts Day 2026 - Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/ou2FK-JXJt4",
-     "title": "Living Building Challenge: Equity | A Presidential Library Designed for Everyone",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/oyrqJ3PVBN0",
-     "title": "Founding Fragments - Teddy Roosevelt Vole Specimens",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/p6p1r7lFL5c",
-     "title": "Catching Up with The Curator: Presidential Portrait of Theodore Roosevelt",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/pFxzRcuwfTA",
-     "title": "The Rebel Daughter of Theodore Roosevelt Who Shocked America",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/pJZ7PniVgxg",
-     "title": "Introducing the Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/pcDmRge-n5o",
-     "title": "Theodore Roosevelt: Reborn in the Badlands",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/pjyWX1is1sg",
-     "title": "Behind the Lens: 50 years of campaign photography",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/pp8jMWjNK9M",
-     "title": "Professor Stephen Dow Beckham: Alumni 4 at 5 Lecture Series - Theodore Roosevelt",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/pvhZCJvPKr4",
-     "title": "Elkhorn Season 2 Trailer - Medora Premiere",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/q-lbQRxZ7uI",
-     "title": "Teddy Talks - The Man with the Muck Rake",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/qBErn8Oe-8s",
-     "title": "Good Citizen Ep. 45 with Ben Jealous",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/qPq4zlJTdyM",
-     "title": "The Roosevelts: A Conversation with Ken Burns",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/qR8xwIkw_TA",
-     "title": "The new Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/qS_iCtZb-WM",
-     "title": "The farmer and the business man",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/qYSfoKwbiGg",
-     "title": "Elkhorn | Sneak Peek | Time To Pay Up | INSP | Theodore Roosevelt",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/qqGrUq6qWd0",
-     "title": "Good Citizen Ep. 50 with Tony Porter",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/qrwdZmqFO5A",
-     "title": "Your Journey Starts Here — The Trailblazer",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/qwggInEnsh4",
-     "title": "Theodore Roosevelt Presidential Library Tour @billpetersonhistorian",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/qymYpc-IV5Q",
-     "title": "May 17, 2021",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/rV_2eyCKZYo",
-     "title": "Teddy Roosevelt helped institute the forward pass so football players would stop dying so much",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/rVxbZ230drM",
-     "title": "Good Citizen Ep. 54 with Amy Bowers Cordalis",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/rYaDctbdRE8",
-     "title": "Theodore Roosevelt Presidential Library celebrates his commitment to conservation",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/rh9JTkAbEaw",
-     "title": "Teddy Roosevelt Statue To Be Moved To Museum In North Dakota",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/rpboUBj4b6c",
-     "title": "Good Citizen - Ep 02 Christiana Figeures",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/rqyP5O9tt8I",
-     "title": "Growing a Prairie From Scratch in the North Dakota Badlands",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/rtIlEH7mr_g",
-     "title": "North Dakotans Are Excited For The Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/s2lndF5ZZ60",
-     "title": "Theodore Roosevelt Would've Loved What They Built Here",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/sUIbk8egtC0",
-     "title": "Roosevelt's Rough Riders",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/sVpoUQVDT0g",
-     "title": "Johnny Morris on Conservation, Commerce & the Great Outdoors",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/sVxuv_VO03Y",
-     "title": "Theodore Roosevelt: Writer, Solider and President of the United States of America | Mini Bio | BIO",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/sW_VucG1IcU",
-     "title": "#476: Edward O'Keefe: The Era, Women, and Realignment That Made Theodore Roosevelt - The Realignment",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/sWa88sTTopg",
-     "title": "Commerce budget bill passes with no funding for presidential library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/sYIZdAMfO5M",
-     "title": "Bringing Teddy Home",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/scYoyFa90DE",
-     "title": "Good Citizen Ep. 49 with Jeffrey Rosen",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/sfqPJWR3ZCU",
-     "title": "Volunteers welcome visitors to Theodore Roosevelt Presidential Library with a dose of ‘North Dako...",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/tZZsn-mTfGU",
-     "title": "Campfire & Prairie Talks - July 2",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/tfS7d1tWw78",
-     "title": "Social and industrial justice",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/uCFSKL1o-2g",
-     "title": "Good Citizen Ep. 79: Scott Jennings on Political Debate, Blunt Force Action, and American Patriotism",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/uJwA0eFpZ60",
-     "title": "It's Been Real - Ford White House Photographer David Hume Kennerly",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/unXrPB0VMeI",
-     "title": "Theodore Roosevelt & U.S. Naval Leadership | Admirals in Conversation",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/v5y53t6frHk",
-     "title": "Theodore Roosevelt Presidential Library Board Member Gretchen Stenehjem (LMC S2 E8)",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/vDrRvN6oTPw",
-     "title": "Good Citizen - Ep 15 with Temple Grandin",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/vJ7zBp3eOig",
-     "title": "Theodore Roosevelt Presidential Library gives visitors an interactive, hands-on experience",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/vtKJWJnks8I",
-     "title": "The Theodore Roosevelt Presidential Library Exhibits Preview",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/vyxzrdlkrKA",
-     "title": "Good Citizen Ep. 66 with Senator Mitt Romney",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/w1brjK6Fxqs",
-     "title": "John Hoeven Celebrates Opening Of Theodore Roosevelt Presidential Library In North Dakota",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/w51a-8GltZw",
-     "title": "Virtual Taste of History: Drink Through TR’s Life with Historical Cocktails and Mocktails",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/wAknvXeHzSc",
-     "title": "Discover Medora",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/wWpgaDB_uDI",
-     "title": "Theodore Roosevelt Was a Feminist",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/wWydL3sh4BQ",
-     "title": "Governor Burgum signs bill for Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/wuvf3zdjwgs",
-     "title": "Sagamore Hill Grounds Tour: The Carriage Road and the Secret Service",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/ww_RcEAfT1o",
-     "title": "Theodore Roosevelt Inauguration Reenactment",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/x7aEa5Jpa7E",
-     "title": "Teddy Talks - The Strenuous Life",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/xBzcj7_cv9U",
-     "title": "Theodore Roosevelt National Park | South & North Unit (Full Guide + Scenic Drives)",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/xJdJcRj3pgE",
-     "title": "Inside the TR Library: A Vision for the Future with Executive Director Robbie Lauf",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/xS2TdAd37oY",
-     "title": "Medora Steps In | Elkhorn Season 2 Ep 1 | INSP | Theodore Roosevelt",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/xZLdmnBppfk",
-     "title": "Keynote Address: Roosevelt’s African Expedition and Conservation Today",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/xo0InTzQhWw",
-     "title": "Major construction milestone for the Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/yEEsRy7sdng",
-     "title": "Step Into the Amazon: Theodore Roosevelt's River of Doubt Comes Alive",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/yG6VrXnTPME",
-     "title": "In the Room: David Hume Kennerly, Live from the Theodore Roosevelt Presidential Library",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/yGS2rfWCuW4",
-     "title": "Telling the Story in 1/60th of a Second: David Hume Kennerly at TEDxBend",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/yIlpDwMKzJo",
-     "title": "Colonel Roosevelt is invited to fly in Arch Hoxsey's plane at St. Louis, Mo., 1910",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/yJ4XzjYaW_c",
-     "title": "Teddy Talks - Speaking of Rochambeau",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/yKpOdEFvtew",
-     "title": "10 Reasons Teddy Roosevelt Wasn’t Quite the Hero People Think...",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/ySqHJ7FfMoY",
-     "title": "Elkhorn Exclusive Clip | Card Fight | Season 2 Episode 2",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/yZBfI3ZESsk",
-     "title": "Theodore Roosevelt V offers support for Teddy Roosevelt Library and Museum in Medora",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/ymK4obRBdDI",
-     "title": "Scenes of Theodore Roosevelt at Sagamore Hill, 1912",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/zCn-CtTLr74",
-     "title": "Theodore Roosevelt Birthplace - American Artifacts Preview",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/zFqqJebpr7s",
-     "title": "Good Citizen Ep. 80: Abby Phillip on Jesse Jackson and Why Action is Better Than Perfection",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/zRPJAdE-IBI",
-     "title": "Walking the Badlands Without Leaving the Trail — The TR Library Boardwalk",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/zaKNv9vCtLA",
-     "title": "Teddy Roosevelt Gets Into A Scrap In The Dakota Territory | Elkhorn",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/znj23cFMUx8",
-     "title": "New Trails for the Badlands | Robbie Lauf on What's On Your Mind",
-     "has": [],
-     "done": false
-    },
-    {
-     "path": "/video/view/zp8aV45gaEs",
-     "title": "The White House 1600 Sessions: The Making of President Theodore Roosevelt",
-     "has": [],
-     "done": false
-    }
-   ]
-  },
   {
    "incomplete": 0,
    "property_gaps": {},
@@ -3310,9 +783,9 @@
    "schema_type": "ItemList / VideoObject",
    "why": "Each playlist page can list its videos so search and AI tools see them as videos, not just links.",
    "drupal": "Add ItemList of VideoObject JSON-LD to the playlist template. Drupal already stores each video's YouTube data, including its publish date (uploadDate).",
-   "pages": 40,
+   "pages": 41,
    "done": 0,
-   "missing": 40,
+   "missing": 41,
    "example": {
     "path": "/video/playlist/PL-sck-PjBiFcBeOS7Qx2nb2RReo4HqYD8",
     "jsonld": {
@@ -3568,6 +1041,12 @@
     },
     {
      "path": "/video/playlist/PLafKMriNZlgo",
+     "title": "Video Portal | Theodore Roosevelt Presidential Library",
+     "has": [],
+     "done": false
+    },
+    {
+     "path": "/video/playlist/PLc6DpXIhwp1Y",
      "title": "Video Portal | Theodore Roosevelt Presidential Library",
      "has": [],
      "done": false
@@ -3839,155 +1318,6 @@
    ]
   },
   {
-   "incomplete": 12,
-   "property_gaps": {
-    "worksFor/memberOf": 12
-   },
-   "key": "trustees",
-   "label": "Trustee profiles",
-   "schema_type": "Person / ProfilePage",
-   "why": "Tells AI tools who sits on the Board.",
-   "drupal": "Add ProfilePage + Person JSON-LD (role: Trustee) to the trustee template.",
-   "pages": 12,
-   "done": 12,
-   "missing": 0,
-   "example": null,
-   "items": [
-    {
-     "path": "/about/trustees/beth-laski",
-     "title": "Beth Laski",
-     "has": [
-      "Person"
-     ],
-     "done": true,
-     "missing_props": [
-      "worksFor/memberOf"
-     ]
-    },
-    {
-     "path": "/about/trustees/beth-myers",
-     "title": "Beth Myers",
-     "has": [
-      "Person"
-     ],
-     "done": true,
-     "missing_props": [
-      "worksFor/memberOf"
-     ]
-    },
-    {
-     "path": "/about/trustees/david-saggau",
-     "title": "David Saggau",
-     "has": [
-      "Person"
-     ],
-     "done": true,
-     "missing_props": [
-      "worksFor/memberOf"
-     ]
-    },
-    {
-     "path": "/about/trustees/doris-kearns-goodwin",
-     "title": "Doris Kearns Goodwin",
-     "has": [
-      "Person"
-     ],
-     "done": true,
-     "missing_props": [
-      "worksFor/memberOf"
-     ]
-    },
-    {
-     "path": "/about/trustees/douglas-brinkley",
-     "title": "Douglas Brinkley, Library Trustee",
-     "has": [
-      "Person"
-     ],
-     "done": true,
-     "missing_props": [
-      "worksFor/memberOf"
-     ]
-    },
-    {
-     "path": "/about/trustees/dr-chevy-humphrey",
-     "title": "Dr. Chevy Humphrey",
-     "has": [
-      "Person"
-     ],
-     "done": true,
-     "missing_props": [
-      "worksFor/memberOf"
-     ]
-    },
-    {
-     "path": "/about/trustees/eileen-scheel",
-     "title": "Eileen Scheel",
-     "has": [
-      "Person"
-     ],
-     "done": true,
-     "missing_props": [
-      "worksFor/memberOf"
-     ]
-    },
-    {
-     "path": "/about/trustees/john-palfrey",
-     "title": "John Palfrey",
-     "has": [
-      "Person"
-     ],
-     "done": true,
-     "missing_props": [
-      "worksFor/memberOf"
-     ]
-    },
-    {
-     "path": "/about/trustees/kermit-roosevelt",
-     "title": "Kermit Roosevelt, Library Trustee",
-     "has": [
-      "Person"
-     ],
-     "done": true,
-     "missing_props": [
-      "worksFor/memberOf"
-     ]
-    },
-    {
-     "path": "/about/trustees/theodore-roosevelt-v",
-     "title": "Theodore Roosevelt V",
-     "has": [
-      "Person"
-     ],
-     "done": true,
-     "missing_props": [
-      "worksFor/memberOf"
-     ]
-    },
-    {
-     "path": "/about/trustees/vaughn-williams",
-     "title": "Vaughn Williams",
-     "has": [
-      "Person"
-     ],
-     "done": true,
-     "missing_props": [
-      "worksFor/memberOf"
-     ]
-    },
-    {
-     "path": "/about/trustees/victoria-chambers",
-     "title": "Victoria Chambers",
-     "has": [
-      "Person"
-     ],
-     "done": true,
-     "missing_props": [
-      "worksFor/memberOf"
-     ]
-    }
-   ]
-  },
-  {
    "incomplete": 0,
    "property_gaps": {},
    "key": "faq",
@@ -3995,9 +1325,9 @@
    "schema_type": "FAQPage",
    "why": "Questions and answers are exactly what AI tools quote. FAQ markup hands them the question and the Library's own answer, word for word.",
    "drupal": "Add FAQPage JSON-LD to the accordion paragraph type: when every item's title is a question, output each as Question/Answer. One template change covers every FAQ page.",
-   "pages": 21,
+   "pages": 22,
    "done": 20,
-   "missing": 1,
+   "missing": 2,
    "example": {
     "path": "/benefactor-society-qas",
     "jsonld": {
@@ -4212,6 +1542,61 @@
         "acceptedAnswer": {
          "@type": "Answer",
          "text": "Please contact us at giving@trlibrary.com ."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "path": "/next-250",
+     "title": "To the Next 250",
+     "has": [],
+     "done": false,
+     "questions": 5,
+     "jsonld": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": "https://www.trlibrary.com/next-250#faq",
+      "url": "https://www.trlibrary.com/next-250",
+      "mainEntity": [
+       {
+        "@type": "Question",
+        "name": "How much time does it take?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "About 10 to 15 hours between January and March, plus the day at the Library on March 20."
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "Do I need to know a lot about Roosevelt?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "No. Library education staff will help you find sources and shape your lesson."
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "What does a lesson look like?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "One compelling question, one or two supporting questions, a primary source, and a short reflection on what the ideal asks of students next. A sample lesson is shared at the information session. See a full-size published lesson (PDF)."
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "How does the honorarium work?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "The $1,000 honorarium is a flat-rate payment to compensate you for your time and work developing the lesson plan for this project. You are not required to allocate the honorarium to specific expenses, but it may be used to help offset travel to Medora and related costs if you choose. Payment will be made upon completion of your lesson plan."
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "I don't teach social studies. Can I apply?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "Yes. English language arts, science, and other subjects all fit."
         }
        }
       ]
@@ -4448,6 +1833,155 @@
      ],
      "done": true,
      "questions": 6
+    }
+   ]
+  },
+  {
+   "incomplete": 12,
+   "property_gaps": {
+    "worksFor/memberOf": 12
+   },
+   "key": "trustees",
+   "label": "Trustee profiles",
+   "schema_type": "Person / ProfilePage",
+   "why": "Tells AI tools who sits on the Board.",
+   "drupal": "Add ProfilePage + Person JSON-LD (role: Trustee) to the trustee template.",
+   "pages": 12,
+   "done": 12,
+   "missing": 0,
+   "example": null,
+   "items": [
+    {
+     "path": "/about/trustees/beth-laski",
+     "title": "Beth Laski",
+     "has": [
+      "Person"
+     ],
+     "done": true,
+     "missing_props": [
+      "worksFor/memberOf"
+     ]
+    },
+    {
+     "path": "/about/trustees/beth-myers",
+     "title": "Beth Myers",
+     "has": [
+      "Person"
+     ],
+     "done": true,
+     "missing_props": [
+      "worksFor/memberOf"
+     ]
+    },
+    {
+     "path": "/about/trustees/david-saggau",
+     "title": "David Saggau",
+     "has": [
+      "Person"
+     ],
+     "done": true,
+     "missing_props": [
+      "worksFor/memberOf"
+     ]
+    },
+    {
+     "path": "/about/trustees/doris-kearns-goodwin",
+     "title": "Doris Kearns Goodwin",
+     "has": [
+      "Person"
+     ],
+     "done": true,
+     "missing_props": [
+      "worksFor/memberOf"
+     ]
+    },
+    {
+     "path": "/about/trustees/douglas-brinkley",
+     "title": "Douglas Brinkley, Library Trustee",
+     "has": [
+      "Person"
+     ],
+     "done": true,
+     "missing_props": [
+      "worksFor/memberOf"
+     ]
+    },
+    {
+     "path": "/about/trustees/dr-chevy-humphrey",
+     "title": "Dr. Chevy Humphrey",
+     "has": [
+      "Person"
+     ],
+     "done": true,
+     "missing_props": [
+      "worksFor/memberOf"
+     ]
+    },
+    {
+     "path": "/about/trustees/eileen-scheel",
+     "title": "Eileen Scheel",
+     "has": [
+      "Person"
+     ],
+     "done": true,
+     "missing_props": [
+      "worksFor/memberOf"
+     ]
+    },
+    {
+     "path": "/about/trustees/john-palfrey",
+     "title": "John Palfrey",
+     "has": [
+      "Person"
+     ],
+     "done": true,
+     "missing_props": [
+      "worksFor/memberOf"
+     ]
+    },
+    {
+     "path": "/about/trustees/kermit-roosevelt",
+     "title": "Kermit Roosevelt, Library Trustee",
+     "has": [
+      "Person"
+     ],
+     "done": true,
+     "missing_props": [
+      "worksFor/memberOf"
+     ]
+    },
+    {
+     "path": "/about/trustees/theodore-roosevelt-v",
+     "title": "Theodore Roosevelt V",
+     "has": [
+      "Person"
+     ],
+     "done": true,
+     "missing_props": [
+      "worksFor/memberOf"
+     ]
+    },
+    {
+     "path": "/about/trustees/vaughn-williams",
+     "title": "Vaughn Williams",
+     "has": [
+      "Person"
+     ],
+     "done": true,
+     "missing_props": [
+      "worksFor/memberOf"
+     ]
+    },
+    {
+     "path": "/about/trustees/victoria-chambers",
+     "title": "Victoria Chambers",
+     "has": [
+      "Person"
+     ],
+     "done": true,
+     "missing_props": [
+      "worksFor/memberOf"
+     ]
     }
    ]
   },
@@ -5242,8 +2776,8 @@
    "schema_type": "Event",
    "why": "Lets Google and AI assistants answer 'what's happening at the Library this weekend' with the date, time and ticket link.",
    "drupal": "Add Event JSON-LD to the Event content type template, filled from the event's date, time, price and ticket fields. One template change covers every event.",
-   "pages": 31,
-   "done": 31,
+   "pages": 32,
+   "done": 32,
    "missing": 0,
    "example": null,
    "items": [
@@ -5527,6 +3061,17 @@
     {
      "path": "/calendar/specialty-tour/badlands-landscape-tour",
      "title": "Badlands Landscape Tour",
+     "has": [
+      "Event",
+      "Offer",
+      "Place",
+      "Schedule"
+     ],
+     "done": true
+    },
+    {
+     "path": "/calendar/specialty-tour/decision-time-tour",
+     "title": "Decision Time Tour",
      "has": [
       "Event",
       "Offer",
@@ -8532,12 +6077,4625 @@
      "done": true
     }
    ]
+  },
+  {
+   "incomplete": 0,
+   "property_gaps": {},
+   "key": "videos",
+   "label": "Video pages",
+   "schema_type": "VideoObject",
+   "why": "Video markup lets search and AI tools show and cite the Library's videos, with title, length and date.",
+   "drupal": "Add VideoObject JSON-LD to the video view template from the stored YouTube data (title, description, thumbnail, publish date, duration).",
+   "pages": 418,
+   "done": 418,
+   "missing": 0,
+   "example": null,
+   "items": [
+    {
+     "path": "/video/view/-QfzHHXPYqM",
+     "title": "Vice President J.D. Vance lands in Dickinson and motorcade to Theodore Roosevelt Library site",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/-TNqu1aIePM",
+     "title": "Good Citizen - Ep 16 with Susan Berfield",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/-fP_84JgLdM",
+     "title": "TR Trivia: Birthday Edition",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/-hAbH24Ia_w",
+     "title": "Senate passes legislation to support establishment of Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/-ly77R5Pszo",
+     "title": "Good Citizen Ep. 51 with Ruth Whippman",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/-mcN1M3ZEps",
+     "title": "In the Room: Photographs by David Hume Kennerly | Exhibition Preview",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/-udCxePoWgE",
+     "title": "Curator Talk: Honoring the Military Service of Theodore Roosevelt's Sons",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/0NiRkijqLGw",
+     "title": "President Trump Participates in a Freedom 250 Train Ride and Welcome Ceremony",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/0dZOcXcYJo0",
+     "title": "From the Cradle of Conservation to the Next Era",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/15dkv17Wk38",
+     "title": "Hardcore Facts About Teddy Roosevelt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/1SfkNHpi7dU",
+     "title": "May 2024 Construction Update",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/1SqdaUrbU7U",
+     "title": "Native Plant Project",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/1ftA6rWo1NA",
+     "title": "Book Talk: Jean Flahive's Teddy Roosevelt, Millie, and the Elegant Ride with Phil Morse",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/1jhn1Zx3rK0",
+     "title": "Book Talk: David Gessner's Leave It As It Is",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/1lvMPK_4MAg",
+     "title": "Panel 1: Nature’s Sanctuaries Protection of Public Lands",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/1nogFWdneOw",
+     "title": "The Holiday Trees at the Library: The Material Inspiration",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/1w_lJZ2mIxw",
+     "title": "2026.08.20 - Carry a Big Stick Forum with General Guetlein",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/24wRaw13N-E",
+     "title": "Theodore Roosevelt Presidential Library Opens in Medora, North Dakota Ahead of July 4th",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/2AWoe6mRBus",
+     "title": "Artist Panel: Kennerly, Balkowitsch, And Ziemendorf",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/2LuyRNg_7Zs",
+     "title": "Bismarck artist commissioned to paint piece for Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/2RDLAWCZOSc",
+     "title": "Book Talk: James Blase's Theodore Roosevelt's Brotherhood of America",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/2XhNlRgkT1w",
+     "title": "North Dakota - Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/2ZatbH6VDbg",
+     "title": "The Tragic Truth About Theodore Roosevelt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/2fc5xBlPPQ4",
+     "title": "Elkhorn | Sneak Peek | Fight | INSP | Theodore Roosevelt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/2uiwf9SJlsU",
+     "title": "Family Life at Sagamore Hill",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/32pd_ni6Y_8",
+     "title": "February Highlights",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/33-ACG6xEfo",
+     "title": "Good Citizen - Ep 18 with Richard Haass",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/38eoqKxRCMM",
+     "title": "State leaders gather at Teddy Roosevelt Library site",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/3AKVAf1VYMA",
+     "title": "Raising of the \"Man in the Arena\" Beam",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/3e1EkDK5ZKQ",
+     "title": "Theodore Roosevelt Reviewing and Speaking to 13th Regiment at Sagmore Hill, 1917",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/3eA6UmYevWM",
+     "title": "Good Citizen - Ep 27 with Carly Fiorina",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/3i6j26fH7JE",
+     "title": "TR at Baltimore [1918]",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/3uWrQWSzrGA",
+     "title": "The Square Deal at 250: Business, Community & the American Promise",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/3y-8aHZr0Nk",
+     "title": "Theodore Roosevelt | 60-Second Presidents | PBS",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/4E3MfO6oO00",
+     "title": "Book Talk: Theodore Roosevelt in California: The Presidential Adventure That Saved the Wilderness",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/4R0NPmxJReI",
+     "title": "Teddy Roosevelt and the \"Rough Riders\" in Cuba",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/4aV_PXDDTVA",
+     "title": "Good Citizen Ep. 59 with Karl Rove",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/5-mP3KQw-Pw",
+     "title": "Teddy Roosevelt Presidential Library Medora North Dakota video #2481",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/52sV__9zfpE",
+     "title": "Elkhorn | Sneak Peek | Fight | INSP | Theodore Roosevelt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/577EQKwCZsY",
+     "title": "Meet Us in the Middle, Virtually: A Conversation with Ed O'Keefe",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/5bAVYk4m6QY",
+     "title": "Things to do in Theodore Roosevelt National Park, North Dakota!",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/5hp-HQWodTU",
+     "title": "Construction underway for Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/5yQGpC18v1U",
+     "title": "Theodore Roosevelt: The Old Lion",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/6KcpuRy1xr4",
+     "title": "Theodore Roosevelt & the Navy: 5 Facts | USS Theodore Roosevelt Crew",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/6T25p1GrUb8",
+     "title": "Hoeven Secures Commitment for Development of Teddy Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/6UskbjcbWZg",
+     "title": "Panel 2: Braving the Elements Woods, Water, and the City in Roosevelt’s Time",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/6jpzK1EZvw8",
+     "title": "Edmund & Sylvia Morris Collection arrives at Theodore Roosevelt Center at Dickinson State University",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/77WeuNissrE",
+     "title": "BADLANDS: Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/7JLs9vhR_Sw",
+     "title": "The American President: Expanding Power",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/7Rcsv5uYzro",
+     "title": "Living Roof and Rising Galleries | Summer 2025 Progress Update",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/7UYYpUBJDUA",
+     "title": "Maah Daah Hey Trail Guide | From Theodore Roosevelt National Park North to South",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/7_2jfLT6qzk",
+     "title": "Book Talk: Rolf Sletten's Roosevelt's Ranches",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/7j72fAlhKSE",
+     "title": "Theodore Roosevelt Presidential Library on track for July 4 opening",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/7ukgEW1WoTM",
+     "title": "Holt Collier Documentary (Famous Hunting Guide of Theodore Roosevelt)",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/7zPnNxh5S-0",
+     "title": "\"The Loves of Theodore Roosevelt\" shares the story of the important women in his life",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/82savcaM9Q0",
+     "title": "Governor Burgum testifies about Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/88J39-TLM7o",
+     "title": "Theodore Roosevelt: The Conservationist",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/88oGjZFmIVg",
+     "title": "Teddy Roosevelt's pursuit in building the Panama Canal",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/8KMZtJnSz3Y",
+     "title": "UPDATE: Construction Of Theodore Roosevelt Presidential Library, Medora, North Dakota",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/8Pmk1kvMasU",
+     "title": "What Happened To Theodore Roosevelt's 6 Children?",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/8_QQhZ7RAKQ",
+     "title": "Badlands Wildlife with Roosevelt - NDGF - 07-02-2026",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/9VASDKW0Zbg",
+     "title": "Teddy Talks - Police Commissioner Roosevelt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/9ikBE45W2w0",
+     "title": "Full Movie: Teddy Roosevelt A Cowboys Ride To The White House",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/9os3vftUa2M",
+     "title": "Taste of History: Dessert Edition",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/A9VuKTZIDvQ",
+     "title": "Theodore Roosevelt Presidential Library & A.I. Interview With T.R.",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/AnfBDO1gBOM",
+     "title": "That Time Teddy Roosevelt Got Shot in the Chest But Gave a 90 Minute Speech Anyway",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/AxLddKqzDFY",
+     "title": "Good Citizen - Ep 14 with Benji Backer",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/B16CkDO7gsw",
+     "title": "Book Talk: Michael Patrick Cullinane and Michael Sacopulos's Birding with TR",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/B1o-RmPhS-A",
+     "title": "Good Citizen - Ep 20 with Anne Therese Gennari",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/BDcEYopmVyU",
+     "title": "The final beam",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/BF6ZHFqp2Qg",
+     "title": "Theodore Roosevelt Presidential Library takes shape amid Badlands hills",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/BLn2BM4DvFg",
+     "title": "Elkhorn | Sneak Peek | Helpless | Theodore Roosevelt | INSP",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/BS3yKf3afxc",
+     "title": "Episode 9 - Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/BmCtAO7SOk8",
+     "title": "What I Feared | Exclusive Clip | Elkhorn | Theodore Roosevelt | INSP",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/BpWhnLXmbBM",
+     "title": "Good Citizen Ep. 35 with Judith Shulevitz",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Bv2NVhvInUo",
+     "title": "Good Citizen - Ep 29 with Daniel Levitin",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Bwh7AGECvWk",
+     "title": "Roosevelt Library LookLive",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/CCHvJ3yUTMk",
+     "title": "What books did Theodore Roosevelt read?",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/CDHoZa7ZKb8",
+     "title": "Arthur Brooks on the Strenuous Life & the Search for Happiness",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/CGc6w5ryVHk",
+     "title": "Good Citizen Ep. 36 with Sharon McMahon",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/CRJyRfk7ll4",
+     "title": "Introducing the Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/CTHN22B1PUM",
+     "title": "Theodore Roosevelt's Legacy in Government Today | A Bipartisan Conversation",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/CataVnTL1vk",
+     "title": "America In Pursuit: An Evening with NPR's Steve Inskeep | June 24, 2026",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Cp3wtxCOJXM",
+     "title": "History meets high tech at Roosevelt site",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/CpkJWLNgpuc",
+     "title": "How Theodore Roosevelt Used His Energy to Power the Presidency | Biography",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/CqDAWfKUikw",
+     "title": "Good Citizen - Ep 26 with Kermit Roosevelt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/DWjjmFbNZwo",
+     "title": "Chef Candace Stock: Indigenous Corn Pudding | Prairie Mosaic",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/DawKsd2fPdY",
+     "title": "ND Today: LIVE in Medora: Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/E23B_0-zEBc",
+     "title": "Senator Hoeven Talks to NPS Director Nominee at Senate Committee Hearing",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/ELBwCpPTmEQ",
+     "title": "Good Citizen - Ep 19 with Katherine Gehl",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/EWtqhHSJdPA",
+     "title": "Theodore Roosevelt Presidential Library Steel Erection Animation | Anatomic Iron Steel Detailing",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/EkDijgLen-g",
+     "title": "Common Sense | Sneak Peek | Elkhorn",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/F1vei9VkyM4",
+     "title": "Teddy Talks - Citizenship in a Republic",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/F5Ft8634DbI",
+     "title": "Theodore Roosevelt in Africa 1909",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/FH2iglgaMZE",
+     "title": "The Holiday Trees at the Library: The Installation",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/FLrGvb6xMR8",
+     "title": "Theodore Roosevelt on Love, Ladies, and Conservation | The MeatEater Podcast Ep. 841",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/FNO5jhKjHfM",
+     "title": "Arlington company’s boardwalk featured at Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/FZ7CvBHvj4I",
+     "title": "Good Citizen Ep. 65 with Dr Vivek Murthy on Loneliness, Staying Human, and What True Success Is Like",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/FifB-mUKrOA",
+     "title": "Business Development: Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Fjp8_BuydfY",
+     "title": "Hadara Talks With David Hume Kennerly",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/FvBnk-aRcAs",
+     "title": "Construction underway at Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/GErm0LMSAqk",
+     "title": "Good Citizen - Ep 05 Ambassador Meg Whitman",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/GHM7Y66lCBk",
+     "title": "Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/GpKHsBZXubE",
+     "title": "The Holiday Trees at the Library: The Idea",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/GrvufrGcQGQ",
+     "title": "Q&A with the cast of Elkhorn",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Gs7kVRYvdHM",
+     "title": "How North Dakota Transformed Theodore Roosevelt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/HJxLVmaKb10",
+     "title": "Eyes on the Stars - 1776 Drones Over the Badlands",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/H_-XhdBVvOs",
+     "title": "The Five Loves of Theodore Roosevelt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Hfr1_zZTi_8",
+     "title": "Theodore Roosevelt Presidential Library: Construction Highlights (Feb 2024 - July 2024)",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Hjg-Lz0WqnA",
+     "title": "The Rough Riders: Teddy Roosevelt and Legends of Old West War | 2024 Documentary",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Hmq2NFdIAk8",
+     "title": "An unprecedented lens on the White House",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/HrXmxJGpljE",
+     "title": "The Theodore Roosevelt Presidential Library on WDAY",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/I-yavew2zpQ",
+     "title": "Good Citizen Ep. 45 with Benji Backer (re release)",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/I6F_A7dQbvw",
+     "title": "Living Building Challenge: Health + Happiness | Designing a Library for People & Nature",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/IGDJuGDnUCI",
+     "title": "Harold Hamm on Energy, Enterprise & What We Pass On",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/IQzx5hsjig4",
+     "title": "The First Lady Who Tamed the Bull Moose | HISTORY This Week",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/IpsGhGXObGg",
+     "title": "Why We love Theodore Roosevelt National Park in North Dakota",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/IqZhLmAeOFw",
+     "title": "Theodore Roosevelt Presidential Library CEO leaving for new job",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/IsP-PrFq8nk",
+     "title": "Happy Earth Day 2026",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/IweEqPAOl_w",
+     "title": "Good Citizen Ep. 37 with Mark Bittman",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/IykSvT3KeXs",
+     "title": "Living Building Challenge: Materials | Building With Mass Timber and Rammed Earth",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/J4sc8IWk-14",
+     "title": "Theodore Roosevelt National Park blew us away! We explored the North and South Units in ONE Day",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/J82hjGTuUZA",
+     "title": "ACC Summit 2025: Matt Briney of the Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Jalya_Y9XEk",
+     "title": "Theodore Roosevelt Presidential Library Update: Construction Progress and Opening Plans",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/JxNk0ppsJjM",
+     "title": "Sagamore Hill Grounds Tour: Edith's Rose Arbor",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/K47b9sqvzpY",
+     "title": "Exploring the hidden gems of Theodore Roosevelt National Park",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/KRj81Cqm09I",
+     "title": "The Leadership of President Theodore Roosevelt with Robbie Lauf",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/KUHixTeKW_k",
+     "title": "Ed O’Keefe talks new book ‘The Loves of Theodore Roosevelt’",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/KWIVmpvn2x8",
+     "title": "Good Citizen - Ep 25 with Dan Harris",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/KpA9oY_1HZ8",
+     "title": "IPW 2025 Edward O'Keefe Announcement of Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Krzsw4_tj5I",
+     "title": "Rahm Emanuel: America and the World Stage",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/L-kmlngY3xc",
+     "title": "Good Citizen Ep. 57 with Michael Luo",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/L08bDsNwOOE",
+     "title": "Roosevelt’s Maltese Cross Brand Comes Home to the Badlands",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/LC4J8FvYH_Y",
+     "title": "An Evening with Arthur Brooks - TR in North Dakota",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/LL9KvJFNH0s",
+     "title": "Theodore Roosevelt's Animals",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Lk8bs9ilpLI",
+     "title": "Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/LlO5Sw4Tn3A",
+     "title": "The Loves of Theodore Roosevelt—Edward F. O’Keefe with Douglas Brinkley",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/LoEIPA3UbiU",
+     "title": "Panel 3: Executive Power and American Conservation",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/LpiloxPk0wU",
+     "title": "Good Citizen Ep. 40 with Leah Hunt Hendrix",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Lz1yKz3qN7I",
+     "title": "Theodore Roosevelt Wins Nobel Peace Prize",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/M0yg7wFyy1M",
+     "title": "Teddy Talks - Ted, Jr. & Kermit",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/M53atJw6U70",
+     "title": "Theodore Roosevelt Speaking at Sagamore Hill [1916-1918]",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/MBWEuEXxdkI",
+     "title": "On designing a presidential library | Craig Dykers | TEDxFargo",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/MHKc_3BMejQ",
+     "title": "Theodore Roosevelt V offers support for Teddy Roosevelt Library and Museum in Medora",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/MI-wL605iE8",
+     "title": "Living Building Challenge: Beauty | Architecture Inspired by the Badlands",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/MJu_-hiK_qk",
+     "title": "Doris Kearns Goodwin meets Teddy Roosevelt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/McO5zOhYu9c",
+     "title": "TR in San Francisco, 1903",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/N40FrDWTYfk",
+     "title": "Stunning! Theodore Roosevelt Presidential Library To Be Built In Dickinson, North Dakota",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/N9kHPu4Ei9U",
+     "title": "Theodore Roosevelt Presidential Library – It's NOT What You Think!",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/NNhr9UvcOuI",
+     "title": "Bismarck gallery highlights making of Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/NWex9HaMV8Q",
+     "title": "Alan Siegel conversation with David Hume Kennerly",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/NdWkrRKyhiY",
+     "title": "Trump Cuts Ribbon, Donates Theodore Roosevelt Medal of Honor at Historic Library Opening | AC1N",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/NmKAr9No--g",
+     "title": "Introduction - A Brief Introduction to Theodore Roosevelt and the Gilded Age",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/NoLhSWhiCpA",
+     "title": "President Trump Participates in an Event at Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/NpG3gTcttyQ",
+     "title": "Good Citizen - Ep 06 Jehmu Greene",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/OGAU1U2GwJI",
+     "title": "Tribute To Theodore Roosevelt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/OPln5y9ZA90",
+     "title": "2024 Year in Review",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/OvtRg2Hb1s0",
+     "title": "28 Theodore Roosevelt Facts | Mental Floss",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Oxn6SpWQzgw",
+     "title": "President Trump Delivers Remarks, Jul. 1, 2026",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Oz9vQWmHQy8",
+     "title": "Theodore Roosevelt National Library releases target opening date",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/P38N-m3T_Jk",
+     "title": "Teddy Talks - Grand Canyon",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/PC4ebYYLGBY",
+     "title": "Built to Endure: Sustainability, Stewardship & the Making of TRPL",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/PV7mK0ZKoUk",
+     "title": "Why Teddy Roosevelt Left the Republicans...then came back.",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Pj-SqRNP4Wk",
+     "title": "Theodore Roosevelt Presidential Library under construction more than a century after his death",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/QLoISVrANbk",
+     "title": "Good Citizen - Ep 11 with Beth Silvers & Sarah Stewart Holland",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/QUKpb3bStX8",
+     "title": "Theodore Roosevelt - Shall We Prepare?",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/QXYaidrlXPA",
+     "title": "First Look: Theodore Roosevelt Presidential Library to Open for America’s 250th Anniversary",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/QgNuaVNyhA4",
+     "title": "716: 'We built what I think is one of the most beautiful buildings in the world'",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/QgRJ8fA_sCQ",
+     "title": "Theodore Roosevelt Presidential Library opens to the public",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/QmEqwAWUd-k",
+     "title": "Theodore Roosevelt Presidential Library update",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/QrSCjQ2xl3g",
+     "title": "Episode 31 - Theodore Roosevelt Center Staff",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/QzClGRDa-XE",
+     "title": "Good Citizen - Ep 17 with David Maraniss",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/RfjoDspFBLw",
+     "title": "Theodore Roosevelt Library Coin",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Ri1R5AK7oh4",
+     "title": "Edward O'Keefe, \"The Loves of Theodore Roosevelt\"",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/RqFOa0Ec9SQ",
+     "title": "The Loves of Theodore Roosevelt: A Book Event with Edward F. O’Keefe",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Rzd-BXSGYHk",
+     "title": "Prince Henry of Prussia & President Theodore Roosevelt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/SArL5hpIsxE",
+     "title": "Sagamore Hill: Inside the Roosevelt Family Home",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/SCcY7TBRVR8",
+     "title": "Good Citizen - Ep 07 with Bill Kristol",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/SDBh9xZCRhI",
+     "title": "Good Citizen Ep. 38 with Anna Jane Joyner",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/SOO-FgtY3IU",
+     "title": "Good Citizen - Ep 23 with Spencer Glendon",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/SZ5fnXyok-c",
+     "title": "Good Citizen - Ep 04 Secretary Deb Haaland",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/SagTw8pvC9I",
+     "title": "Teddy Talks - Where the Tall Corn Grows",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Slt11aQy9H4",
+     "title": "Theodore Roosevelt Presidential Library Opens to the Public",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/SnjbILJMlsk",
+     "title": "Teddy Talks - The Boat Thieves",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/SwyjfZYd6Hc",
+     "title": "Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/T7obepkvuZk",
+     "title": "Good Citizen Ep. 53 with Douglas Brinkley",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/TDIvZaY-MDA",
+     "title": "Sneak Peek | Stampede | Elkhorn | Theodore Roosevelt | INSP",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/TOhUuCqEduw",
+     "title": "The history of Teddy Roosevelt with TRPL intern",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/TQwWoDBrhts",
+     "title": "Good Citizen - Ep 27 with Dr. Carla Hayden",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/TZ0-lwH4_h4",
+     "title": "2025 Theodore Roosevelt Symposium - Day 1",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Tb8My3-LeEU",
+     "title": "Edward O'Keefe | Full Episode 6.28.24 | Firing Line with Margaret Hoover | PBS",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/ToqblXc05us",
+     "title": "Theodore Roosevelt - The River of Doubt, Part 2",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Tv_qZ2Vx478",
+     "title": "Funeral procession for President Theodore Roosevelt in Oyster Bay, New York. HD Stock Footage.",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/U6EG-MfOd9c",
+     "title": "Was Roosevelt the Real-Life Inspiration Behind this Cuddly Toy?",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/V1y8L5WL4ws",
+     "title": "Discover Medora Podcast Trailer",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/V4q6UJCYduU",
+     "title": "Book Talk: Nancy Churnin's A Teddy Bear for Emily—and President Roosevelt, Too",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/VVYSIOSIKzI",
+     "title": "Elkhorn Season 2 Teaser | INSP",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/VXGApEChk7Y",
+     "title": "Theodore Roosevelt Symposium 2020 - Elkhorn Ranch",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Vf8ee-gccpc",
+     "title": "Inside the Theodore Roosevelt Presidential Library That Doesn't Want to Be a Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Vp3hmGIYdzk",
+     "title": "Inside the Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/VtqXtMjkTnw",
+     "title": "Theodore Roosevelt and North Dakota",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/W5I-KlvyaLM",
+     "title": "Good Citizen Ep. 67 with Dana Milbank: Retreat, Restore, Rehumanize",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/W9sq8PuGQVo",
+     "title": "Discover the Theodore Roosevelt Presidential Library | Medora, North Dakota",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/WOpsWHRIcmc",
+     "title": "Foraging for exciting flavors with chef Candace Stock",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/WZ9QWz7KP9U",
+     "title": "5 Ways Theodore Roosevelt Changed America",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/WnnW1vPUh1s",
+     "title": "Theodore Roosevelt: A Cowboy's Ride to the White House",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/WtudRvSwG3w",
+     "title": "How Much Do You Know About Theodore Roosevelt? | Elkhorn | INSP",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/WvDKNShcdmI",
+     "title": "2025 Theodore Roosevelt Symposium - Day 2",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/X1--DdLbSWM",
+     "title": "Good Citizen Ep. 31 with Katharine Hayhoe",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/XLKx-CiJYVk",
+     "title": "North Dakota Oil Tycoon Donates $50-Million To T.R. Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/XM9ONlpQx7A",
+     "title": "Good Citizen - Ep 01 Candice Millard",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/XOteyfIHT1w",
+     "title": "Taste of History: Cocktail Edition",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/XWavBYKE5Ec",
+     "title": "Funeral of Theodore Roosevelt at Oyster Bay, New York - 1919",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/XZ0AY8Y05Pw",
+     "title": "Theodore Roosevelt presidential library under construction in North Dakota",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/XhsuP269izM",
+     "title": "North Dakota Made Him: A Governors' Conversation on TR & the Badlands",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/XmtF0-bPwDI",
+     "title": "Michelle Delk | @ARCHITECT-ING_PODCAST",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Y3jQTzNVVFY",
+     "title": "TR library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/YBgXfxhtsl0",
+     "title": "Grand Opening Ceremony of the Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/YC1qwFurRV0",
+     "title": "Good Citizen Ep. 58 with Dwayne Fields",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/YCD3KPFXCUE",
+     "title": "AI Teddy Roosevelt Greets Library Visitors",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/YDjubszLWTE",
+     "title": "Doris Kearns Goodwin: Finding Hope in History",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/YJ_qzszUZUA",
+     "title": "TR Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/YcJtisBGjnE",
+     "title": "Good Citizen - Ep 09 with Laurie Leshin",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/YtGk0XLNoc0",
+     "title": "Elkhorn Season 2 Episode 1 Sneak Peek | INSP | Theodore Roosevelt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/Z-QSHj7VGO8",
+     "title": "NECA and the IBEW Build a Legacy Project in the North Dakota Badlands",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/ZB4vvVGz8OI",
+     "title": "Taste of History: Holiday Edition",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/ZDixWF-jRjs",
+     "title": "Live from the Badlands — Theodore Roosevelt Presidential Library Grand Opening | July 4, 2026",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/ZPIMZGL-qyg",
+     "title": "Teddy Roosevelt Hunts A Man Eating Grizzly Bear | Elkhorn",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/_AiNoppYqWw",
+     "title": "Book Talk: Jeffrey Rosen's The Pursuit of Liberty",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/_Eiybv9KgeI",
+     "title": "Teddy Talks - Salute to Minnesota",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/_NMibIec0rY",
+     "title": "The First Lady & the Modern Presidency | From Edith Roosevelt Forward",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/_QiUubZAMX8",
+     "title": "Next Level Scholarship - Dr. Cullinane and President Easton, Dickinson State University",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/_UF6GoOxeLs",
+     "title": "Scenes from Theodore Roosevelt's East African Expedition",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/_WIkVmhf0w0",
+     "title": "Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/_XUd9A801xc",
+     "title": "Good Citizen - Ep 30 with Ted Leonsis",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/_Zu6d5rSsQ0",
+     "title": "Living Building Challenge: Energy | How the TR Presidential Library Powers Itself",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/_mH0f1SPqGI",
+     "title": "Virtual Talk: Bill Bleyer Presents \"Robert B. Roosevelt: The Black Sheep Roosevelt\"",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/_qMpxHDS4FM",
+     "title": "Good Citizen Ep. 34 with Matthew Barzun",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/aNzv4trzNNE",
+     "title": "Theodore Roosevelt: The Sagamore Years",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/a_UiXan-AX0",
+     "title": "Good Citizen - Ep 12 with Michael D. Smith",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/a_vJy33Un0s",
+     "title": "Edmund and Sylvia Morris Collection",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/aaxaXMCvjB0",
+     "title": "Elkhorn | Official Trailer | Theodore Roosevelt | INSP",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/auTieWxlCIU",
+     "title": "Teddy Talks - Marquis de Morès",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/ay16ArC01FU",
+     "title": "Medora, North Dakota",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/bDk45YjSBQc",
+     "title": "Medora's Theodore Roosevelt, Joe Wiegand, Entertains Thousands Each Year",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/bNpkcnRSmmQ",
+     "title": "The Spanish-American War 1898 (Documentary)",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/bOYQU4HjpSw",
+     "title": "Theodore Roosevelt Attends His Son Archies Wedding at Boston, 1917",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/bQzcRqWLR_8",
+     "title": "Groundbreakers: Robbie Lauf | The True Believer",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/b_qkJUPuafU",
+     "title": "Theodore Roosevelt: Political Beginnings",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/bblYAN5H6yY",
+     "title": "How a Camping Trip Created our National Parks | History Honors 250",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/biA_67nJQpE",
+     "title": "Good Citizen Ep. 63 with Adam Met",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/bjiTEu_zG-s",
+     "title": "Good Citizen - Ep 24 with Mike Rowe",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/c22t8zesYIg",
+     "title": "Progressive covenant with the people",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/c2zmpunFGYk",
+     "title": "Theodore Roosevelt Presidential Library opens to the public",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/cOvMVsK5QlY",
+     "title": "Good Citizen Podcast Trailer",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/cWKIpRcVppI",
+     "title": "Theodore Roosevelt Ends Major Coal Strike | History",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/cYSI-h4OpUc",
+     "title": "2015 Lucie Awards Honoree: David Kennerly, Achievement in Photojournalism",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/caM39tk-WIo",
+     "title": "The Theodore Roosevelt Presidential Library! It's Worth The Drive!",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/cjC-K8rkuMM",
+     "title": "Theodore Roosevelt Presidential Library Construction Tour (4/25)",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/coiXi059ySs",
+     "title": "Unveiling the Edmund and Sylvia Morris Collection: Insights into Theodore Roosevelt Studies",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/crDc7G_VLuQ",
+     "title": "'INSPIRATION FOR THE FUTURE': Sec Burgum shares backstory of Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/cztQVr_fAz4",
+     "title": "Who Were the Rough Riders? | Explorer",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/dD83eHTH6t8",
+     "title": "North Dakota Travels with Darley Episode: Explore Theodore Roosevelt National Park & Watford City",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/dFGrXz7Nj8s",
+     "title": "Eyes on the Stars: Theodore Roosevelt and the West — Drone Show LIVE from the Badlands | July 4",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/dMSUAH5EZAI",
+     "title": "Theodore Roosevelt Calls on Neighbors at Christmas, 1917",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/dRIXs_adw7U",
+     "title": "Book Talk: Candice Millard's The River of Doubt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/duICpw_mkqk",
+     "title": "North Dakota to create ‘digital, world-class’ library for Teddy Roosevelt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/dxd-_B-8xQs",
+     "title": "Good Citizen - Ep 10 with Liz Cheney",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/dygTIx64zaE",
+     "title": "The Teddy Roosevelt You May Not Know",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/e-9LOmU1JK0",
+     "title": "Sagamore Hill Grounds Tour: The Pet Cemetery",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/e9Q4TbcwXmo",
+     "title": "An amazing project is coming to Medora",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/eNCMmLGK5Lw",
+     "title": "Theodore Roosevelt with Rough Rider Friends",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/eOESRWJJ-00",
+     "title": "Theodore Roosevelt—Edward F. O’Keefe and Karl Rove",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/e_lc4th0w7I",
+     "title": "Theodore Roosevelt and the Western Experience (1991) | Documentary | KSPS PBS",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/eb2v8aZvyfQ",
+     "title": "How Teddy Roosevelt Got Shot and Still Did an 84 Minute Speech",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/f6vMgSjDDw8",
+     "title": "Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/fBDKVvnOntA",
+     "title": "Living Building Challenge: Place | Building With the Land in the North Dakota Badlands",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/fEsgh2ArsqY",
+     "title": "North Dakota tourism director reflects on Theodore Roosevelt’s legacy | Prairie Pulse",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/fHCyNfqxPbw",
+     "title": "Peter Greenberg in Medora | What's On Your Mind with Scott Hennen",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/fKXOtJeaTEQ",
+     "title": "Theodore Roosevelt - The River of Doubt, Part 1",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/fNkbx1Vgs6Y",
+     "title": "Nick Kennerly, Violin | In the Room Opening | Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/fPZD2xLBXZs",
+     "title": "The Holiday Trees at the Library: The People",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/fXsW00JN9Ho",
+     "title": "Theodore Roosevelt Library Opening Trip",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/fdvh5TkOBKQ",
+     "title": "Teddy Roosevelt’s Daily Routine | How to be the president of the USA",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/flN2nWPozCk",
+     "title": "Acting Secretary of the Navy Attends the Opening of the Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/g9a0_YpUdu0",
+     "title": "Finding Roosevelt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/gFlYlWqzRNo",
+     "title": "Theodore Roosevelt Presidential Library opens 107 years after his death",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/gPqE13bB8YI",
+     "title": "The Holiday Trees at the Library: Spirit of the Land",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/g_bLZyruHAw",
+     "title": "Curator Talk: Top 10 Documents from Theodore Roosevelt's Presidency",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/gjy4XjgMEVU",
+     "title": "NDT Theodore Roosevelt Presidential Library July 14",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/gtDTwBMTn2Q",
+     "title": "\"Resolute\" — Theodore Roosevelt in His Own Words",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/hAcuqHMDUr4",
+     "title": "Living Building Challenge: Water | Net-Zero Water Design at the TR Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/hEPpzwOSQC4",
+     "title": "Twin sisters, descendants of Theodore Roosevelt, travel from New York City to experience his Pres...",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/hKbIjys5bLo",
+     "title": "Your Guide to Outdoor Adventure in Medora with Mike Jensen | Ep. 2 | Discover Medora Podcast",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/hizEyx-SHks",
+     "title": "Taste of History: Camping Edition",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/hl7VEhR2P0s",
+     "title": "State of the State: Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/i5skb9D3fTg",
+     "title": "Seamless Scalability and Future Growth – the Role of DAM to Aggregate Collections",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/iTlA73sDt2k",
+     "title": "Elkhorn Teaser | Theodore Roosevelt | INSP",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/iZNTkHl0WUM",
+     "title": "A Summer Like No Other： Medora Prepares for TRPL Opening",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/iaakvJCCQaI",
+     "title": "The right of the people to rule",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/idUn-JPr6BM",
+     "title": "Theodore Roosevelt's Conservation Influences",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/ipUdTv_fHgM",
+     "title": "Here's How the National Park Service Got Started | History",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/ituU4YcPzLA",
+     "title": "North Dakota Today – Theodore Roosevelt Presidential Library – August 16",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/jKQoYEPX860",
+     "title": "Riding to the Badlands with Teddy Roosevelt | Ed O'Keefe",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/jYZeEP3suD4",
+     "title": "Building TR's Library in the Badlands With Robbie Lauf | Ep. 1 | Discover Medora Podcast",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/k0WyMR8RJBg",
+     "title": "Theodore Roosevelt National Park and Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/k3-pV0HbIRU",
+     "title": "Elkhorn | Sneak Peek | The Marquis | INSP | Theodore Roosevelt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/k3U8V1HmKDs",
+     "title": "\"Arena\" — JFK Reads Roosevelt's \"Man in the Arena\"",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/k8xMrZc6mWg",
+     "title": "From Theodore Roosevelt's Desk To Yours - A Demonstration of the TRC Digital Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/kEdC_jTHyx4",
+     "title": "Preview of Theodore Roosevelt Presidential Library ahead of July 4 opening",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/kcChppiRXCI",
+     "title": "Theodore Roosevelt and the American Century | Historical Documentary | Lucasfilm",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/keI8LTjqrs4",
+     "title": "Good Citizen Ep. 61 with Doris Kearns Goodwin",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/keuIKAkGqVs",
+     "title": "Exploring Theodore Roosevelt's legacy as the conservation president",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/kihrWY57lGI",
+     "title": "Unveiling Historical Mysteries: Verifying Theodore Roosevelt’s Presence at Lincoln’s Funeral",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/kn-w6oPQCDA",
+     "title": "Good Citizen Ep. 39 with Carrie Besnette Hauser",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/kokgw1ZTBD4",
+     "title": "Campfire & Prairie Talks - July 3",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/kwxEi6ds_F0",
+     "title": "Good Citizen - Ep 03 Baratunde Thurston",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/l1DH4LpBl_E",
+     "title": "Teddy Talks - Roosevelt in Utah",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/l48F_BA4YMA",
+     "title": "Good Citizen - Ep 21 with Senator Chris Murphy",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/lBhNOeithwg",
+     "title": "THEODORE ROOSEVELT PRESIDENTIAL LIBRARY | INSIDE TOUR | MEDORA ND",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/lK2X0xyhtfs",
+     "title": "Good Citizen Ep. 32 with Eric Liu",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/lPnE-bKve_U",
+     "title": "In the Room | David Hume Kennerly at the Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/lRqnqk6Vj08",
+     "title": "Teddy Roosevelt's ranch",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/lRx-iuHLgYM",
+     "title": "Witness to the End, Photographer Reflects on Vietnam",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/lUrOTRzNT4M",
+     "title": "Theodore Roosevelt: Youngest U.S. President & Nobel Peace Prize Winner | Mini Bio | BIO",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/lfN4zBFgOGc",
+     "title": "TrueNorth Steel Structural | Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/lgvwRZFLvdw",
+     "title": "Good Citizen Ep. 68 with Admiral Stavridis on NATO and the World of 2084: The Future is a Warning",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/liSRJUqFaD4",
+     "title": "'50 Weeks in 50 States' visits North Dakota",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/ln0ojkXJ0Vg",
+     "title": "Gov. Kelly Armstrong and Karl Rove in Conversation | Live from Bismarck",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/lvKgI12sOvQ",
+     "title": "The Business Blueprint Episode 019: Navigating the New AI Frontier",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/lw4LahAdtds",
+     "title": "Theodore Roosevelt Cracks Down on NYC Corruption | History",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/m0apsoICMrQ",
+     "title": "Good Citizen Ep. 59 with Jane Carpenter Rock",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/mMpM4SOiIP4",
+     "title": "Theodore Roosevelt's Inaugural Ceremony, 1905",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/n4HLm_dLrkU",
+     "title": "Coming soon: The Teddy Roosevelt Museum! Hugh talks with Ed O’Keefe",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/nCoGX9_NUU8",
+     "title": "2025 Year in Review: Building the Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/nLgu5jcinsE",
+     "title": "Edmund Morris on Theodore Roosevelt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/nQdbuiCfYBg",
+     "title": "Sixty Years in the Room | David Hume Kennerly on What's On Your Mind",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/ncgsrf85Rus",
+     "title": "Theodore Roosevelt & the Secret Power of Sisters | Ed O'Keefe | TEDxFargo",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/nemvsIJFoGs",
+     "title": "Theodore Roosevelt Pushes for Expansion",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/nw28bCFGMow",
+     "title": "Taking a look inside the Theodore Roosevelt Presidential Library ahead of opening",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/o5bjl9NJlts",
+     "title": "Good Citizen Ep. 41 with Ed O'Keefe",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/o6y6LF_tdPY",
+     "title": "Earth Day Celebration",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/o7X2oPGLGq8",
+     "title": "Theodore Roosevelt National Park North Dakota 8K (Visually Stunning Tour)",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/oU7t130yM80",
+     "title": "Giving Hearts Day 2026 - Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/ou2FK-JXJt4",
+     "title": "Living Building Challenge: Equity | A Presidential Library Designed for Everyone",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/oyrqJ3PVBN0",
+     "title": "Founding Fragments - Teddy Roosevelt Vole Specimens",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/p6p1r7lFL5c",
+     "title": "Catching Up with The Curator: Presidential Portrait of Theodore Roosevelt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/pFxzRcuwfTA",
+     "title": "The Rebel Daughter of Theodore Roosevelt Who Shocked America",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/pJZ7PniVgxg",
+     "title": "Introducing the Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/pcDmRge-n5o",
+     "title": "Theodore Roosevelt: Reborn in the Badlands",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/pjyWX1is1sg",
+     "title": "Behind the Lens: 50 years of campaign photography",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/pp8jMWjNK9M",
+     "title": "Professor Stephen Dow Beckham: Alumni 4 at 5 Lecture Series - Theodore Roosevelt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/pvhZCJvPKr4",
+     "title": "Elkhorn Season 2 Trailer - Medora Premiere",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/q-lbQRxZ7uI",
+     "title": "Teddy Talks - The Man with the Muck Rake",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/qBErn8Oe-8s",
+     "title": "Good Citizen Ep. 45 with Ben Jealous",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/qPq4zlJTdyM",
+     "title": "The Roosevelts: A Conversation with Ken Burns",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/qR8xwIkw_TA",
+     "title": "The new Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/qS_iCtZb-WM",
+     "title": "The farmer and the business man",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/qYSfoKwbiGg",
+     "title": "Elkhorn | Sneak Peek | Time To Pay Up | INSP | Theodore Roosevelt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/qgfcpwxSbCQ",
+     "title": "Groundbreakers: Ed O'Keefe | No Money, No Architect, No Land",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/qqGrUq6qWd0",
+     "title": "Good Citizen Ep. 50 with Tony Porter",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/qrwdZmqFO5A",
+     "title": "Your Journey Starts Here — The Trailblazer",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/qwggInEnsh4",
+     "title": "Theodore Roosevelt Presidential Library Tour @billpetersonhistorian",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/qymYpc-IV5Q",
+     "title": "May 17, 2021",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/rV_2eyCKZYo",
+     "title": "Teddy Roosevelt helped institute the forward pass so football players would stop dying so much",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/rVxbZ230drM",
+     "title": "Good Citizen Ep. 54 with Amy Bowers Cordalis",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/rYaDctbdRE8",
+     "title": "Theodore Roosevelt Presidential Library celebrates his commitment to conservation",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/rh9JTkAbEaw",
+     "title": "Teddy Roosevelt Statue To Be Moved To Museum In North Dakota",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/rpboUBj4b6c",
+     "title": "Good Citizen - Ep 02 Christiana Figeures",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/rqyP5O9tt8I",
+     "title": "Growing a Prairie From Scratch in the North Dakota Badlands",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/rtIlEH7mr_g",
+     "title": "North Dakotans Are Excited For The Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/s2lndF5ZZ60",
+     "title": "Theodore Roosevelt Would've Loved What They Built Here",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/sUIbk8egtC0",
+     "title": "Roosevelt's Rough Riders",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/sVpoUQVDT0g",
+     "title": "Johnny Morris on Conservation, Commerce & the Great Outdoors",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/sVxuv_VO03Y",
+     "title": "Theodore Roosevelt: Writer, Solider and President of the United States of America | Mini Bio | BIO",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/sW_VucG1IcU",
+     "title": "#476: Edward O'Keefe: The Era, Women, and Realignment That Made Theodore Roosevelt - The Realignment",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/sWa88sTTopg",
+     "title": "Commerce budget bill passes with no funding for presidential library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/sYIZdAMfO5M",
+     "title": "Bringing Teddy Home",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/scYoyFa90DE",
+     "title": "Good Citizen Ep. 49 with Jeffrey Rosen",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/sfqPJWR3ZCU",
+     "title": "Volunteers welcome visitors to Theodore Roosevelt Presidential Library with a dose of ‘North Dako...",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/tZZsn-mTfGU",
+     "title": "Campfire & Prairie Talks - July 2",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/tfS7d1tWw78",
+     "title": "Social and industrial justice",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/uCFSKL1o-2g",
+     "title": "Good Citizen Ep. 79: Scott Jennings on Political Debate, Blunt Force Action, and American Patriotism",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/uJwA0eFpZ60",
+     "title": "It's Been Real - Ford White House Photographer David Hume Kennerly",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/unXrPB0VMeI",
+     "title": "Theodore Roosevelt & U.S. Naval Leadership | Admirals in Conversation",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/v5y53t6frHk",
+     "title": "Theodore Roosevelt Presidential Library Board Member Gretchen Stenehjem (LMC S2 E8)",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/vDrRvN6oTPw",
+     "title": "Good Citizen - Ep 15 with Temple Grandin",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/vJ7zBp3eOig",
+     "title": "Theodore Roosevelt Presidential Library gives visitors an interactive, hands-on experience",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/vtKJWJnks8I",
+     "title": "The Theodore Roosevelt Presidential Library Exhibits Preview",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/vyxzrdlkrKA",
+     "title": "Good Citizen Ep. 66 with Senator Mitt Romney",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/w1brjK6Fxqs",
+     "title": "John Hoeven Celebrates Opening Of Theodore Roosevelt Presidential Library In North Dakota",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/w51a-8GltZw",
+     "title": "Virtual Taste of History: Drink Through TR’s Life with Historical Cocktails and Mocktails",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/wAknvXeHzSc",
+     "title": "Discover Medora",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/wWpgaDB_uDI",
+     "title": "Theodore Roosevelt Was a Feminist",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/wWydL3sh4BQ",
+     "title": "Governor Burgum signs bill for Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/wuvf3zdjwgs",
+     "title": "Sagamore Hill Grounds Tour: The Carriage Road and the Secret Service",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/ww_RcEAfT1o",
+     "title": "Theodore Roosevelt Inauguration Reenactment",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/x7aEa5Jpa7E",
+     "title": "Teddy Talks - The Strenuous Life",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/xBzcj7_cv9U",
+     "title": "Theodore Roosevelt National Park | South & North Unit (Full Guide + Scenic Drives)",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/xJdJcRj3pgE",
+     "title": "Inside the TR Library: A Vision for the Future with Executive Director Robbie Lauf",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/xS2TdAd37oY",
+     "title": "Medora Steps In | Elkhorn Season 2 Ep 1 | INSP | Theodore Roosevelt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/xZLdmnBppfk",
+     "title": "Keynote Address: Roosevelt’s African Expedition and Conservation Today",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/xo0InTzQhWw",
+     "title": "Major construction milestone for the Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/yEEsRy7sdng",
+     "title": "Step Into the Amazon: Theodore Roosevelt's River of Doubt Comes Alive",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/yG6VrXnTPME",
+     "title": "In the Room: David Hume Kennerly, Live from the Theodore Roosevelt Presidential Library",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/yGS2rfWCuW4",
+     "title": "Telling the Story in 1/60th of a Second: David Hume Kennerly at TEDxBend",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/yIlpDwMKzJo",
+     "title": "Colonel Roosevelt is invited to fly in Arch Hoxsey's plane at St. Louis, Mo., 1910",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/yJ4XzjYaW_c",
+     "title": "Teddy Talks - Speaking of Rochambeau",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/yKpOdEFvtew",
+     "title": "10 Reasons Teddy Roosevelt Wasn’t Quite the Hero People Think...",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/ySqHJ7FfMoY",
+     "title": "Elkhorn Exclusive Clip | Card Fight | Season 2 Episode 2",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/yZBfI3ZESsk",
+     "title": "Theodore Roosevelt V offers support for Teddy Roosevelt Library and Museum in Medora",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/ymK4obRBdDI",
+     "title": "Scenes of Theodore Roosevelt at Sagamore Hill, 1912",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/zCn-CtTLr74",
+     "title": "Theodore Roosevelt Birthplace - American Artifacts Preview",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/zFqqJebpr7s",
+     "title": "Good Citizen Ep. 80: Abby Phillip on Jesse Jackson and Why Action is Better Than Perfection",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/zRPJAdE-IBI",
+     "title": "Walking the Badlands Without Leaving the Trail — The TR Library Boardwalk",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/zaKNv9vCtLA",
+     "title": "Teddy Roosevelt Gets Into A Scrap In The Dakota Territory | Elkhorn",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/znj23cFMUx8",
+     "title": "New Trails for the Badlands | Robbie Lauf on What's On Your Mind",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    },
+    {
+     "path": "/video/view/zp8aV45gaEs",
+     "title": "The White House 1600 Sessions: The Making of President Theodore Roosevelt",
+     "has": [
+      "InteractionCounter",
+      "SeekToAction",
+      "VideoObject",
+      "WatchAction"
+     ],
+     "done": true
+    }
+   ]
   }
  ],
  "llms_txt_draft": "data/site-llms.txt",
  "llms_txt_live": {
   "live_links": 200,
-  "draft_links": 220,
+  "draft_links": 221,
   "sections": [
    "Key facts for visitors",
    "Plan a visit",
@@ -8571,6 +10729,7 @@
    "/calendar/special-event/virtual-learning-session-reconstruction-and-second-founding",
    "/calendar/special-event/white-house-communications-agency-alumni-wives-tales-and-war-stories",
    "/calendar/specialty-tour/badlands-landscape-tour",
+   "/calendar/specialty-tour/decision-time-tour",
    "/calendar/specialty-tour/member-behind-arena-tour",
    "/about/community-giving"
   ],
