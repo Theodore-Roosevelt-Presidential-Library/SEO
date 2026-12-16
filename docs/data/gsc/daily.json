@@ -1,12 +1,5 @@
 [
  {
-  "date": "2025-08-19",
-  "clicks": 235,
-  "impressions": 8813,
-  "ctr": 0.0267,
-  "position": 11.8
- },
- {
   "date": "2025-08-20",
   "clicks": 283,
   "impressions": 11087,
@@ -3365,5 +3358,12 @@
   "impressions": 92584,
   "ctr": 0.0095,
   "position": 5.4
+ },
+ {
+  "date": "2026-12-13",
+  "clicks": 916,
+  "impressions": 94751,
+  "ctr": 0.0097,
+  "position": 4.9
  }
 ]
