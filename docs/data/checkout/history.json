@@ -263,5 +263,10 @@
   "date": "2026-12-16",
   "checkout_completion": null,
   "store_conversion": 0.108
+ },
+ {
+  "date": "2026-12-17",
+  "checkout_completion": null,
+  "store_conversion": 0.107
  }
 ]
