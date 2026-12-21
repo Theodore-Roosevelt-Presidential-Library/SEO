@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:05:32+00:00",
+ "updated": "2026-12-21T12:57:09+00:00",
  "section": "/visit",
  "tasks": {
   "hours": "When is the Library open?",
@@ -20,9 +20,9 @@
  "summary": {
   "pages": 82,
   "pagespeed_checked": 81,
-  "performance": 72,
-  "accessibility": 96,
-  "findability": 44,
+  "performance": 71,
+  "accessibility": 97,
+  "findability": 47,
   "reading_ease": 60,
   "grade_level": 8.3,
   "hard_to_read": 12,
@@ -37,21 +37,22 @@
    },
    "price": {
     "linked": 5,
-    "not_relevant": 1,
-    "missing": 4,
-    "top": 1
+    "missing": 3,
+    "buried": 1,
+    "top": 1,
+    "not_relevant": 1
    },
    "buy": {
-    "linked": 4,
-    "buried": 1,
-    "missing": 2,
-    "top": 4
+    "linked": 5,
+    "missing": 1,
+    "top": 4,
+    "not_relevant": 1
    },
    "directions": {
-    "top": 1,
+    "top": 2,
     "buried": 2,
     "missing": 3,
-    "linked": 4,
+    "linked": 3,
     "not_relevant": 1
    },
    "visit_length": {
@@ -62,17 +63,17 @@
    },
    "accessibility": {
     "buried": 1,
-    "not_relevant": 2,
-    "missing": 5,
+    "missing": 6,
     "linked": 2,
-    "top": 1
+    "top": 1,
+    "not_relevant": 1
    },
    "food": {
     "buried": 3,
     "top": 2,
-    "missing": 3,
+    "not_relevant": 3,
     "linked": 1,
-    "not_relevant": 2
+    "missing": 2
    }
   }
  },
@@ -91,12 +92,12 @@
     "label": "fairly hard"
    },
    "pagespeed": {
-    "performance": 95,
+    "performance": 82,
     "accessibility": 80,
     "best_practices": 100,
-    "lcp_s": 1.2,
+    "lcp_s": 1.7,
     "cls": 0.052,
-    "tbt_ms": 235,
+    "tbt_ms": 593,
     "a11y_failures": [
      "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
      "`[role]`s are not contained by their required parent element",
@@ -107,7 +108,7 @@
     ],
     "field": {
      "overall": "FAST",
-     "lcp_ms": 848,
+     "lcp_ms": 789,
      "inp_ms": 84,
      "cls": 0.01
     },
@@ -117,50 +118,50 @@
     "tasks": {
      "hours": {
       "status": "top",
-      "note": "Listed clearly near the top under seasonal museum hours."
+      "note": "Seasonal hours and holiday closure are clearly listed near the top of the page."
      },
      "price": {
       "status": "top",
-      "note": "Listed near the top with adult, youth, and discount categories."
+      "note": "Ticket prices by age group and available discounts appear right below the hours."
      },
      "buy": {
       "status": "top",
-      "note": "Prominent Buy Tickets and Get Tickets buttons appear near the top."
+      "note": "Prominent 'Buy Tickets' button appears directly beneath the admission prices."
      },
      "directions": {
       "status": "buried",
-      "note": "Driving directions appear partway down, but parking information is completely absent."
+      "note": "Highway directions appear midway down the page, but parking details are completely missing."
      },
      "visit_length": {
       "status": "top",
-      "note": "Intro clearly advises planning about three and a half hours, plus extra for the boardwalk."
+      "note": "Introductory text recommends about three and a half hours, plus extra time for the boardwalk."
      },
      "accessibility": {
       "status": "linked",
-      "note": "Buried near the bottom with a link to /visit/accessibility; wheelchair and stroller specifics not stated."
+      "note": "A general accessibility heading near the bottom links to a dedicated accessibility page."
      },
      "food": {
       "status": "buried",
-      "note": "Salt+Scoria dining details appear halfway down the page."
+      "note": "Salt+Scoria dining info is located far down the page under 'Dining at the Library'."
      }
     },
     "facts": {
-     "hours": "March 2 - May 17: Tuesday - Friday 9am - 4pm, Saturday - Sunday 9am - 6pm; May 18 - September 26: Daily 9am - 6pm; September 27 - December 6: Tuesday - Friday 9am - 4pm, Saturday - Sunday 9am - 6pm; December 1 - March 1: Wednesday - Sunday 9am - 4pm; December 25: Closed",
+     "hours": "March 2 - May 17: Tuesday - Friday 9am - 4pm, Saturday - Sunday 9am - 6pm; May 18 - September 26: Daily 9am - 6pm; September 27 - December 6: Tuesday - Friday 9am - 4pm, Saturday - Sunday 9am - 6pm; December 1 - March 1: Wednesday - Sunday 9am - 4pm; December 25 Closed",
      "prices": "Adults (13+): $26; Youth (3–12): $16; Children (Under 3): Free; Discounts are available for seniors, active duty and military veterans, college students, and groups of 15+.",
-     "visit_length": "Plan about three and a half hours to explore the exhibition. If you’d like to walk the one-mile boardwalk, allow extra time.",
+     "visit_length": "about three and a half hours to explore the exhibition. If you’d like to walk the one-mile boardwalk, allow extra time.",
      "address": "3410 Chateau Road, Medora, North Dakota",
      "parking": null
     },
-    "biggest_fix": "Add clear parking instructions to the Directions section so arriving drivers know where to park and what it costs.",
+    "biggest_fix": "Add parking information to the Directions section so driving visitors know where to leave their vehicle upon arrival.",
     "dropped_claims": [],
     "findability": 82,
     "checked_by": "gemini (gemini-3.8-flash)"
    },
    "ga4": {
-    "views": 4317,
-    "engagement_rate": 0.736,
-    "bounce_rate": 0.264,
-    "avg_engagement_s": 49
+    "views": 4587,
+    "engagement_rate": 0.735,
+    "bounce_rate": 0.265,
+    "avg_engagement_s": 50
    }
   },
   {
@@ -176,12 +177,12 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 65,
+    "performance": 64,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 8.3,
-    "cls": 0.0,
-    "tbt_ms": 377,
+    "lcp_s": 8.4,
+    "cls": 0.013,
+    "tbt_ms": 430,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
@@ -190,31 +191,31 @@
     "tasks": {
      "hours": {
       "status": "missing",
-      "note": "Operating hours are not mentioned or linked on this page."
+      "note": "No operating hours are listed on this page."
      },
      "price": {
-      "status": "missing",
-      "note": "Admission prices and whether companions or aides receive free admission are missing."
+      "status": "not_relevant",
+      "note": "Ticket pricing is not expected on an accessibility details page."
      },
      "buy": {
-      "status": "missing",
-      "note": "No link or information provided for reserving or purchasing tickets."
+      "status": "not_relevant",
+      "note": "Purchasing tickets is not expected on an accessibility details page."
      },
      "directions": {
-      "status": "linked",
-      "note": "Parking details are listed near the top; directions link to /visit/directions."
+      "status": "top",
+      "note": "Detailed accessible parking info appears near the top with a Get Directions link."
      },
      "visit_length": {
       "status": "missing",
-      "note": "Does not mention the recommended visit duration of about 3 1/2 hours."
+      "note": "No mention of how long a visit takes to help guests gauge stamina or needs."
      },
      "accessibility": {
       "status": "top",
-      "note": "Extensively detailed right from the top, covering parking, wheelchairs, trails, and exhibits."
+      "note": "Thoroughly detailed starting in the opening sections and continued throughout."
      },
      "food": {
-      "status": "missing",
-      "note": "No mention of dining options, water access, or food policies."
+      "status": "not_relevant",
+      "note": "Dining information is not expected on an accessibility details page."
      }
     },
     "facts": {
@@ -224,16 +225,16 @@
      "address": null,
      "parking": "There are 8 ADA accessible parking spaces available within 400 feet of the entrance. Parking surfaces are concrete and the mobility access area aisles are wooden cobbles. The pathways are aggregate paving (not loose surface)."
     },
-    "biggest_fix": "Add the recommended 3 1/2 hour visit length so visitors with mobility or sensory needs can pace their trip.",
+    "biggest_fix": "State the typical 3 1/2 hour visit duration so visitors using mobility devices or managing sensory needs can budget their time and stamina.",
     "dropped_claims": [],
-    "findability": 25,
+    "findability": 50,
     "checked_by": "gemini (gemini-3.8-flash)"
    },
    "ga4": {
-    "views": 48,
-    "engagement_rate": 0.696,
-    "bounce_rate": 0.304,
-    "avg_engagement_s": 41
+    "views": 53,
+    "engagement_rate": 0.723,
+    "bounce_rate": 0.277,
+    "avg_engagement_s": 42
    }
   },
   {
@@ -249,12 +250,12 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 64,
+    "performance": 65,
     "accessibility": 87,
     "best_practices": 96,
-    "lcp_s": 1.5,
+    "lcp_s": 1.8,
     "cls": 0.056,
-    "tbt_ms": 2059,
+    "tbt_ms": 1664,
     "a11y_failures": [
      "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
      "`[role]`s are not contained by their required parent element",
@@ -264,10 +265,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 280,
-    "engagement_rate": 0.795,
-    "bounce_rate": 0.205,
-    "avg_engagement_s": 87
+    "views": 275,
+    "engagement_rate": 0.873,
+    "bounce_rate": 0.127,
+    "avg_engagement_s": 95
    }
   },
   {
@@ -286,9 +287,9 @@
     "performance": 64,
     "accessibility": 81,
     "best_practices": 96,
-    "lcp_s": 1.2,
+    "lcp_s": 1.4,
     "cls": 0.066,
-    "tbt_ms": 2296,
+    "tbt_ms": 2110,
     "a11y_failures": [
      "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
      "`[role]`s are not contained by their required parent element",
@@ -300,10 +301,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 874,
-    "engagement_rate": 0.403,
-    "bounce_rate": 0.597,
-    "avg_engagement_s": 6
+    "views": 1148,
+    "engagement_rate": 0.424,
+    "bounce_rate": 0.576,
+    "avg_engagement_s": 4
    }
   },
   {
@@ -319,12 +320,12 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 79,
+    "performance": 88,
     "accessibility": 99,
     "best_practices": 100,
     "lcp_s": 3.0,
     "cls": 0.012,
-    "tbt_ms": 570,
+    "tbt_ms": 241,
     "a11y_failures": [
      "Heading elements are not in a sequentially-descending order"
     ],
@@ -332,10 +333,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 118,
-    "engagement_rate": 0.68,
-    "bounce_rate": 0.32,
-    "avg_engagement_s": 62
+    "views": 84,
+    "engagement_rate": 0.75,
+    "bounce_rate": 0.25,
+    "avg_engagement_s": 57
    }
   },
   {
@@ -351,12 +352,12 @@
     "label": "fairly hard"
    },
    "pagespeed": {
-    "performance": 59,
+    "performance": 60,
     "accessibility": 87,
     "best_practices": 96,
     "lcp_s": 1.5,
-    "cls": 0.069,
-    "tbt_ms": 8965,
+    "cls": 0.068,
+    "tbt_ms": 8002,
     "a11y_failures": [
      "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
      "`[role]`s are not contained by their required parent element",
@@ -369,31 +370,31 @@
     "tasks": {
      "hours": {
       "status": "linked",
-      "note": "Not stated on page; 'Hours' links appear in top and bottom navigation."
+      "note": "Linked in the top navigation bar to the hours page."
      },
      "price": {
       "status": "linked",
-      "note": "Prices not listed; 'Tickets' link appears in navigation bars."
+      "note": "Linked via the Tickets link in the top navigation."
      },
      "buy": {
       "status": "linked",
-      "note": "'Tickets' link in header and footer leads to ticketing."
+      "note": "Linked via the Tickets link in the top navigation."
      },
      "directions": {
       "status": "top",
-      "note": "Address, highway exits, airport driving times, and parking details are clearly laid out."
+      "note": "The address, I-94 exit numbers, driving times, and parking options appear prominently near the top."
      },
      "visit_length": {
       "status": "missing",
-      "note": "Never mentions the recommended visit length of about 3 1/2 hours."
+      "note": "Not stated; road-trippers are not told to budget 3 1/2 hours for their stop."
      },
      "accessibility": {
       "status": "buried",
-      "note": "Accessibility section appears near bottom, though linked in top jump menu."
+      "note": "Covered in a section near the bottom of the page, with a jump link near the top."
      },
      "food": {
       "status": "buried",
-      "note": "Briefly mentions a campus restaurant in intro text; no dining details provided."
+      "note": "A restaurant is mentioned in passing within a sentence about the campus map."
      }
     },
     "facts": {
@@ -401,18 +402,18 @@
      "prices": null,
      "visit_length": null,
      "address": "3410 Chateau Rd, Medora, ND 58645",
-     "parking": "Free general parking is available on the Library campus, a short walk from the main entrance. Lots accommodate standard vehicles, accessible parking, and drop-off areas for those with mobility needs. Designated oversized vehicle parking areas are provided for RVs, buses, and motorcoaches."
+     "parking": "Free general parking is available on the Library campus, a short walk from the main entrance."
     },
-    "biggest_fix": "State early on that visitors should plan about 3 1/2 hours for their visit so travelers driving along I-94 can budget adequate time.",
+    "biggest_fix": "Add the recommended 3 1/2-hour visit length to the driving section so travelers planning road trips know how much time to budget in Medora.",
     "dropped_claims": [],
     "findability": 61,
     "checked_by": "gemini (gemini-3.8-flash)"
    },
    "ga4": {
-    "views": 1151,
-    "engagement_rate": 0.685,
-    "bounce_rate": 0.315,
-    "avg_engagement_s": 55
+    "views": 1187,
+    "engagement_rate": 0.676,
+    "bounce_rate": 0.324,
+    "avg_engagement_s": 53
    }
   },
   {
@@ -428,12 +429,12 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 95,
+    "performance": 91,
     "accessibility": 99,
     "best_practices": 100,
-    "lcp_s": 1.7,
+    "lcp_s": 2.8,
     "cls": 0.012,
-    "tbt_ms": 194,
+    "tbt_ms": 224,
     "a11y_failures": [
      "Heading elements are not in a sequentially-descending order"
     ],
@@ -441,10 +442,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 17,
-    "engagement_rate": 0.7,
-    "bounce_rate": 0.3,
-    "avg_engagement_s": 31
+    "views": 15,
+    "engagement_rate": 0.765,
+    "bounce_rate": 0.235,
+    "avg_engagement_s": 28
    }
   },
   {
@@ -460,12 +461,12 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 67,
+    "performance": 65,
     "accessibility": 88,
     "best_practices": 96,
-    "lcp_s": 1.5,
-    "cls": 0.058,
-    "tbt_ms": 1593,
+    "lcp_s": 1.4,
+    "cls": 0.056,
+    "tbt_ms": 1726,
     "a11y_failures": [
      "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
      "`[role]`s are not contained by their required parent element",
@@ -478,31 +479,31 @@
     "tasks": {
      "hours": {
       "status": "missing",
-      "note": "Lists seasonal hours for Salt+Scoria restaurant, but general Library building hours are not stated."
+      "note": "Lists Salt+Scoria restaurant hours across four seasons, but never states or links Library opening hours."
      },
      "price": {
       "status": "missing",
-      "note": "States no admission ticket is required to dine, but ticket prices for the Library are omitted."
+      "note": "Notes no ticket is required to dine, but provides no Library admission prices."
      },
      "buy": {
       "status": "missing",
-      "note": "Provides no link or information on purchasing Library admission tickets."
+      "note": "No link or details on where to buy Library admission tickets."
      },
      "directions": {
       "status": "missing",
-      "note": "Mentions the Medora Stageline Trolley, but lacks driving directions, an address, and parking instructions."
+      "note": "Mentions the free Medora Stageline Trolley, but gives no driving directions, address, or parking details."
      },
      "visit_length": {
       "status": "missing",
-      "note": "Does not mention the recommended 3 1/2 hour visit length for the Library."
+      "note": "No recommended visit length for the Library or dining is mentioned."
      },
      "accessibility": {
       "status": "missing",
-      "note": "Contains no information regarding wheelchair, mobility, stroller, or sensory accessibility."
+      "note": "No information regarding stroller or wheelchair accessibility."
      },
      "food": {
       "status": "top",
-      "note": "Clearly details on-site restaurant Salt+Scoria, grab-and-go options, and comprehensive town dining options upfront."
+      "note": "Detailed overview of the on-site Salt+Scoria restaurant, grab-and-go food, and local Medora dining options."
      }
     },
     "facts": {
@@ -512,16 +513,16 @@
      "address": null,
      "parking": null
     },
-    "biggest_fix": "Add a prominent link to Library hours and admission tickets so visitors can easily pair dining with a 3 1/2 hour Library visit.",
+    "biggest_fix": "Add a prominent link to general visit planning so visitors can easily check Library hours, tickets, and directions alongside dining options.",
     "dropped_claims": [],
     "findability": 14,
     "checked_by": "gemini (gemini-3.8-flash)"
    },
    "ga4": {
-    "views": 477,
-    "engagement_rate": 0.762,
-    "bounce_rate": 0.238,
-    "avg_engagement_s": 77
+    "views": 469,
+    "engagement_rate": 0.743,
+    "bounce_rate": 0.257,
+    "avg_engagement_s": 68
    }
   },
   {
@@ -537,12 +538,12 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 80,
-    "accessibility": 86,
+    "performance": 70,
+    "accessibility": 87,
     "best_practices": 100,
-    "lcp_s": 3.5,
-    "cls": 0,
-    "tbt_ms": 406,
+    "lcp_s": 5.0,
+    "cls": 0.012,
+    "tbt_ms": 304,
     "a11y_failures": [
      "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
      "Background and foreground colors do not have a sufficient contrast ratio.",
@@ -553,10 +554,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 643,
-    "engagement_rate": 0.781,
-    "bounce_rate": 0.219,
-    "avg_engagement_s": 38
+    "views": 729,
+    "engagement_rate": 0.767,
+    "bounce_rate": 0.233,
+    "avg_engagement_s": 33
    }
   },
   {
@@ -572,21 +573,21 @@
     "label": "hard"
    },
    "pagespeed": {
-    "performance": 67,
+    "performance": 79,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 6.4,
-    "cls": 0,
-    "tbt_ms": 326,
+    "lcp_s": 4.4,
+    "cls": 0.012,
+    "tbt_ms": 202,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 42,
-    "engagement_rate": 0.627,
-    "bounce_rate": 0.373,
-    "avg_engagement_s": 37
+    "views": 48,
+    "engagement_rate": 0.559,
+    "bounce_rate": 0.441,
+    "avg_engagement_s": 29
    }
   },
   {
@@ -602,21 +603,21 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 96,
+    "performance": 92,
     "accessibility": 100,
     "best_practices": 100,
     "lcp_s": 1.5,
     "cls": 0.012,
-    "tbt_ms": 169,
+    "tbt_ms": 292,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 66,
-    "engagement_rate": 0.594,
-    "bounce_rate": 0.406,
-    "avg_engagement_s": 35
+    "views": 81,
+    "engagement_rate": 0.637,
+    "bounce_rate": 0.362,
+    "avg_engagement_s": 38
    }
   },
   {
@@ -632,12 +633,12 @@
     "label": "fairly hard"
    },
    "pagespeed": {
-    "performance": 94,
+    "performance": 84,
     "accessibility": 99,
     "best_practices": 73,
     "lcp_s": 1.8,
-    "cls": 0.016,
-    "tbt_ms": 145,
+    "cls": 0.012,
+    "tbt_ms": 466,
     "a11y_failures": [
      "Heading elements are not in a sequentially-descending order"
     ],
@@ -645,10 +646,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 307,
-    "engagement_rate": 0.514,
-    "bounce_rate": 0.486,
-    "avg_engagement_s": 41
+    "views": 249,
+    "engagement_rate": 0.493,
+    "bounce_rate": 0.507,
+    "avg_engagement_s": 43
    }
   },
   {
@@ -664,21 +665,21 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 87,
+    "performance": 91,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 3.3,
+    "lcp_s": 2.5,
     "cls": 0.012,
-    "tbt_ms": 236,
+    "tbt_ms": 254,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 276,
-    "engagement_rate": 0.731,
-    "bounce_rate": 0.269,
-    "avg_engagement_s": 111
+    "views": 283,
+    "engagement_rate": 0.707,
+    "bounce_rate": 0.293,
+    "avg_engagement_s": 110
    }
   },
   {
@@ -694,12 +695,12 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 79,
+    "performance": 76,
     "accessibility": 87,
     "best_practices": 100,
     "lcp_s": 1.5,
     "cls": 0.149,
-    "tbt_ms": 502,
+    "tbt_ms": 634,
     "a11y_failures": [
      "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
      "`[role]`s are not contained by their required parent element",
@@ -713,31 +714,31 @@
     "tasks": {
      "hours": {
       "status": "linked",
-      "note": "Linked in navigation and intro text to /visit/hours."
+      "note": "Not stated directly; links point to 'Hours' and 'hours & admission'."
      },
      "price": {
       "status": "linked",
-      "note": "Linked in intro and category list to /tickets and /visit/faq/tickets."
+      "note": "Prices are not listed, but 'Tickets' and 'Tickets & Entry' are linked."
      },
      "buy": {
       "status": "linked",
-      "note": "Linked directly in top navigation and intro copy to /tickets."
+      "note": "Clear links to 'Tickets' appear in navigation and body text."
      },
      "directions": {
       "status": "linked",
-      "note": "Linked to /visit/directions and /visit/faq/getting-here."
+      "note": "Directions and parking details are linked via 'Directions' and 'Getting Here & Parking'."
      },
      "visit_length": {
       "status": "linked",
-      "note": "Linked under During Your Visit topic card to /visit/faq/during-your-visit."
+      "note": "Mentions 'How long to plan' under 'During Your Visit', which links to a subpage."
      },
      "accessibility": {
       "status": "linked",
-      "note": "Linked under Accessibility topic card to /visit/faq/accessibility."
+      "note": "Details on wheelchairs and strollers are linked under 'Accessibility' and 'During Your Visit'."
      },
      "food": {
       "status": "linked",
-      "note": "Linked under Food & Drink topic card to /visit/faq/food-drink."
+      "note": "Lists 'Café, picnic areas, water' under the 'Food & Drink' category link."
      }
     },
     "facts": {
@@ -747,16 +748,16 @@
      "address": null,
      "parking": null
     },
-    "biggest_fix": "Add expandable answers for the most frequent questions directly on this page so mobile visitors do not have to tap through to subpages.",
+    "biggest_fix": "Add direct answers to the top three questions—hours, ticket prices, and the recommended 3 1/2 hour visit length—directly on this hub page so visitors do not have to click through multiple subpages.",
     "dropped_claims": [],
     "findability": 75,
     "checked_by": "gemini (gemini-3.8-flash)"
    },
    "ga4": {
-    "views": 992,
-    "engagement_rate": 0.871,
-    "bounce_rate": 0.129,
-    "avg_engagement_s": 29
+    "views": 1027,
+    "engagement_rate": 0.872,
+    "bounce_rate": 0.128,
+    "avg_engagement_s": 28
    }
   },
   {
@@ -772,21 +773,21 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 72,
+    "performance": 67,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 8.1,
+    "lcp_s": 11.1,
     "cls": 0.012,
-    "tbt_ms": 166,
+    "tbt_ms": 308,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 32,
-    "engagement_rate": 0.867,
-    "bounce_rate": 0.133,
-    "avg_engagement_s": 47
+    "views": 35,
+    "engagement_rate": 0.879,
+    "bounce_rate": 0.121,
+    "avg_engagement_s": 53
    }
   },
   {
@@ -802,21 +803,21 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 87,
+    "performance": 70,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 1.4,
-    "cls": 0,
-    "tbt_ms": 512,
+    "lcp_s": 10.1,
+    "cls": 0.012,
+    "tbt_ms": 165,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 255,
-    "engagement_rate": 0.823,
-    "bounce_rate": 0.177,
-    "avg_engagement_s": 84
+    "views": 242,
+    "engagement_rate": 0.858,
+    "bounce_rate": 0.142,
+    "avg_engagement_s": 78
    }
   },
   {
@@ -832,21 +833,21 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 82,
+    "performance": 65,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 1.4,
-    "cls": 0,
-    "tbt_ms": 709,
+    "lcp_s": 9.4,
+    "cls": 0.012,
+    "tbt_ms": 376,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 79,
-    "engagement_rate": 0.933,
-    "bounce_rate": 0.067,
-    "avg_engagement_s": 36
+    "views": 89,
+    "engagement_rate": 0.912,
+    "bounce_rate": 0.087,
+    "avg_engagement_s": 33
    }
   },
   {
@@ -862,21 +863,21 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 68,
+    "performance": 58,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 8.3,
+    "lcp_s": 8.4,
     "cls": 0.012,
-    "tbt_ms": 280,
+    "tbt_ms": 660,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 112,
-    "engagement_rate": 0.858,
-    "bounce_rate": 0.142,
-    "avg_engagement_s": 61
+    "views": 123,
+    "engagement_rate": 0.826,
+    "bounce_rate": 0.174,
+    "avg_engagement_s": 56
    }
   },
   {
@@ -892,21 +893,21 @@
     "label": "fairly hard"
    },
    "pagespeed": {
-    "performance": 70,
+    "performance": 63,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 8.1,
+    "lcp_s": 9.4,
     "cls": 0.012,
-    "tbt_ms": 241,
+    "tbt_ms": 430,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 58,
-    "engagement_rate": 0.912,
-    "bounce_rate": 0.088,
-    "avg_engagement_s": 44
+    "views": 53,
+    "engagement_rate": 0.889,
+    "bounce_rate": 0.111,
+    "avg_engagement_s": 47
    }
   },
   {
@@ -922,21 +923,21 @@
     "label": "fairly hard"
    },
    "pagespeed": {
-    "performance": 69,
+    "performance": 64,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 10.9,
+    "lcp_s": 8.2,
     "cls": 0.012,
-    "tbt_ms": 205,
+    "tbt_ms": 414,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 69,
-    "engagement_rate": 0.848,
-    "bounce_rate": 0.152,
-    "avg_engagement_s": 64
+    "views": 68,
+    "engagement_rate": 0.881,
+    "bounce_rate": 0.119,
+    "avg_engagement_s": 68
    }
   },
   {
@@ -952,12 +953,12 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 93,
+    "performance": 69,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 1.4,
-    "cls": 0,
-    "tbt_ms": 301,
+    "lcp_s": 10.2,
+    "cls": 0.012,
+    "tbt_ms": 198,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
@@ -966,31 +967,31 @@
     "tasks": {
      "hours": {
       "status": "missing",
-      "note": "Operating hours are not listed or linked on this ticketing page."
+      "note": "Operating hours are not mentioned or linked on this FAQ page."
      },
      "price": {
       "status": "linked",
-      "note": "Ticket prices are not shown directly, but the 'Buy tickets' link leads to the purchase page."
+      "note": "Ticket prices are not listed directly, but a link leads to the ticket purchasing page."
      },
      "buy": {
       "status": "top",
-      "note": "Clearly answered in the first question, covering online booking and walk-up options."
+      "note": "The first FAQ question explains how to buy online and links directly to tickets."
      },
      "directions": {
       "status": "not_relevant",
-      "note": "A visitor reading a specific tickets FAQ would not expect driving directions here."
+      "note": "Visitors on a ticketing FAQ page would look for directions on a general visit page."
      },
      "visit_length": {
       "status": "missing",
-      "note": "Explains arrival windows for timed entry, but never states how long to plan for a visit."
+      "note": "Recommended visit duration is not mentioned anywhere in the text."
      },
      "accessibility": {
       "status": "not_relevant",
-      "note": "Visitors would expect accessibility details on a dedicated accessibility or general visit page."
+      "note": "Visitors would look for accessibility details in an accessibility or general visit FAQ."
      },
      "food": {
       "status": "not_relevant",
-      "note": "Dining information belongs on a general planning page rather than a tickets FAQ."
+      "note": "Dining information belongs in amenities or general visitor FAQs, not ticketing FAQs."
      }
     },
     "facts": {
@@ -1000,16 +1001,16 @@
      "address": null,
      "parking": null
     },
-    "biggest_fix": "Add an FAQ question listing ticket prices and noting that visitors should plan to spend about 3 1/2 hours exploring the Library.",
+    "biggest_fix": "Add a clear breakdown of ticket prices and mention that a typical visit takes about 3 1/2 hours.",
     "dropped_claims": [],
     "findability": 44,
     "checked_by": "gemini (gemini-3.8-flash)"
    },
    "ga4": {
-    "views": 219,
-    "engagement_rate": 0.864,
-    "bounce_rate": 0.136,
-    "avg_engagement_s": 60
+    "views": 235,
+    "engagement_rate": 0.88,
+    "bounce_rate": 0.12,
+    "avg_engagement_s": 59
    }
   },
   {
@@ -1028,9 +1029,9 @@
     "performance": 91,
     "accessibility": 99,
     "best_practices": 100,
-    "lcp_s": 1.7,
-    "cls": 0.015,
-    "tbt_ms": 306,
+    "lcp_s": 2.0,
+    "cls": 0.012,
+    "tbt_ms": 190,
     "a11y_failures": [
      "Heading elements are not in a sequentially-descending order"
     ],
@@ -1038,10 +1039,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 145,
-    "engagement_rate": 0.514,
-    "bounce_rate": 0.486,
-    "avg_engagement_s": 35
+    "views": 81,
+    "engagement_rate": 0.59,
+    "bounce_rate": 0.41,
+    "avg_engagement_s": 42
    }
   },
   {
@@ -1057,20 +1058,20 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 67,
+    "performance": 64,
     "accessibility": 100,
     "best_practices": 100,
     "lcp_s": 1.5,
-    "cls": 0.102,
-    "tbt_ms": 1644,
+    "cls": 0.098,
+    "tbt_ms": 1793,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
     "views": 10,
-    "engagement_rate": 0.8,
-    "bounce_rate": 0.2,
+    "engagement_rate": 0.9,
+    "bounce_rate": 0.1,
     "avg_engagement_s": 83
    }
   },
@@ -1087,12 +1088,12 @@
     "label": "hard"
    },
    "pagespeed": {
-    "performance": 85,
+    "performance": 95,
     "accessibility": 87,
     "best_practices": 100,
     "lcp_s": 1.2,
     "cls": 0.012,
-    "tbt_ms": 561,
+    "tbt_ms": 188,
     "a11y_failures": [
      "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
      "Background and foreground colors do not have a sufficient contrast ratio.",
@@ -1106,50 +1107,50 @@
     "tasks": {
      "hours": {
       "status": "missing",
-      "note": "Operating hours and arrival time slots are not listed on the page."
+      "note": "Operating hours and arrival time windows are not listed on this page."
      },
      "price": {
-      "status": "missing",
-      "note": "Mentions a 10% discount for groups of 15+, but no base ticket prices are given."
+      "status": "buried",
+      "note": "Mentions a 10% discount for groups of 15+, but no base ticket prices are provided."
      },
      "buy": {
       "status": "top",
-      "note": "Clear links to request group reservations via form appear near the top and throughout."
+      "note": "Multiple links direct users to an online form to request group reservations and tickets."
      },
      "directions": {
       "status": "missing",
-      "note": "No address, driving directions, or bus/motorcoach parking details provided."
+      "note": "No driving directions, Medora address, or bus/motorcoach parking details are provided."
      },
      "visit_length": {
       "status": "top",
-      "note": "Clearly stated in the second paragraph: allow about three and a half hours."
+      "note": "Directly recommends allowing about three and a half hours to experience the museum."
      },
      "accessibility": {
       "status": "missing",
-      "note": "No information about wheelchair access, strollers, or physical accommodations for groups."
+      "note": "No details on wheelchair, stroller, or mobility accommodations for group visits."
      },
      "food": {
-      "status": "missing",
-      "note": "No mention of dining options, group catering, or box lunch policies."
+      "status": "not_relevant",
+      "note": "Dining details are not typically expected on a group booking policy page."
      }
     },
     "facts": {
      "hours": null,
-     "prices": "10% admission discount for groups of 15 or more paid guests",
+     "prices": "Groups of 15 or more paid guests qualify for a 10% admission discount",
      "visit_length": "about three and a half hours",
      "address": null,
      "parking": null
     },
-    "biggest_fix": "Add base ticket prices and motorcoach parking logistics so group organizers have the essential planning facts before submitting the request form.",
+    "biggest_fix": "Add base ticket prices and motorcoach parking or drop-off directions so group leaders can accurately budget and plan their arrival.",
     "dropped_claims": [],
-    "findability": 29,
+    "findability": 42,
     "checked_by": "gemini (gemini-3.8-flash)"
    },
    "ga4": {
-    "views": 51,
-    "engagement_rate": 0.655,
-    "bounce_rate": 0.345,
-    "avg_engagement_s": 39
+    "views": 52,
+    "engagement_rate": 0.717,
+    "bounce_rate": 0.283,
+    "avg_engagement_s": 42
    }
   },
   {
@@ -1165,12 +1166,12 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 74,
-    "accessibility": 93,
+    "performance": 89,
+    "accessibility": 94,
     "best_practices": 73,
     "lcp_s": 2.1,
-    "cls": 0,
-    "tbt_ms": 876,
+    "cls": 0.012,
+    "tbt_ms": 288,
     "a11y_failures": [
      "Background and foreground colors do not have a sufficient contrast ratio.",
      "`<frame>` or `<iframe>` elements do not have a title"
@@ -1180,9 +1181,9 @@
    },
    "ga4": {
     "views": 42,
-    "engagement_rate": 0.569,
-    "bounce_rate": 0.431,
-    "avg_engagement_s": 54
+    "engagement_rate": 0.574,
+    "bounce_rate": 0.426,
+    "avg_engagement_s": 117
    }
   },
   {
@@ -1198,12 +1199,12 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 67,
-    "accessibility": 80,
+    "performance": 63,
+    "accessibility": 81,
     "best_practices": 96,
     "lcp_s": 1.4,
     "cls": 0.057,
-    "tbt_ms": 3125,
+    "tbt_ms": 2641,
     "a11y_failures": [
      "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
      "`[role]`s are not contained by their required parent element",
@@ -1215,10 +1216,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 105,
-    "engagement_rate": 0.71,
-    "bounce_rate": 0.29,
-    "avg_engagement_s": 73
+    "views": 119,
+    "engagement_rate": 0.699,
+    "bounce_rate": 0.301,
+    "avg_engagement_s": 75
    }
   },
   {
@@ -1234,12 +1235,12 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 59,
+    "performance": 62,
     "accessibility": 86,
     "best_practices": 100,
-    "lcp_s": 8.7,
+    "lcp_s": 10.6,
     "cls": 0.187,
-    "tbt_ms": 311,
+    "tbt_ms": 167,
     "a11y_failures": [
      "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
      "`[role]`s are not contained by their required parent element",
@@ -1258,50 +1259,50 @@
     "tasks": {
      "hours": {
       "status": "top",
-      "note": "Seasonal museum, store, and dining hours appear right after the top navigation."
+      "note": "Seasonal hours for the museum, store, and restaurant are displayed prominently near the top."
      },
      "price": {
       "status": "linked",
-      "note": "General admission prices are not listed, but Tickets navigation links lead to them."
+      "note": "No general ticket prices listed; links to Tickets page are in header and footer."
      },
      "buy": {
       "status": "linked",
-      "note": "Prominent Tickets navigation links and a Reserve Tickets button link to the ticketing page."
+      "note": "Reserve Tickets button and navigation links direct visitors to the ticketing page."
      },
      "directions": {
       "status": "linked",
-      "note": "Directions navigation links at top and bottom lead to route and location info."
+      "note": "No route or parking information on the page; links to Directions page."
      },
      "visit_length": {
       "status": "buried",
-      "note": "Located near the bottom under Additional Details after extensive seasonal hours tables."
+      "note": "The three-and-a-half-hour recommendation sits far down under Additional Details."
      },
      "accessibility": {
       "status": "missing",
-      "note": "No details on wheelchair, stroller, or ADA accessibility, and no direct accessibility link."
+      "note": "No details or direct links regarding accessibility accommodations for wheelchairs or strollers."
      },
      "food": {
       "status": "top",
-      "note": "Salt + Scoria Restaurant hours and Café Lite offerings are listed in the seasonal tables."
+      "note": "Hours and service levels for Salt + Scoria Restaurant and Café Lite appear in each season."
      }
     },
     "facts": {
-     "hours": "March 2 - May 17: Museum Tuesday - Friday 9am - 4pm, Saturday - Sunday 9am - 6pm; May 18 - September 26: Daily 9am - 6pm; September 27 - December 6: Tuesday - Friday 9am - 4pm, Saturday - Sunday 9am - 6pm; December 1 - March 1: Wednesday - Sunday 9am - 4pm; December 25: Closed",
-     "prices": null,
+     "hours": "March 2 - May 17: Tuesday - Friday 9am - 4pm, Saturday - Sunday 9am - 6pm; May 18 - September 26: Daily 9am - 6pm; September 27 - December 6: Tuesday - Friday 9am - 4pm, Saturday - Sunday 9am - 6pm; December 1 - March 1: Wednesday - Sunday 9am - 4pm; December 25: Closed",
+     "prices": "April 22, 2027 - Free Admission Day",
      "visit_length": "Allow about three and a half hours to explore the exhibition.",
      "address": null,
      "parking": null
     },
-    "biggest_fix": "Place the 3 1/2 hour visit recommendation and 90-minute last entry cutoff above the seasonal tables so visitors can calculate their arrival time before reading the schedule.",
+    "biggest_fix": "Move key planning facts—especially the recommended 3 1/2 hour visit length and the 90-minute last entry cutoff—above the seasonal hours breakdown so mobile readers see them right away.",
     "dropped_claims": [],
     "findability": 68,
     "checked_by": "gemini (gemini-3.8-flash)"
    },
    "ga4": {
-    "views": 1082,
-    "engagement_rate": 0.743,
-    "bounce_rate": 0.257,
-    "avg_engagement_s": 49
+    "views": 1110,
+    "engagement_rate": 0.741,
+    "bounce_rate": 0.259,
+    "avg_engagement_s": 53
    }
   },
   {
@@ -1317,12 +1318,12 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 71,
+    "performance": 86,
     "accessibility": 99,
     "best_practices": 100,
-    "lcp_s": 3.5,
-    "cls": 0,
-    "tbt_ms": 691,
+    "lcp_s": 3.4,
+    "cls": 0.012,
+    "tbt_ms": 188,
     "a11y_failures": [
      "Heading elements are not in a sequentially-descending order"
     ],
@@ -1330,10 +1331,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 100,
-    "engagement_rate": 0.5,
-    "bounce_rate": 0.5,
-    "avg_engagement_s": 39
+    "views": 67,
+    "engagement_rate": 0.576,
+    "bounce_rate": 0.424,
+    "avg_engagement_s": 41
    }
   },
   {
@@ -1349,12 +1350,12 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 66,
+    "performance": 65,
     "accessibility": 99,
     "best_practices": 96,
     "lcp_s": 1.4,
-    "cls": 0.073,
-    "tbt_ms": 1952,
+    "cls": 0.062,
+    "tbt_ms": 1627,
     "a11y_failures": [
      "Heading elements are not in a sequentially-descending order"
     ],
@@ -1362,10 +1363,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 31,
-    "engagement_rate": 0.485,
-    "bounce_rate": 0.515,
-    "avg_engagement_s": 87
+    "views": 38,
+    "engagement_rate": 0.513,
+    "bounce_rate": 0.487,
+    "avg_engagement_s": 64
    }
   },
   {
@@ -1381,12 +1382,12 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 82,
-    "accessibility": 86,
+    "performance": 92,
+    "accessibility": 87,
     "best_practices": 100,
-    "lcp_s": 1.4,
-    "cls": 0.003,
-    "tbt_ms": 696,
+    "lcp_s": 1.5,
+    "cls": 0.016,
+    "tbt_ms": 288,
     "a11y_failures": [
      "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
      "Background and foreground colors do not have a sufficient contrast ratio.",
@@ -1397,10 +1398,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 191,
-    "engagement_rate": 0.756,
-    "bounce_rate": 0.244,
-    "avg_engagement_s": 54
+    "views": 221,
+    "engagement_rate": 0.785,
+    "bounce_rate": 0.215,
+    "avg_engagement_s": 57
    }
   },
   {
@@ -1416,12 +1417,12 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 54,
-    "accessibility": 96,
+    "performance": 33,
+    "accessibility": 97,
     "best_practices": 100,
-    "lcp_s": 1.7,
+    "lcp_s": 11.7,
     "cls": 0.198,
-    "tbt_ms": 1551,
+    "tbt_ms": 977,
     "a11y_failures": [
      "Links do not have a discernible name"
     ],
@@ -1442,20 +1443,20 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 59,
+    "performance": 62,
     "accessibility": 100,
     "best_practices": 96,
-    "lcp_s": 1.4,
+    "lcp_s": 1.7,
     "cls": 0.144,
-    "tbt_ms": 2051,
+    "tbt_ms": 1242,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 4007,
-    "engagement_rate": 0.237,
-    "bounce_rate": 0.763,
+    "views": 5362,
+    "engagement_rate": 0.243,
+    "bounce_rate": 0.757,
     "avg_engagement_s": 2
    }
   },
@@ -1472,20 +1473,20 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 61,
+    "performance": 63,
     "accessibility": 100,
     "best_practices": 96,
-    "lcp_s": 1.4,
+    "lcp_s": 1.7,
     "cls": 0.118,
-    "tbt_ms": 1878,
+    "tbt_ms": 1616,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 4782,
-    "engagement_rate": 0.344,
-    "bounce_rate": 0.656,
+    "views": 5846,
+    "engagement_rate": 0.336,
+    "bounce_rate": 0.664,
     "avg_engagement_s": 8
    }
   },
@@ -1502,21 +1503,21 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 61,
+    "performance": 59,
     "accessibility": 100,
     "best_practices": 96,
-    "lcp_s": 1.4,
+    "lcp_s": 1.7,
     "cls": 0.145,
-    "tbt_ms": 1506,
+    "tbt_ms": 1823,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 110,
-    "engagement_rate": 0.376,
-    "bounce_rate": 0.624,
-    "avg_engagement_s": 60
+    "views": 153,
+    "engagement_rate": 0.378,
+    "bounce_rate": 0.622,
+    "avg_engagement_s": 54
    }
   },
   {
@@ -1532,21 +1533,21 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 57,
+    "performance": 56,
     "accessibility": 100,
     "best_practices": 96,
-    "lcp_s": 1.7,
+    "lcp_s": 1.4,
     "cls": 0.131,
-    "tbt_ms": 2216,
+    "tbt_ms": 4784,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 35,
-    "engagement_rate": 0.588,
-    "bounce_rate": 0.412,
-    "avg_engagement_s": 29
+    "views": 19,
+    "engagement_rate": 0.526,
+    "bounce_rate": 0.474,
+    "avg_engagement_s": 67
    }
   },
   {
@@ -1562,21 +1563,21 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 63,
+    "performance": 59,
     "accessibility": 100,
     "best_practices": 96,
-    "lcp_s": 1.4,
+    "lcp_s": 1.7,
     "cls": 0.132,
-    "tbt_ms": 1383,
+    "tbt_ms": 1721,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 15,
-    "engagement_rate": 0.812,
-    "bounce_rate": 0.188,
-    "avg_engagement_s": 138
+    "views": 16,
+    "engagement_rate": 0.765,
+    "bounce_rate": 0.235,
+    "avg_engagement_s": 165
    }
   },
   {
@@ -1592,21 +1593,21 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 60,
+    "performance": 56,
     "accessibility": 100,
     "best_practices": 96,
-    "lcp_s": 1.7,
+    "lcp_s": 1.4,
     "cls": 0.144,
-    "tbt_ms": 1696,
+    "tbt_ms": 3160,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 19,
-    "engagement_rate": 0.55,
-    "bounce_rate": 0.45,
-    "avg_engagement_s": 123
+    "views": 22,
+    "engagement_rate": 0.762,
+    "bounce_rate": 0.238,
+    "avg_engagement_s": 188
    }
   },
   {
@@ -1622,20 +1623,20 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 60,
+    "performance": 57,
     "accessibility": 100,
     "best_practices": 96,
     "lcp_s": 1.7,
     "cls": 0.154,
-    "tbt_ms": 1707,
+    "tbt_ms": 3116,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 638,
-    "engagement_rate": 0.353,
-    "bounce_rate": 0.647,
+    "views": 899,
+    "engagement_rate": 0.311,
+    "bounce_rate": 0.689,
     "avg_engagement_s": 5
    }
   },
@@ -1652,21 +1653,21 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 63,
+    "performance": 59,
     "accessibility": 100,
     "best_practices": 96,
     "lcp_s": 1.7,
     "cls": 0.145,
-    "tbt_ms": 1264,
+    "tbt_ms": 1799,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 39,
-    "engagement_rate": 0.615,
-    "bounce_rate": 0.385,
-    "avg_engagement_s": 62
+    "views": 44,
+    "engagement_rate": 0.591,
+    "bounce_rate": 0.409,
+    "avg_engagement_s": 56
    }
   },
   {
@@ -1682,21 +1683,21 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 60,
+    "performance": 58,
     "accessibility": 100,
     "best_practices": 96,
     "lcp_s": 1.7,
     "cls": 0.145,
-    "tbt_ms": 1658,
+    "tbt_ms": 2350,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 61,
-    "engagement_rate": 0.65,
-    "bounce_rate": 0.35,
-    "avg_engagement_s": 4
+    "views": 186,
+    "engagement_rate": 0.412,
+    "bounce_rate": 0.588,
+    "avg_engagement_s": 7
    }
   },
   {
@@ -1712,21 +1713,21 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 59,
+    "performance": 58,
     "accessibility": 100,
     "best_practices": 96,
     "lcp_s": 1.4,
     "cls": 0.157,
-    "tbt_ms": 1788,
+    "tbt_ms": 2059,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 15,
+    "views": 16,
     "engagement_rate": 0.5,
     "bounce_rate": 0.5,
-    "avg_engagement_s": 19
+    "avg_engagement_s": 49
    }
   },
   {
@@ -1742,20 +1743,20 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 64,
+    "performance": 62,
     "accessibility": 100,
     "best_practices": 96,
-    "lcp_s": 1.4,
+    "lcp_s": 1.7,
     "cls": 0.131,
-    "tbt_ms": 1222,
+    "tbt_ms": 1627,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 11314,
-    "engagement_rate": 0.21,
-    "bounce_rate": 0.79,
+    "views": 15166,
+    "engagement_rate": 0.205,
+    "bounce_rate": 0.795,
     "avg_engagement_s": 3
    }
   },
@@ -1772,21 +1773,21 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 52,
+    "performance": 51,
     "accessibility": 100,
     "best_practices": 96,
-    "lcp_s": 1.4,
+    "lcp_s": 1.7,
     "cls": 0.244,
-    "tbt_ms": 2442,
+    "tbt_ms": 2026,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 380,
-    "engagement_rate": 0.49,
-    "bounce_rate": 0.51,
-    "avg_engagement_s": 22
+    "views": 249,
+    "engagement_rate": 0.51,
+    "bounce_rate": 0.49,
+    "avg_engagement_s": 31
    }
   },
   {
@@ -1802,20 +1803,20 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 60,
+    "performance": 62,
     "accessibility": 100,
     "best_practices": 96,
     "lcp_s": 1.7,
     "cls": 0.131,
-    "tbt_ms": 1658,
+    "tbt_ms": 1556,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 15079,
-    "engagement_rate": 0.229,
-    "bounce_rate": 0.771,
+    "views": 20163,
+    "engagement_rate": 0.236,
+    "bounce_rate": 0.764,
     "avg_engagement_s": 6
    }
   },
@@ -1832,21 +1833,21 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 63,
+    "performance": 62,
     "accessibility": 100,
     "best_practices": 96,
-    "lcp_s": 1.7,
+    "lcp_s": 1.2,
     "cls": 0.131,
-    "tbt_ms": 1456,
+    "tbt_ms": 1561,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 8,
-    "engagement_rate": 0.667,
-    "bounce_rate": 0.333,
-    "avg_engagement_s": 140
+    "views": 10,
+    "engagement_rate": 0.636,
+    "bounce_rate": 0.364,
+    "avg_engagement_s": 56
    }
   },
   {
@@ -1862,12 +1863,12 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 20,
+    "performance": 26,
     "accessibility": 97,
     "best_practices": 96,
-    "lcp_s": 46.7,
+    "lcp_s": 17.1,
     "cls": 0.198,
-    "tbt_ms": 2252,
+    "tbt_ms": 4326,
     "a11y_failures": [
      "Links do not have a discernible name"
     ],
@@ -1875,9 +1876,9 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 68,
-    "engagement_rate": 0.462,
-    "bounce_rate": 0.538,
+    "views": 246,
+    "engagement_rate": 0.3,
+    "bounce_rate": 0.7,
     "avg_engagement_s": 3
    }
   },
@@ -1894,21 +1895,21 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 48,
+    "performance": 57,
     "accessibility": 100,
     "best_practices": 96,
-    "lcp_s": 3.6,
-    "cls": 0.012,
-    "tbt_ms": 2290,
+    "lcp_s": 1.7,
+    "cls": 0.144,
+    "tbt_ms": 2488,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 11,
-    "engagement_rate": 0.636,
-    "bounce_rate": 0.364,
-    "avg_engagement_s": 43
+    "views": 13,
+    "engagement_rate": 0.692,
+    "bounce_rate": 0.308,
+    "avg_engagement_s": 78
    }
   },
   {
@@ -1924,20 +1925,20 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 66,
+    "performance": 57,
     "accessibility": 100,
     "best_practices": 96,
     "lcp_s": 1.7,
     "cls": 0.131,
-    "tbt_ms": 912,
+    "tbt_ms": 2962,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 105,
-    "engagement_rate": 0.33,
-    "bounce_rate": 0.67,
+    "views": 132,
+    "engagement_rate": 0.331,
+    "bounce_rate": 0.669,
     "avg_engagement_s": 4
    }
   },
@@ -1954,12 +1955,12 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 57,
+    "performance": 58,
     "accessibility": 97,
     "best_practices": 96,
-    "lcp_s": 1.7,
+    "lcp_s": 1.4,
     "cls": 0.144,
-    "tbt_ms": 2358,
+    "tbt_ms": 2176,
     "a11y_failures": [
      "`<frame>` or `<iframe>` elements do not have a title"
     ],
@@ -1967,10 +1968,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 9,
-    "engagement_rate": 0.6,
-    "bounce_rate": 0.4,
-    "avg_engagement_s": 146
+    "views": 14,
+    "engagement_rate": 0.714,
+    "bounce_rate": 0.286,
+    "avg_engagement_s": 103
    }
   },
   {
@@ -1986,21 +1987,21 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 36,
+    "performance": 30,
     "accessibility": 100,
     "best_practices": 96,
-    "lcp_s": 15.1,
+    "lcp_s": 18.3,
     "cls": 0.15,
-    "tbt_ms": 1352,
+    "tbt_ms": 3979,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 3379,
-    "engagement_rate": 0.273,
-    "bounce_rate": 0.727,
-    "avg_engagement_s": 2
+    "views": 4691,
+    "engagement_rate": 0.269,
+    "bounce_rate": 0.731,
+    "avg_engagement_s": 1
    }
   },
   {
@@ -2016,21 +2017,21 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 90,
+    "performance": 87,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 1.5,
+    "lcp_s": 1.4,
     "cls": 0.012,
-    "tbt_ms": 360,
+    "tbt_ms": 460,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 13,
-    "engagement_rate": 0.733,
-    "bounce_rate": 0.267,
-    "avg_engagement_s": 90
+    "views": 22,
+    "engagement_rate": 0.696,
+    "bounce_rate": 0.304,
+    "avg_engagement_s": 103
    }
   },
   {
@@ -2046,21 +2047,21 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 89,
+    "performance": 93,
     "accessibility": 100,
     "best_practices": 100,
     "lcp_s": 1.5,
-    "cls": 0.015,
-    "tbt_ms": 410,
+    "cls": 0.012,
+    "tbt_ms": 288,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 11,
-    "engagement_rate": 0.647,
-    "bounce_rate": 0.353,
-    "avg_engagement_s": 59
+    "views": 14,
+    "engagement_rate": 0.6,
+    "bounce_rate": 0.4,
+    "avg_engagement_s": 53
    }
   },
   {
@@ -2076,21 +2077,21 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 90,
+    "performance": 92,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 1.5,
-    "cls": 0.002,
-    "tbt_ms": 390,
+    "lcp_s": 1.6,
+    "cls": 0.012,
+    "tbt_ms": 282,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 13,
-    "engagement_rate": 0.2,
-    "bounce_rate": 0.8,
-    "avg_engagement_s": 137
+    "views": 25,
+    "engagement_rate": 0.19,
+    "bounce_rate": 0.81,
+    "avg_engagement_s": 220
    }
   },
   {
@@ -2106,21 +2107,21 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 76,
+    "performance": 91,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 1.6,
-    "cls": 0.0,
-    "tbt_ms": 1082,
+    "lcp_s": 1.5,
+    "cls": 0.013,
+    "tbt_ms": 345,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 4,
-    "engagement_rate": 0.6,
-    "bounce_rate": 0.4,
-    "avg_engagement_s": 10
+    "views": 6,
+    "engagement_rate": 0.625,
+    "bounce_rate": 0.375,
+    "avg_engagement_s": 50
    }
   },
   {
@@ -2136,21 +2137,21 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 85,
+    "performance": 87,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 3.5,
-    "cls": 0,
-    "tbt_ms": 170,
+    "lcp_s": 3.0,
+    "cls": 0.012,
+    "tbt_ms": 252,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 16,
-    "engagement_rate": 0.267,
-    "bounce_rate": 0.733,
-    "avg_engagement_s": 29
+    "views": 17,
+    "engagement_rate": 0.462,
+    "bounce_rate": 0.538,
+    "avg_engagement_s": 17
    }
   },
   {
@@ -2166,12 +2167,12 @@
     "label": "fairly hard"
    },
    "pagespeed": {
-    "performance": 44,
+    "performance": 59,
     "accessibility": 87,
     "best_practices": 96,
-    "lcp_s": 3.6,
-    "cls": 0.012,
-    "tbt_ms": 6942,
+    "lcp_s": 1.5,
+    "cls": 0.056,
+    "tbt_ms": 10838,
     "a11y_failures": [
      "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
      "`[role]`s are not contained by their required parent element",
@@ -2184,31 +2185,31 @@
     "tasks": {
      "hours": {
       "status": "missing",
-      "note": "Not stated or linked to help visitors align their lodging dates with Library operating hours."
+      "note": "No Library opening hours or direct hours links are provided on the page."
      },
      "price": {
-      "status": "not_relevant",
-      "note": "Ticket prices are not expected on a lodging directory page."
+      "status": "missing",
+      "note": "No admission ticket prices or general ticketing links are listed."
      },
      "buy": {
-      "status": "buried",
-      "note": "A link to book Library admission with lodging via the One Medora package is buried under hotel tips."
+      "status": "linked",
+      "note": "Linked through the One Medora vacation package link under hotel tips."
      },
      "directions": {
       "status": "buried",
-      "note": "Tucked under hotel tips: ride the free trolley and leave your car at the hotel."
+      "note": "The free Medora Stageline Trolley ride to the Library is noted mid-page under hotel tips."
      },
      "visit_length": {
       "status": "missing",
-      "note": "Not stated; visitors need to know a visit takes about 3 1/2 hours to plan their stay."
+      "note": "No mention of planning about 3 1/2 hours for a Library visit."
      },
      "accessibility": {
-      "status": "not_relevant",
-      "note": "Library accessibility information is not expected on a lodging guide."
+      "status": "missing",
+      "note": "No details or links regarding Library accessibility for strollers or wheelchairs."
      },
      "food": {
       "status": "buried",
-      "note": "Mentions Salt+Scoria at the Library near the bottom under 'Where to Eat'."
+      "note": "Salt+Scoria at the Library is mentioned near the bottom under Where to Eat."
      }
     },
     "facts": {
@@ -2216,18 +2217,18 @@
      "prices": null,
      "visit_length": null,
      "address": null,
-     "parking": "leave the car at your hotel and ride up to the Library"
+     "parking": null
     },
-    "biggest_fix": "State near the top that a visit to the Library takes about 3 1/2 hours so travelers can budget enough time and reserve the right number of nights.",
+    "biggest_fix": "Add quick jump links at the top of the page so mobile readers can skip straight to hotels, cabins, campgrounds, or Dickinson without endless scrolling.",
     "dropped_claims": [],
-    "findability": 30,
+    "findability": 25,
     "checked_by": "gemini (gemini-3.8-flash)"
    },
    "ga4": {
-    "views": 773,
-    "engagement_rate": 0.806,
-    "bounce_rate": 0.194,
-    "avg_engagement_s": 69
+    "views": 869,
+    "engagement_rate": 0.801,
+    "bounce_rate": 0.199,
+    "avg_engagement_s": 67
    }
   },
   {
@@ -2243,12 +2244,12 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 96,
+    "performance": 82,
     "accessibility": 99,
     "best_practices": 100,
-    "lcp_s": 1.5,
-    "cls": 0.013,
-    "tbt_ms": 65,
+    "lcp_s": 1.4,
+    "cls": 0.012,
+    "tbt_ms": 556,
     "a11y_failures": [
      "Heading elements are not in a sequentially-descending order"
     ],
@@ -2256,10 +2257,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 469,
-    "engagement_rate": 0.839,
-    "bounce_rate": 0.161,
-    "avg_engagement_s": 112
+    "views": 507,
+    "engagement_rate": 0.853,
+    "bounce_rate": 0.147,
+    "avg_engagement_s": 120
    }
   },
   {
@@ -2278,31 +2279,31 @@
     "tasks": {
      "hours": {
       "status": "linked",
-      "note": "Linked via 'Hours' in the navigation menu."
+      "note": "Opening hours are not listed in text; linked via Hours in navigation."
      },
      "price": {
       "status": "linked",
-      "note": "Linked via 'Tickets' in the navigation menu."
+      "note": "Admission prices are not shown; linked via Tickets in navigation."
      },
      "buy": {
       "status": "linked",
-      "note": "Linked via 'Tickets' in the navigation menu."
+      "note": "Linked directly via Tickets in the top and bottom navigation."
      },
      "directions": {
       "status": "linked",
-      "note": "Linked via 'Directions' in navigation, but parking is not addressed on the page."
+      "note": "Driving and parking details are omitted; linked via Directions in navigation."
      },
      "visit_length": {
       "status": "missing",
-      "note": "Mentions a one-mile boardwalk loop, but gives no overall visit duration."
+      "note": "Does not state the recommended 3 1/2 hours visit time."
      },
      "accessibility": {
       "status": "missing",
-      "note": "Mentions map layers for elevators, but does not clarify wheelchair or stroller access."
+      "note": "Mentions elevator layers on the map, but omits clear stroller and wheelchair access details."
      },
      "food": {
       "status": "missing",
-      "note": "No mention of dining, snacks, or coffee options."
+      "note": "No information about on-site dining, coffee, or food options."
      }
     },
     "facts": {
@@ -2312,16 +2313,16 @@
      "address": null,
      "parking": null
     },
-    "biggest_fix": "Add key wayfinding essentials directly to the page, including parking locations and clear accessibility information for wheelchairs and strollers.",
+    "biggest_fix": "Add clear accessibility guidance for wheelchairs and strollers, and note that exploring the campus and exhibits takes about 3 1/2 hours.",
     "dropped_claims": [],
     "findability": 43,
     "checked_by": "gemini (gemini-3.8-flash)"
    },
    "ga4": {
-    "views": 590,
-    "engagement_rate": 0.841,
-    "bounce_rate": 0.159,
-    "avg_engagement_s": 18
+    "views": 606,
+    "engagement_rate": 0.838,
+    "bounce_rate": 0.162,
+    "avg_engagement_s": 19
    }
   },
   {
@@ -2337,21 +2338,21 @@
     "label": "–"
    },
    "pagespeed": {
-    "performance": 40,
+    "performance": 63,
     "accessibility": 100,
     "best_practices": 96,
-    "lcp_s": 34.2,
-    "cls": 0.029,
-    "tbt_ms": 11038,
+    "lcp_s": 2.1,
+    "cls": 0.017,
+    "tbt_ms": 15053,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 24,
-    "engagement_rate": 0.731,
-    "bounce_rate": 0.269,
-    "avg_engagement_s": 13
+    "views": 18,
+    "engagement_rate": 0.737,
+    "bounce_rate": 0.263,
+    "avg_engagement_s": 11
    }
   },
   {
@@ -2370,18 +2371,18 @@
     "performance": 88,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 3.2,
-    "cls": 0.016,
-    "tbt_ms": 111,
+    "lcp_s": 3.1,
+    "cls": 0.023,
+    "tbt_ms": 200,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 448,
-    "engagement_rate": 0.497,
-    "bounce_rate": 0.503,
-    "avg_engagement_s": 23
+    "views": 503,
+    "engagement_rate": 0.448,
+    "bounce_rate": 0.552,
+    "avg_engagement_s": 21
    }
   },
   {
@@ -2397,21 +2398,21 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 94,
+    "performance": 78,
     "accessibility": 100,
     "best_practices": 100,
     "lcp_s": 1.5,
-    "cls": 0.013,
-    "tbt_ms": 245,
+    "cls": 0.012,
+    "tbt_ms": 883,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 78,
-    "engagement_rate": 0.87,
-    "bounce_rate": 0.13,
-    "avg_engagement_s": 68
+    "views": 87,
+    "engagement_rate": 0.818,
+    "bounce_rate": 0.182,
+    "avg_engagement_s": 82
    }
   },
   {
@@ -2427,21 +2428,21 @@
     "label": "fairly hard"
    },
    "pagespeed": {
-    "performance": 83,
+    "performance": 94,
     "accessibility": 100,
     "best_practices": 96,
     "lcp_s": 1.4,
-    "cls": 0.09,
-    "tbt_ms": 480,
+    "cls": 0.075,
+    "tbt_ms": 152,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 19,
-    "engagement_rate": 0.417,
-    "bounce_rate": 0.583,
-    "avg_engagement_s": 30
+    "views": 26,
+    "engagement_rate": 0.69,
+    "bounce_rate": 0.31,
+    "avg_engagement_s": 115
    }
   },
   {
@@ -2457,20 +2458,20 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 68,
+    "performance": 67,
     "accessibility": 100,
     "best_practices": 96,
-    "lcp_s": 2.2,
+    "lcp_s": 1.7,
     "cls": 0.045,
-    "tbt_ms": 1029,
+    "tbt_ms": 1219,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 37280,
-    "engagement_rate": 0.26,
-    "bounce_rate": 0.74,
+    "views": 51740,
+    "engagement_rate": 0.264,
+    "bounce_rate": 0.736,
     "avg_engagement_s": 2
    }
   },
@@ -2487,21 +2488,21 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 89,
+    "performance": 95,
     "accessibility": 100,
     "best_practices": 100,
     "lcp_s": 1.5,
-    "cls": 0.013,
-    "tbt_ms": 374,
+    "cls": 0.0,
+    "tbt_ms": 149,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 7,
-    "engagement_rate": 0.333,
-    "bounce_rate": 0.667,
-    "avg_engagement_s": 36
+    "views": 10,
+    "engagement_rate": 0.455,
+    "bounce_rate": 0.545,
+    "avg_engagement_s": 22
    }
   },
   {
@@ -2520,9 +2521,9 @@
     "performance": 59,
     "accessibility": 99,
     "best_practices": 96,
-    "lcp_s": 1.4,
+    "lcp_s": 1.5,
     "cls": 0.165,
-    "tbt_ms": 2025,
+    "tbt_ms": 2020,
     "a11y_failures": [
      "Heading elements are not in a sequentially-descending order"
     ],
@@ -2530,10 +2531,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 18,
-    "engagement_rate": 0.6,
-    "bounce_rate": 0.4,
-    "avg_engagement_s": 56
+    "views": 28,
+    "engagement_rate": 0.567,
+    "bounce_rate": 0.433,
+    "avg_engagement_s": 49
    }
   },
   {
@@ -2549,21 +2550,21 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 73,
+    "performance": 67,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 2.0,
+    "lcp_s": 2.2,
     "cls": 0.012,
-    "tbt_ms": 1038,
+    "tbt_ms": 2132,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 50,
-    "engagement_rate": 0.372,
-    "bounce_rate": 0.628,
-    "avg_engagement_s": 22
+    "views": 47,
+    "engagement_rate": 0.475,
+    "bounce_rate": 0.525,
+    "avg_engagement_s": 28
    }
   },
   {
@@ -2579,21 +2580,21 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 88,
+    "performance": 91,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 1.4,
+    "lcp_s": 1.5,
     "cls": 0.012,
-    "tbt_ms": 447,
+    "tbt_ms": 172,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 71,
-    "engagement_rate": 0.658,
-    "bounce_rate": 0.342,
-    "avg_engagement_s": 144
+    "views": 114,
+    "engagement_rate": 0.696,
+    "bounce_rate": 0.304,
+    "avg_engagement_s": 84
    }
   },
   {
@@ -2609,21 +2610,21 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 90,
+    "performance": 82,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 2.7,
+    "lcp_s": 2.8,
     "cls": 0.012,
-    "tbt_ms": 243,
+    "tbt_ms": 342,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 299,
-    "engagement_rate": 0.773,
-    "bounce_rate": 0.227,
-    "avg_engagement_s": 47
+    "views": 227,
+    "engagement_rate": 0.813,
+    "bounce_rate": 0.187,
+    "avg_engagement_s": 57
    }
   },
   {
@@ -2639,12 +2640,12 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 83,
+    "performance": 86,
     "accessibility": 82,
     "best_practices": 100,
     "lcp_s": 1.2,
-    "cls": 0.012,
-    "tbt_ms": 552,
+    "cls": 0.013,
+    "tbt_ms": 488,
     "a11y_failures": [
      "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
      "`[role]`s are not contained by their required parent element",
@@ -2656,10 +2657,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 176,
-    "engagement_rate": 0.816,
-    "bounce_rate": 0.184,
-    "avg_engagement_s": 40
+    "views": 175,
+    "engagement_rate": 0.815,
+    "bounce_rate": 0.185,
+    "avg_engagement_s": 37
    }
   },
   {
@@ -2675,12 +2676,12 @@
     "label": "–"
    },
    "pagespeed": {
-    "performance": 41,
-    "accessibility": 98,
+    "performance": 44,
+    "accessibility": 99,
     "best_practices": 100,
-    "lcp_s": 5.7,
-    "cls": 0.808,
-    "tbt_ms": 557,
+    "lcp_s": 8.4,
+    "cls": 0.835,
+    "tbt_ms": 232,
     "a11y_failures": [
      "Heading elements are not in a sequentially-descending order"
     ],
@@ -2688,10 +2689,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 286,
-    "engagement_rate": 0.78,
-    "bounce_rate": 0.22,
-    "avg_engagement_s": 81
+    "views": 308,
+    "engagement_rate": 0.771,
+    "bounce_rate": 0.229,
+    "avg_engagement_s": 79
    }
   },
   {
@@ -2707,21 +2708,21 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 57,
+    "performance": 53,
     "accessibility": 100,
     "best_practices": 96,
-    "lcp_s": 3.4,
-    "cls": 0.056,
-    "tbt_ms": 4608,
+    "lcp_s": 3.5,
+    "cls": 0.065,
+    "tbt_ms": 3606,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 12,
-    "engagement_rate": 0.538,
-    "bounce_rate": 0.462,
-    "avg_engagement_s": 182
+    "views": 11,
+    "engagement_rate": 0.5,
+    "bounce_rate": 0.5,
+    "avg_engagement_s": 206
    }
   },
   {
@@ -2737,12 +2738,12 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 95,
+    "performance": 85,
     "accessibility": 87,
     "best_practices": 100,
     "lcp_s": 1.5,
     "cls": 0.012,
-    "tbt_ms": 192,
+    "tbt_ms": 535,
     "a11y_failures": [
      "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
      "`[role]`s are not contained by their required parent element",
@@ -2752,10 +2753,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 365,
-    "engagement_rate": 0.629,
-    "bounce_rate": 0.371,
-    "avg_engagement_s": 12
+    "views": 456,
+    "engagement_rate": 0.653,
+    "bounce_rate": 0.347,
+    "avg_engagement_s": 10
    }
   },
   {
@@ -2771,12 +2772,12 @@
     "label": "plain"
    },
    "pagespeed": {
-    "performance": 68,
+    "performance": 67,
     "accessibility": 88,
     "best_practices": 96,
-    "lcp_s": 1.5,
-    "cls": 0.057,
-    "tbt_ms": 1512,
+    "lcp_s": 1.4,
+    "cls": 0.066,
+    "tbt_ms": 1652,
     "a11y_failures": [
      "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
      "`[role]`s are not contained by their required parent element",
@@ -2786,10 +2787,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 463,
-    "engagement_rate": 0.861,
-    "bounce_rate": 0.139,
-    "avg_engagement_s": 34
+    "views": 475,
+    "engagement_rate": 0.878,
+    "bounce_rate": 0.122,
+    "avg_engagement_s": 32
    }
   },
   {
@@ -2805,12 +2806,12 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 39,
-    "accessibility": 87,
+    "performance": 51,
+    "accessibility": 88,
     "best_practices": 96,
-    "lcp_s": 5.1,
+    "lcp_s": 3.4,
     "cls": 0.163,
-    "tbt_ms": 2859,
+    "tbt_ms": 1476,
     "a11y_failures": [
      "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
      "`[role]`s are not contained by their required parent element",
@@ -2820,10 +2821,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 307,
-    "engagement_rate": 0.634,
-    "bounce_rate": 0.366,
-    "avg_engagement_s": 22
+    "views": 321,
+    "engagement_rate": 0.608,
+    "bounce_rate": 0.392,
+    "avg_engagement_s": 19
    }
   },
   {
@@ -2839,12 +2840,12 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 70,
-    "accessibility": 91,
+    "performance": 84,
+    "accessibility": 92,
     "best_practices": 100,
-    "lcp_s": 3.9,
-    "cls": 0.0,
-    "tbt_ms": 724,
+    "lcp_s": 3.8,
+    "cls": 0.012,
+    "tbt_ms": 230,
     "a11y_failures": [
      "Elements use prohibited ARIA attributes",
      "ARIA `tooltip` elements do not have accessible names.",
@@ -2854,10 +2855,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 162,
-    "engagement_rate": 0.599,
-    "bounce_rate": 0.401,
-    "avg_engagement_s": 38
+    "views": 74,
+    "engagement_rate": 0.556,
+    "bounce_rate": 0.444,
+    "avg_engagement_s": 25
    }
   },
   {
@@ -2873,12 +2874,12 @@
     "label": "hard"
    },
    "pagespeed": {
-    "performance": 93,
+    "performance": 82,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 1.4,
+    "lcp_s": 1.5,
     "cls": 0.012,
-    "tbt_ms": 308,
+    "tbt_ms": 665,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
@@ -2904,12 +2905,12 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 94,
+    "performance": 90,
     "accessibility": 99,
     "best_practices": 100,
     "lcp_s": 1.4,
-    "cls": 0.0,
-    "tbt_ms": 262,
+    "cls": 0.012,
+    "tbt_ms": 312,
     "a11y_failures": [
      "Heading elements are not in a sequentially-descending order"
     ],
@@ -2917,10 +2918,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 15,
-    "engagement_rate": 0.529,
-    "bounce_rate": 0.471,
-    "avg_engagement_s": 57
+    "views": 13,
+    "engagement_rate": 0.4,
+    "bounce_rate": 0.6,
+    "avg_engagement_s": 27
    }
   },
   {
@@ -2936,12 +2937,12 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 81,
-    "accessibility": 98,
+    "performance": 85,
+    "accessibility": 99,
     "best_practices": 100,
-    "lcp_s": 1.5,
-    "cls": 0.14,
-    "tbt_ms": 508,
+    "lcp_s": 1.4,
+    "cls": 0.153,
+    "tbt_ms": 334,
     "a11y_failures": [
      "Heading elements are not in a sequentially-descending order"
     ],
@@ -2952,31 +2953,31 @@
     "tasks": {
      "hours": {
       "status": "missing",
-      "note": "No operating hours or daily opening times are listed or linked."
+      "note": "No opening or closing hours are listed or linked on the page."
      },
      "price": {
       "status": "missing",
-      "note": "Ticket prices and admission tiers are not stated or linked."
+      "note": "Ticket prices and admission tiers are completely absent from the text."
      },
      "buy": {
       "status": "top",
-      "note": "Prominently advises booking online in advance and directs visitors to select entry times below."
+      "note": "Explains how to choose entry times and book tickets online using the tools below."
      },
      "directions": {
       "status": "missing",
-      "note": "Mentions getting to Medora, but provides no directions, map, or parking details."
+      "note": "Mentions Medora generally, but provides no driving directions or parking details."
      },
      "visit_length": {
       "status": "missing",
-      "note": "Does not state how much time visitors should plan to spend."
+      "note": "Does not mention that a visit takes about 3 1/2 hours."
      },
      "accessibility": {
       "status": "missing",
-      "note": "Wheelchair, stroller, and accessibility details are entirely absent."
+      "note": "No information provided regarding wheelchair or stroller accessibility."
      },
      "food": {
-      "status": "not_relevant",
-      "note": "Visitors looking at ticket date availability do not typically expect dining information here."
+      "status": "missing",
+      "note": "No mention of on-site food or beverage options."
      }
     },
     "facts": {
@@ -2986,13 +2987,13 @@
      "address": null,
      "parking": null
     },
-    "biggest_fix": "Add essential planning details right above the calendar, including ticket prices, opening hours, and a note to budget about 3 1/2 hours for a visit.",
+    "biggest_fix": "Add key visit essentials directly to the text, including daily hours, ticket prices, and the recommended 3 1/2 hour visit length.",
     "dropped_claims": [],
-    "findability": 17,
+    "findability": 14,
     "checked_by": "gemini (gemini-3.8-flash)"
    },
    "ga4": {
-    "views": 771,
+    "views": 830,
     "engagement_rate": 0.845,
     "bounce_rate": 0.155,
     "avg_engagement_s": 65
@@ -3011,21 +3012,21 @@
     "label": "fairly hard"
    },
    "pagespeed": {
-    "performance": 84,
+    "performance": 93,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 1.4,
-    "cls": 0,
-    "tbt_ms": 596,
+    "lcp_s": 1.5,
+    "cls": 0.02,
+    "tbt_ms": 190,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 293,
-    "engagement_rate": 0.826,
-    "bounce_rate": 0.174,
-    "avg_engagement_s": 51
+    "views": 309,
+    "engagement_rate": 0.843,
+    "bounce_rate": 0.157,
+    "avg_engagement_s": 50
    }
   },
   {
@@ -3041,21 +3042,21 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 97,
+    "performance": 90,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 1.4,
-    "cls": 0.017,
-    "tbt_ms": 174,
+    "lcp_s": 1.5,
+    "cls": 0.005,
+    "tbt_ms": 372,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 23,
-    "engagement_rate": 0.72,
-    "bounce_rate": 0.28,
-    "avg_engagement_s": 47
+    "views": 28,
+    "engagement_rate": 0.679,
+    "bounce_rate": 0.321,
+    "avg_engagement_s": 59
    }
   },
   {
@@ -3071,21 +3072,21 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 83,
+    "performance": 82,
     "accessibility": 100,
     "best_practices": 100,
-    "lcp_s": 2.6,
+    "lcp_s": 2.3,
     "cls": 0.22,
-    "tbt_ms": 172,
+    "tbt_ms": 214,
     "a11y_failures": [],
     "field": null,
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 13,
+    "views": 16,
     "engagement_rate": 0.5,
     "bounce_rate": 0.5,
-    "avg_engagement_s": 35
+    "avg_engagement_s": 27
    }
   },
   {
@@ -3101,12 +3102,12 @@
     "label": "easy"
    },
    "pagespeed": {
-    "performance": 64,
+    "performance": 70,
     "accessibility": 88,
     "best_practices": 100,
-    "lcp_s": 9.8,
-    "cls": 0.013,
-    "tbt_ms": 285,
+    "lcp_s": 12.8,
+    "cls": 0.012,
+    "tbt_ms": 170,
     "a11y_failures": [
      "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
      "`[role]`s are not contained by their required parent element",
@@ -3116,10 +3117,10 @@
     "origin_field": "FAST"
    },
    "ga4": {
-    "views": 135,
-    "engagement_rate": 0.593,
-    "bounce_rate": 0.407,
-    "avg_engagement_s": 53
+    "views": 84,
+    "engagement_rate": 0.649,
+    "bounce_rate": 0.351,
+    "avg_engagement_s": 42
    }
   }
  ],

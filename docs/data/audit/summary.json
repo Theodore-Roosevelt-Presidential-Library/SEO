@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:41:21+00:00",
+ "updated": "2026-12-21T12:34:37+00:00",
  "site": "https://www.trlibrary.com",
  "sitemap_urls": 1203,
  "crawled": 1162,
@@ -52,7 +52,7 @@
    "code": "thin_content",
    "severity": "low",
    "label": "Under 150 words of body text",
-   "pages": 237
+   "pages": 227
   },
   {
    "code": "heading_skip",
@@ -70,7 +70,7 @@
    "code": "deep_page",
    "severity": "low",
    "label": "More than 4 clicks from the homepage",
-   "pages": 140
+   "pages": 142
   },
   {
    "code": "meta_duplicate",
@@ -79,16 +79,16 @@
    "pages": 133
   },
   {
+   "code": "slow",
+   "severity": "low",
+   "label": "Took over 3 seconds to respond",
+   "pages": 48
+  },
+  {
    "code": "meta_too_short",
    "severity": "low",
    "label": "Meta description under 70 characters",
    "pages": 18
-  },
-  {
-   "code": "slow",
-   "severity": "low",
-   "label": "Took over 3 seconds to respond",
-   "pages": 17
   },
   {
    "code": "h1_multiple",
@@ -102,44 +102,44 @@
  },
  "slowest": [
   {
-   "url": "https://www.trlibrary.com/video/view/TOhUuCqEduw",
-   "seconds": 4.14
+   "url": "https://www.trlibrary.com/teach-tr",
+   "seconds": 8.9
   },
   {
-   "url": "https://www.trlibrary.com/video/view/f6vMgSjDDw8",
-   "seconds": 3.95
+   "url": "https://www.trlibrary.com/staff-members",
+   "seconds": 7.76
   },
   {
-   "url": "https://www.trlibrary.com/video/view/Tb8My3-LeEU",
-   "seconds": 3.72
+   "url": "https://www.trlibrary.com/visit/scenic-drives",
+   "seconds": 7.64
   },
   {
-   "url": "https://www.trlibrary.com/video/view/zFqqJebpr7s",
-   "seconds": 3.69
+   "url": "https://www.trlibrary.com/tr/speeches",
+   "seconds": 7.51
   },
   {
-   "url": "https://www.trlibrary.com/video/view/m0apsoICMrQ",
-   "seconds": 3.58
+   "url": "https://www.trlibrary.com/tr/legacy",
+   "seconds": 7.51
   },
   {
-   "url": "https://www.trlibrary.com/video/view/YJ_qzszUZUA",
-   "seconds": 3.52
+   "url": "https://www.trlibrary.com/tr/for-educators",
+   "seconds": 7.44
   },
   {
-   "url": "https://www.trlibrary.com/video/view/HrXmxJGpljE",
-   "seconds": 3.45
+   "url": "https://www.trlibrary.com/visit/itineraries",
+   "seconds": 7.42
   },
   {
-   "url": "https://www.trlibrary.com/video/view/82savcaM9Q0",
-   "seconds": 3.41
+   "url": "https://www.trlibrary.com/visit/hiking",
+   "seconds": 5.6
   },
   {
-   "url": "https://www.trlibrary.com/video/view/T7obepkvuZk",
-   "seconds": 3.4
+   "url": "https://www.trlibrary.com/newsletter",
+   "seconds": 5.49
   },
   {
-   "url": "https://www.trlibrary.com/video/view/xJdJcRj3pgE",
-   "seconds": 3.4
+   "url": "https://www.trlibrary.com/visit/general-aviation",
+   "seconds": 5.38
   }
  ],
  "robots": {
@@ -160,19 +160,19 @@
  },
  "llms_txt": true,
  "structured_data_types": {
+  "EntryPoint": 1162,
   "OpeningHoursSpecification": 1162,
+  "SearchAction": 1162,
   "ImageObject": 1162,
   "PostalAddress": 1162,
-  "SearchAction": 1162,
   "WebSite": 1162,
-  "EntryPoint": 1162,
   "GeoCoordinates": 1162,
-  "BreadcrumbList": 1161,
   "ListItem": 1161,
+  "BreadcrumbList": 1161,
   "VideoObject": 418,
   "WatchAction": 418,
-  "InteractionCounter": 418,
   "SeekToAction": 418,
+  "InteractionCounter": 418,
   "Place": 326,
   "Person": 310,
   "CollegeOrUniversity": 256,

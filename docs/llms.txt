@@ -1,6 +1,6 @@
 # TRPL Search & AI Visibility
 
-> How www.trlibrary.com (Theodore Roosevelt Presidential Library, Medora, North Dakota) performs in Google Search and in AI assistants, with ranked opportunities and drafted fixes. Refreshed daily (Search Console) and weekly (site audit, rankings, AI answers, recommendations). Last built 2026-12-20T13:25:57+00:00.
+> How www.trlibrary.com (Theodore Roosevelt Presidential Library, Medora, North Dakota) performs in Google Search and in AI assistants, with ranked opportunities and drafted fixes. Refreshed daily (Search Console) and weekly (site audit, rankings, AI answers, recommendations). Last built 2026-12-21T13:02:21+00:00.
 
 The dashboard at https://seo.labs.trlibrary.com/ is rendered with JavaScript. AI tools should read the digest below instead.
 
@@ -24,9 +24,9 @@ Top of the queue now:
 - Same topic on two pages (merge or differentiate) (TRPL, 20)
 
 ## Snapshot
-- Google: 36,947 clicks, avg position 5.8 (28 days to 2026-12-17)
+- Google: 36,863 clicks, avg position 5.7 (28 days to 2026-12-18)
 - Site audit: health 95/100, AI readiness 69/100
-- AI assistants mentioning the Library: Gemini 26%
+- AI assistants mentioning the Library: Gemini 30%
 - Links: 8 broken internal addresses with 301 redirects proposed, 686 internal links worth adding, 42 pages with no links in
 - Recently changed: 0 pages held back from recommendations (see 'Recently changed' in the digest for before/after numbers)
 - Structured data: 774/911 content pages carry schema.org markup; 9 sitewide markup issues; trlibrary.com llms.txt: yes
