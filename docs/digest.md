@@ -1,5 +1,5 @@
 # trlibrary.com search & AI visibility digest
-Generated 2026-12-21T13:02:21+00:00 from https://seo.labs.trlibrary.com. Full data: see 'Raw data' at the end.
+Generated 2026-12-21T13:22:40+00:00 from https://seo.labs.trlibrary.com. Full data: see 'Raw data' at the end.
 
 ## How to use this
 This briefing is for doing the work, not only describing it. An assistant pointed here has four jobs, in this order:
@@ -288,17 +288,17 @@ House rules for any change:
 |---|---|---|---|
 | audit | ok | 2026-12-21T12:34:37+00:00 | Crawled 1162 pages, health 95/100 |
 | ranks | ok | 2026-12-21T12:42:47+00:00 | 45 keywords checked |
-| opportunities | ok | 2026-12-21T12:45:47+00:00 | 133 striking-distance queries, 59 low-CTR pages |
-| gsc | ok | 2026-12-21T12:31:24+00:00 | 25000 queries, 3506 pages (2026-11-21 to 2026-12-18); 270 changed pages tracked |
+| opportunities | ok | 2026-12-21T13:22:31+00:00 | 133 striking-distance queries, 59 low-CTR pages |
+| gsc | ok | 2026-12-21T13:22:31+00:00 | 25000 queries, 3506 pages (2026-11-21 to 2026-12-18); 270 changed pages tracked |
 | ai_visibility | error | 2026-12-21T12:45:47+00:00 | 23 answers from ChatGPT, Gemini, Perplexity; 46 failed: OpenAI 404: {   "error": {     "message": "The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations" |
 | tips | ok | 2026-12-21T13:02:21+00:00 | Gemini wrote tips for 8 pages |
-| digest | ok | 2026-12-20T13:25:57+00:00 | llms.txt, digest.md and digest.json rebuilt |
-| checkout | ok | 2026-12-21T12:59:45+00:00 | Checkout completion n/a; steps not tracked: view_item, add_to_cart, begin_checkout, add_payment_info |
+| digest | ok | 2026-12-21T13:02:21+00:00 | llms.txt, digest.md and digest.json rebuilt |
+| checkout | ok | 2026-12-21T13:22:40+00:00 | Checkout completion n/a; steps not tracked: view_item, add_to_cart, begin_checkout, add_payment_info |
 | curate | ok | 2026-12-21T12:34:37+00:00 | 25 discovered keywords and 8 discovered questions tracked; 0 changes today |
 | ux | ok | 2026-12-21T12:57:09+00:00 | 82 pages; PageSpeed on 81; AI task check by gemini (gemini-3.8-flash); GA4 on; Clarity off; 1 errors, e.g. PageSpeed /visit/maps: PageSpeed 500: {   "error": {     "code": 500,     "message": "Lighthouse returned error: PAGE_HUNG. Lighthouse was unable to reliably load the URL you requeste |
 | links | ok | 2026-12-21T12:58:29+00:00 | 1198 pages crawled; 8 broken internal links (redirects proposed); 686 suggested links; 42 orphan pages; 27 related pairs without links |
 | schema | ok | 2026-12-21T12:59:34+00:00 | 774/911 content pages have their own markup; 9 sitewide issues |
-| indexnow | skipped | 2026-12-20T13:25:57+00:00 | No IndexNow key yet: see the work queue task 'Turn on IndexNow'. |
+| indexnow | skipped | 2026-12-21T13:22:40+00:00 | No IndexNow key yet: see the work queue task 'Turn on IndexNow'. |
 
 ## Google Search (Search Console)
 2026-11-21 to 2026-12-18 vs the prior 28 days: **36,863 clicks** (prior 40,684), 3,222,744 impressions (prior 2,936,788), CTR 1.1% (prior 1.4%), average position 5.7 (prior 5.7). Branded clicks 7121, non-branded 10498, search term hidden by Google 19244.
@@ -919,10 +919,10 @@ Store frustration signals (last 3 days, Clarity): dead clicks 5.2% of sessions, 
 
 | Store page | Dead % | Rage % | Quick back % | Scroll % |
 |---|---|---|---|---|
-| visit/itineraries/north-on-29 | 0 | 0 | 0 | 8 |
+| visit/itineraries/north-on-29 | 0 | 0 | 0 | 19 |
 | visit/national-park | 100 | 0 | 0 | 21 |
 | visit/itineraries/chicago-badlands | 0 | 0 | 0 | 6 |
-| tickets | 0 | 0 | 0 | 7 |
+| tickets | 0 | 0 | 0 | 48 |
 | private-events/inquiry | 0 | 0 | 0 | 72.7 |
 | membership/detail | 0 | 0 | 0 | 94.1 |
 | visit/itineraries/presidential-libraries | 0 | 0 | 0 | 8 |
@@ -940,6 +940,7 @@ Store frustration signals (last 3 days, Clarity): dead clicks 5.2% of sessions, 
 | checkout/process | 0 | 0 | 50 | 74 |
 | about/press/press-releases/theodore-roosevelts-groundbreaking-firsts-and-feats-celebration | 0 | 0 | 0 | 49 |
 | video/view/qrwdZmqFO5A | 0 | 0 | 0 | 61 |
+| visit/itineraries/roosevelt-triangle | 0 | 0 | 0 | 55 |
 | tr/people | 0 | 0 | 100 | 15 |
 | orders/forms | 0 | 0 | 0 | 100 |
 | calendar/daily-activity/room-sixty-years-front-lines-history | 0 | 0 | 100 | 36 |
@@ -988,8 +989,8 @@ Store frustration signals (last 3 days, Clarity): dead clicks 5.2% of sessions, 
 | visit/one-medora | 0 | 0 | 100 | 99 |
 | visit/itineraries/sturgis-medora | 0 | 0 | 0 | 6 |
 | tr/early-life | 33.3 | 0 | 0 | 42 |
-| visit/faq/tickets | 50 | 0 | 50 | 91 |
 | podcast/good-citizen/laurie-leshin | 0 | 0 | 0 | 12 |
+| visit/faq/tickets | 50 | 0 | 50 | 91 |
 | tr/family/children | 0 | 0 | 0 | 71 |
 | tr/complex-legacy/imperialism | 100 | 0 | 0 | 20.5 |
 | video/view/-mcN1M3ZEps | 0 | 0 | 33.3 | 79.5 |
@@ -1013,9 +1014,9 @@ Store frustration signals (last 3 days, Clarity): dead clicks 5.2% of sessions, 
 | tr/presidency/conservation/john-muir | 0 | 0 | 0 | 81 |
 | membership | 0 | 0 | 0 | 10 |
 | staff-members/jenn-carroll | 0 | 0 | 0 | 54 |
-| video/view/Lz1yKz3qN7I | 0 | 0 | 0 | 53 |
-| video/view/bQzcRqWLR_8 | 0 | 0 | 100 | 38.5 |
 | about/trustees/vaughn-williams | 0 | 0 | 0 | 73 |
+| video/view/bQzcRqWLR_8 | 0 | 0 | 100 | 38.5 |
+| video/view/Lz1yKz3qN7I | 0 | 0 | 0 | 53 |
 | tr/rise-to-power/edith-roosevelt | 0 | 0 | 0 | 90 |
 | contact | 16.7 | 0 | 0 | 66.5 |
 | tr/presidency-timeline | 0 | 0 | 0 | 2 |
@@ -1026,11 +1027,10 @@ Store frustration signals (last 3 days, Clarity): dead clicks 5.2% of sessions, 
 | tr/quotes | 37.5 | 0 | 12.5 | 74 |
 | staff-members | 0 | 0 | 50 | 100 |
 | tr/quotes/citizenship | 25 | 0 | 0 | 50.2 |
-| tr/presidency/roosevelt-corollary | 10 | 0 | 0 | 45.6 |
-| tr/badlands/first-trip | 0 | 0 | 0 | 39 |
+| tr/presidency/roosevelt-corollary | 10 | 0 | 0 | 43.5 |
+| tr/badlands/first-trip | 0 | 0 | 0 | 32.5 |
 | visit/exhibits/artificial-intelligence | 0 | 0 | 100 | 100 |
 | tr/early-life/family-travels | 0 | 0 | 0 | 24 |
-| visit/itineraries/roosevelt-triangle | 0 | 0 | 0 | 55 |
 | tr/family/fdr-connection | 0 | 0 | 0 | 33.5 |
 | calendar/daily-activity/family-crafting-time | 0 | 0 | 0 | 93 |
 | visit/itineraries/13-day-denver-wyoming | 0 | 0 | 0 | 4 |
@@ -1062,6 +1062,7 @@ Store frustration signals (last 3 days, Clarity): dead clicks 5.2% of sessions, 
 | tr/strenuous-life | 0 | 0 | 0 | 48 |
 | tr/new-york-politics/assembly | 0 | 0 | 0 | 34 |
 | membership/neighbor | 0 | 0 | 0 | 60 |
+| tr/presidency/brownsville | 0 | 0 | 0 | 13 |
 | about/trustees/gretchen-stenehjem | 0 | 0 | 0 | 100 |
 | visit/faq/accessibility | 0 | 0 | 0 | 100 |
 

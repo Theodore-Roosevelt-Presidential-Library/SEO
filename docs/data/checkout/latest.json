@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:59:39+00:00",
+ "updated": "2026-12-21T13:22:34+00:00",
  "store": "access.trlibrary.com",
  "period": "last 28 days",
  "note": "Rates only; counts are never published. Users who triggered each step on the ticket store, from GA4.",
@@ -185,7 +185,7 @@
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 8.0,
+    "scroll_depth": 19.0,
     "excessive_scroll": 0.0
    },
    "visit/national-park": {
@@ -206,7 +206,7 @@
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 7.0,
+    "scroll_depth": 48.0,
     "excessive_scroll": 0.0
    },
    "private-events/inquiry": {
@@ -326,6 +326,13 @@
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
     "scroll_depth": 61.0,
+    "excessive_scroll": 0.0
+   },
+   "visit/itineraries/roosevelt-triangle": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 55.0,
     "excessive_scroll": 0.0
    },
    "tr/people": {
@@ -664,18 +671,18 @@
     "scroll_depth": 42.0,
     "excessive_scroll": 0.0
    },
-   "visit/faq/tickets": {
-    "dead_clicks": 50.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 50.0,
-    "scroll_depth": 91.0,
-    "excessive_scroll": 0.0
-   },
    "podcast/good-citizen/laurie-leshin": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
     "scroll_depth": 12.0,
+    "excessive_scroll": 0.0
+   },
+   "visit/faq/tickets": {
+    "dead_clicks": 50.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 50.0,
+    "scroll_depth": 91.0,
     "excessive_scroll": 0.0
    },
    "tr/family/children": {
@@ -839,11 +846,11 @@
     "scroll_depth": 54.0,
     "excessive_scroll": 0.0
    },
-   "video/view/Lz1yKz3qN7I": {
+   "about/trustees/vaughn-williams": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 53.0,
+    "scroll_depth": 73.0,
     "excessive_scroll": 0.0
    },
    "video/view/bQzcRqWLR_8": {
@@ -853,11 +860,11 @@
     "scroll_depth": 38.5,
     "excessive_scroll": 0.0
    },
-   "about/trustees/vaughn-williams": {
+   "video/view/Lz1yKz3qN7I": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 73.0,
+    "scroll_depth": 53.0,
     "excessive_scroll": 0.0
    },
    "tr/rise-to-power/edith-roosevelt": {
@@ -934,14 +941,14 @@
     "dead_clicks": 10.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 45.6,
+    "scroll_depth": 43.5,
     "excessive_scroll": 0.0
    },
    "tr/badlands/first-trip": {
     "dead_clicks": 0.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
-    "scroll_depth": 39.0,
+    "scroll_depth": 32.5,
     "excessive_scroll": 0.0
    },
    "visit/exhibits/artificial-intelligence": {
@@ -956,13 +963,6 @@
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
     "scroll_depth": 24.0,
-    "excessive_scroll": 0.0
-   },
-   "visit/itineraries/roosevelt-triangle": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 55.0,
     "excessive_scroll": 0.0
    },
    "tr/family/fdr-connection": {
@@ -1180,6 +1180,13 @@
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
     "scroll_depth": 60.0,
+    "excessive_scroll": 0.0
+   },
+   "tr/presidency/brownsville": {
+    "dead_clicks": 0.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 13.0,
     "excessive_scroll": 0.0
    },
    "about/trustees/gretchen-stenehjem": {
