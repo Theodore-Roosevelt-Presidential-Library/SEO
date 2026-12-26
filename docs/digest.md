@@ -1,5 +1,5 @@
 # trlibrary.com search & AI visibility digest
-Generated 2026-12-25T13:23:01+00:00 from https://seo.labs.trlibrary.com. Full data: see 'Raw data' at the end.
+Generated 2026-12-26T13:22:47+00:00 from https://seo.labs.trlibrary.com. Full data: see 'Raw data' at the end.
 
 ## How to use this
 This briefing is for doing the work, not only describing it. An assistant pointed here has four jobs, in this order:
@@ -30,19 +30,19 @@ House rules for any change:
 48 tasks (2 search, 23 audit, 6 internal links, 17 structured data, 0 AI visibility); 11 with FiveJars or blocked. Ranked by severity x the Google audience of the pages involved. Full lists, every page, and step-by-step Drupal recipes: https://seo.labs.trlibrary.com/data/work_queue.json
 
 ### This week's moves
-1. **Broken internal addresses: add 301 redirects** (`links:broken`): high priority; pages involved get 488 Google impressions (28 days). Start with: /orders/613/tickets; /orders/613/calendar; /events/613/detail/6a04cbc9b396e88c8b5609dd.
+1. **Broken internal addresses: add 301 redirects** (`links:broken`): high priority; pages involved get 497 Google impressions (28 days). Start with: /orders/613/tickets; /orders/613/calendar; /events/613/detail/6a04cbc9b396e88c8b5609dd.
 2. **The Theodore Roosevelt entity has 2 values to fix** (`schema:sitewide:tr_entity_values`): medium priority; affects the whole site. Start with: Every /tr page repeats this entity, so a wrong or missing value repeats on all of them. alternateName lacks “Teddy Roosevelt” · award holds several honors in one string; list each one separately.
-3. **Pages ranking well that people skip: rewrite title and description** (`search:low_ctr`): medium priority; pages involved get 1,698,280 Google impressions (28 days). Start with: /tr/presidency/brownsville; /tr/family/family-tree; /tr/presidency/roosevelt-corollary.
+3. **Pages ranking well that people skip: rewrite title and description** (`search:low_ctr`): medium priority; pages involved get 1,682,454 Google impressions (28 days). Start with: /tr/presidency/brownsville; /tr/family/family-tree; /tr/presidency/roosevelt-corollary.
 
 ### What else we checked (and why it can wait)
 - Restaurant and store hours are listed as the museum's hours (`schema:sitewide:mixed_hours`): FiveJars work; send as a ticket
 - Same topic on two pages (merge or differentiate) (`links:duplicate_topics`): needs a decision first (merge or archive)
-- Strengthen pages ranking just off the top for searches people make (`search:striking_distance`): same area as a move this week (search); next in line
 - Add internal links where pages already mention each other (`links:add`): same area as a move this week (internal links); next in line
+- Strengthen pages ranking just off the top for searches people make (`search:striking_distance`): same area as a move this week (search); next in line
 - Pages nothing links to (`links:orphans`): same area as a move this week (internal links); next in line
-- No H1 heading (`audit:h1_missing`): smaller reach (56,910 Google impressions vs 488 for this week's moves)
+- No H1 heading (`audit:h1_missing`): smaller reach (56,440 Google impressions vs 497 for this week's moves)
 - TR history section pages: add Article / CollectionPage markup (template, all pages at once) (`schema:tr_hubs`): FiveJars work; send as a ticket
-- Same title as another page (`audit:title_duplicate`): smaller reach (9,645 Google impressions vs 488 for this week's moves)
+- Same title as another page (`audit:title_duplicate`): smaller reach (6,958 Google impressions vs 497 for this week's moves)
 
 **How to work it**
 1. Pick tasks from the top of the queue (or a page job, to do everything on one page at once). Pages marked held changed recently and are being measured: leave their titles, descriptions and copy alone (adding markup or links to them is fine).
@@ -60,8 +60,8 @@ House rules for any change:
 | 3 | The Theodore Roosevelt entity has 2 values to fix | structured data | TRPL | 1 | to do | schema:sitewide:tr_entity_values |
 | 4 | Pages ranking well that people skip: rewrite title and description | search | TRPL | 20 | to do | search:low_ctr |
 | 5 | Same topic on two pages (merge or differentiate) | internal links | TRPL | 20 | needs approval | links:duplicate_topics |
-| 6 | Strengthen pages ranking just off the top for searches people make | search | TRPL | 30 | to do | search:striking_distance |
-| 7 | Add internal links where pages already mention each other | internal links | TRPL | 574 | to do | links:add |
+| 6 | Add internal links where pages already mention each other | internal links | TRPL | 574 | to do | links:add |
+| 7 | Strengthen pages ranking just off the top for searches people make | search | TRPL | 30 | to do | search:striking_distance |
 | 8 | Pages nothing links to | internal links | TRPL | 42 | to do | links:orphans |
 | 9 | No H1 heading | audit | TRPL | 29 | to do | audit:h1_missing |
 | 10 | TR history section pages: add Article / CollectionPage markup (template, all pages at once) | structured data | FiveJars | 1 | to do | schema:tr_hubs |
@@ -91,13 +91,13 @@ House rules for any change:
 - How: Configuration > Search and metadata > URL redirects > Add redirect: From = broken path, To = target, 301. If Drupal warns the path looks valid, submit again. Bulk: import redirects.csv. Also fix the link on the source page when the target is known.
 - Done when: The old address returns 301 to the target
   - `/orders/613/tickets`, 151 impr., -> https://access.trlibrary.com/orders/613/tickets (high)
-  - `/orders/613/calendar`, 138 impr., -> https://access.trlibrary.com/orders/613/calendar (high)
+  - `/orders/613/calendar`, 137 impr., -> https://access.trlibrary.com/orders/613/calendar (high)
   - `/events/613/detail/6a04cbc9b396e88c8b5609dd`, -> https://access.trlibrary.com/events/613/detail/6a04cbc9b396e88c8b5609dd (high)
-  - `/auth/613/members`, 59 impr., -> https://access.trlibrary.com/auth/613/members (high)
+  - `/auth/613/members`, 68 impr., -> https://access.trlibrary.com/auth/613/members (high)
   - `/about/trustees/edward-okeefe`, -> /podcast/good-citizen/edward-okeefe (high)
   - `/events/613/detail/6a4a8cb76c7bf23066004d67`, -> https://access.trlibrary.com/events/613/detail/6a4a8cb76c7bf23066004d67 (high)
   - `/place/land/badlands`, -> /quiz/badlands (medium)
-  - `/membership/613/join`, 140 impr., -> /membership (low)
+  - `/membership/613/join`, 141 impr., -> /membership (low)
 
 **3. The Theodore Roosevelt entity has 2 values to fix** (`schema:sitewide:tr_entity_values`, 1 items)
 - How: Edit the meta tags of the “Who was TR” hub page (Schema.org Person). The values are set once there and FiveJars' code prints them on every /tr page. Check names and dates against the Historical Accuracy Standard before saving.
@@ -106,14 +106,14 @@ House rules for any change:
 **4. Pages ranking well that people skip: rewrite title and description** (`search:low_ctr`, 20 items)
 - How: Edit the node (/node/NID/edit) > 'Customize meta tags'. Basic tags: Page title '<title> | [site:name]' (page part 60 characters or fewer) and Description (120-155 characters). Set Open Graph og:title/og:description and Twitter card title/description to match. Save with 'Save' (keeps the moderation state). If the save seems to do nothing, look for a validation error further down the form.
 - Done when: Click-through rate rises at the same position (change log before/after)
-  - `/tr/presidency/brownsville`, 379,958 impr.
-  - `/tr/family/family-tree`, 174,414 impr.
-  - `/tr/presidency/roosevelt-corollary`, 102,932 impr.
-  - `/tr/family/fdr-connection`, 78,986 impr.
-  - `/tr/tr-mount-rushmore`, 223,640 impr.
-  - `/tr/presidency/square-deal`, 89,233 impr.
-  - `/tr/presidency/bully-pulpit`, 63,945 impr.
-  - `/tr/presidency/trust-busting`, 59,889 impr.
+  - `/tr/presidency/brownsville`, 373,882 impr.
+  - `/tr/family/family-tree`, 172,095 impr.
+  - `/tr/presidency/roosevelt-corollary`, 102,455 impr.
+  - `/tr/family/fdr-connection`, 78,684 impr.
+  - `/tr/tr-mount-rushmore`, 221,144 impr.
+  - `/tr/presidency/square-deal`, 88,704 impr.
+  - `/tr/presidency/bully-pulpit`, 63,697 impr.
+  - `/tr/presidency/trust-busting`, 59,588 impr.
   - ...and 12 more in work_queue.json
 
 **5. Same topic on two pages (merge or differentiate)** (`links:duplicate_topics`, 20 items)
@@ -129,31 +129,31 @@ House rules for any change:
   - `/tr/new-york-politics/alice-lee`, 13,202 impr., alice lee: /tr/new-york-politics/alice-lee vs /tr/people/alice-lee
   - ...and 12 more in work_queue.json
 
-**6. Strengthen pages ranking just off the top for searches people make** (`search:striking_distance`, 30 items)
-- How: Open the page and make it the best answer to that exact search: use the search's words in the title or a heading, answer it plainly in the first paragraph, add the specifics people want (facts already on the site), and link to it from 2-3 related pages. Don't rewrite a page that already ranks in the top 3 for its main search.
-- Done when: Average position for the search improves over the next 4 weeks (change log before/after)
-  - `/tr/presidency/bully-pulpit`, 32,655 impr., "bully pulpit" #4.4, move up from #4 to about #3, upside ~3556 clicks/28d
-  - `/tr/post-presidency/river-of-doubt`, 53,189 impr., "roosevelt river" #8.1, move up from #8 to about #5, upside ~3191 clicks/28d
-  - `/tr/presidency/square-deal`, 29,934 impr., "square deal" #4.2, move up from #4 to about #3, upside ~3176 clicks/28d
-  - `/tr/people/quentin`, 29,346 impr., "quentin roosevelt" #9.7, move up from #10 to about #5, upside ~1755 clicks/28d
-  - `/tr/tr-mount-rushmore`, 11,794 impr., "mount rushmore presidents" #4.3, move up from #4 to about #3, upside ~1271 clicks/28d
-  - `/tr/tr-mount-rushmore`, 39,065 impr., "mount rushmore" #11.3, move up from #11 to about #8, upside ~1160 clicks/28d
-  - `/tr/speeches/man-in-the-arena`, 13,314 impr., "the man in the arena" #4.0, move up from #4 to about #3, upside ~1007 clicks/28d
-  - `/visit/itineraries/enchanted-highway`, 15,211 impr., "enchanted highway" #7.1, move up from #7 to about #5, upside ~911 clicks/28d
-  - ...and 22 more in work_queue.json
-
-**7. Add internal links where pages already mention each other** (`links:add`, 574 items)
+**6. Add internal links where pages already mention each other** (`links:add`, 574 items)
 - How: Open the source page's Layout. Edit the text block that contains the context sentence and turn the [[bracketed]] words into a link to the target path (relative, e.g. /tr/tr-shot). Don't write new sentences just to hold a link. Save the block, then Save layout.
 - Done when: The link appears on the source page; the target's links-in count rises next week
-  - `/tr/timeline`, 46,804 impr., [[Roosevelt family]] -> /tr/family; [[River of Doubt]] -> /tr/post-presidency/river-of-doubt; [[Quentin Roosevelt]] -> /tr/people/quentin
-  - `/visit/exhibits/main`, 5,260 impr., [[Roosevelt family]] -> /tr/family; [[River of Doubt]] -> /tr/post-presidency/river-of-doubt; [[Rough Riders]] -> /tr/rise-to-power/san-juan-hill
-  - `/tr`, 10,904 impr., [[Bully Pulpit]] -> /tr/presidency/bully-pulpit; [[Booker T. Washington]] -> /tr/people/booker-t-washington; [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill
-  - `/tr/presidency/white-house-family`, 2,072 impr., [[Quentin Roosevelt]] -> /tr/people/quentin; [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[Edith Roosevelt]] -> /tr/rise-to-power/edith-roosevelt
-  - `/tr/thanksgiving`, 1,166 impr., [[River of Doubt]] -> /tr/post-presidency/river-of-doubt; [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[Pine Knot]] -> /tr/homes-and-places/pine-knot
-  - `/podcast/good-citizen/edward-okeefe`, 419 impr., [[rough riders]] -> /tr/rise-to-power/san-juan-hill; [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[executive power]] -> /tr/presidency/executive-power
-  - `/tr/family/family-tree`, 174,414 impr., [[Quentin Roosevelt]] -> /tr/people/quentin; [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[Kermit Roosevelt]] -> /tr/people/kermit
-  - `/tr/birthday`, 3,344 impr., [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[Alice Hathaway Lee]] -> /tr/new-york-politics/alice-lee; [[Governor of New York]] -> /tr/rise-to-power/governor
+  - `/tr/timeline`, 46,272 impr., [[Roosevelt family]] -> /tr/family; [[River of Doubt]] -> /tr/post-presidency/river-of-doubt; [[Quentin Roosevelt]] -> /tr/people/quentin
+  - `/visit/exhibits/main`, 5,185 impr., [[Roosevelt family]] -> /tr/family; [[River of Doubt]] -> /tr/post-presidency/river-of-doubt; [[Rough Riders]] -> /tr/rise-to-power/san-juan-hill
+  - `/tr`, 10,518 impr., [[Bully Pulpit]] -> /tr/presidency/bully-pulpit; [[Booker T. Washington]] -> /tr/people/booker-t-washington; [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill
+  - `/tr/presidency/white-house-family`, 2,095 impr., [[Quentin Roosevelt]] -> /tr/people/quentin; [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[Edith Roosevelt]] -> /tr/rise-to-power/edith-roosevelt
+  - `/tr/thanksgiving`, 944 impr., [[River of Doubt]] -> /tr/post-presidency/river-of-doubt; [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[Pine Knot]] -> /tr/homes-and-places/pine-knot
+  - `/podcast/good-citizen/edward-okeefe`, 412 impr., [[rough riders]] -> /tr/rise-to-power/san-juan-hill; [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[executive power]] -> /tr/presidency/executive-power
+  - `/tr/family/family-tree`, 172,095 impr., [[Quentin Roosevelt]] -> /tr/people/quentin; [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[Kermit Roosevelt]] -> /tr/people/kermit
+  - `/tr/birthday`, 3,343 impr., [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[Alice Hathaway Lee]] -> /tr/new-york-politics/alice-lee; [[Governor of New York]] -> /tr/rise-to-power/governor
   - ...and 260 more in work_queue.json
+
+**7. Strengthen pages ranking just off the top for searches people make** (`search:striking_distance`, 30 items)
+- How: Open the page and make it the best answer to that exact search: use the search's words in the title or a heading, answer it plainly in the first paragraph, add the specifics people want (facts already on the site), and link to it from 2-3 related pages. Don't rewrite a page that already ranks in the top 3 for its main search.
+- Done when: Average position for the search improves over the next 4 weeks (change log before/after)
+  - `/tr/presidency/bully-pulpit`, 32,424 impr., "bully pulpit" #4.4, move up from #4 to about #3, upside ~3531 clicks/28d
+  - `/tr/presidency/square-deal`, 29,650 impr., "square deal" #4.2, move up from #4 to about #3, upside ~3143 clicks/28d
+  - `/tr/people/quentin`, 28,435 impr., "quentin roosevelt" #9.7, move up from #10 to about #5, upside ~1700 clicks/28d
+  - `/tr/tr-mount-rushmore`, 11,945 impr., "mount rushmore presidents" #4.3, move up from #4 to about #3, upside ~1289 clicks/28d
+  - `/tr/tr-mount-rushmore`, 36,846 impr., "mount rushmore" #11.2, move up from #11 to about #8, upside ~1098 clicks/28d
+  - `/tr/speeches/man-in-the-arena`, 13,301 impr., "the man in the arena" #4.0, move up from #4 to about #3, upside ~987 clicks/28d
+  - `/visit/itineraries/enchanted-highway`, 15,692 impr., "enchanted highway" #7.2, move up from #7 to about #5, upside ~940 clicks/28d
+  - `/tr/people/jacob-riis`, 16,512 impr., "jacob riis" #8.0, move up from #8 to about #5, upside ~880 clicks/28d
+  - ...and 22 more in work_queue.json
 
 **8. Pages nothing links to** (`links:orphans`, 42 items)
 - How: Add 2-3 links to this page from the pages listed under 'link from' (each has the sentence and words to link).
@@ -171,40 +171,40 @@ House rules for any change:
 **9. No H1 heading** (`audit:h1_missing`, 29 pages)
 - How: Open the page's Layout (/node/NID/layout). Make sure the top section shows the page title block (Content fields > Title), which renders as the H1; or change the first heading in the top text block to Heading 1. Save layout.
 - Done when: Exactly one H1
-  - `/tr/presidency/executive-actions/action`, 37,992 impr., no H1
-  - `/tr/presidency/executive-actions/story`, 15,401 impr., no H1
-  - `/research/family-tree`, 1,948 impr., no H1
-  - `/grand-opening/photos/july4`, 327 impr., no H1
-  - `/visit/maps/campus`, 310 impr., no H1
-  - `/grand-opening/photos/july3`, 138 impr., no H1
-  - `/research/network`, 135 impr., no H1
+  - `/tr/presidency/executive-actions/action`, 37,365 impr., no H1
+  - `/tr/presidency/executive-actions/story`, 15,512 impr., no H1
+  - `/research/family-tree`, 1,961 impr., no H1
+  - `/grand-opening/photos/july4`, 335 impr., no H1
+  - `/visit/maps/campus`, 311 impr., no H1
+  - `/research/network`, 162 impr., no H1
+  - `/grand-opening/photos/july3`, 135 impr., no H1
   - `/private-events/spaces`, 123 impr., no H1
   - ...and 21 more in work_queue.json
 
 **11. Same title as another page** (`audit:title_duplicate`, 32 pages)
 - How: Edit the node (/node/NID/edit) > 'Customize meta tags'. Basic tags: Page title '<title> | [site:name]' (page part 60 characters or fewer) and Description (120-155 characters). Set Open Graph og:title/og:description and Twitter card title/description to match. Save with 'Save' (keeps the moderation state). If the save seems to do nothing, look for a validation error further down the form.
 - Done when: No other page has the same title
-  - `/visit/exhibits/kennerly`, 7,952 impr., title "In the Room: David Hume Kennerly Photo Exhibition" (49 chars), same as /calendar/special-event/gallery-david-hume-kennerly, /calendar/special-event/artist-talk-room-david-hume-kennerly, /calendar/special-event/artist-panel-kennerly-balkowitsch-and-ziemendorf
-  - `/project/native-plant-project`, 477 impr., title "Native Plant Project" (20 chars), same as /video/view/1SqdaUrbU7U
-  - `/events/teddycon`, 379 impr., title "Theodore Roosevelt Convention (#TeddyCon)" (41 chars), same as /event/24
-  - `/visit/accessibility`, 183 impr., title "Accessibility" (13 chars), same as /visit/faq/accessibility
+  - `/visit/exhibits/kennerly`, 5,270 impr., title "In the Room: David Hume Kennerly Photo Exhibition" (49 chars), same as /calendar/special-event/gallery-david-hume-kennerly, /calendar/special-event/artist-talk-room-david-hume-kennerly, /calendar/special-event/artist-panel-kennerly-balkowitsch-and-ziemendorf
+  - `/project/native-plant-project`, 473 impr., title "Native Plant Project" (20 chars), same as /video/view/1SqdaUrbU7U
+  - `/events/teddycon`, 369 impr., title "Theodore Roosevelt Convention (#TeddyCon)" (41 chars), same as /event/24
+  - `/visit/accessibility`, 185 impr., title "Accessibility" (13 chars), same as /visit/faq/accessibility
   - `/alexander-hamilton-speaks`, 149 impr., title "Alexander Hamilton Speaks" (25 chars), same as /hamilton-speaks-the-study
   - `/node/246`, 103 impr., title "Book Talk: Candice Millard's The River of Doubt" (47 chars), same as /video/view/dRIXs_adw7U
-  - `/press/clips`, 85 impr., title "In the News" (11 chars), same as /video/in-the-news
-  - `/gwti-250`, 75 impr., title "From Precedent to Power: Teaching Executive Authority Through George Washington and Theodore Roosevelt" (102 chars), same as /calendar/special-event/precedent-power-teaching-executive-authority-through-george-washington-and
+  - `/press/clips`, 89 impr., title "In the News" (11 chars), same as /video/in-the-news
+  - `/visit/faq/accessibility`, 75 impr., title "Accessibility" (13 chars), same as /visit/accessibility
   - ...and 24 more in work_queue.json
 
 **14. Missing Open Graph tags** (`audit:og_missing`, 10 pages)
 - How: Edit the node (/node/NID/edit) > 'Customize meta tags'. Basic tags: Page title '<title> | [site:name]' (page part 60 characters or fewer) and Description (120-155 characters). Set Open Graph og:title/og:description and Twitter card title/description to match. Save with 'Save' (keeps the moderation state). If the save seems to do nothing, look for a validation error further down the form.
 - Done when: og:title and og:description are present
-  - `/visit/teddy-trail`, 869 impr.
-  - `/rsvp/midwinter`, 50 impr.
-  - `/quiz/who-was-tr`, 43 impr.
-  - `/project/how-the-library-works`, 30 impr.
+  - `/visit/teddy-trail`, 859 impr.
+  - `/rsvp/midwinter`, 49 impr.
+  - `/quiz/who-was-tr`, 42 impr.
+  - `/project/how-the-library-works`, 31 impr.
   - `/birthdaycard`, 14 impr.
-  - `/quiz/badlands-wildlife-family`, 8 impr.
-  - `/quiz/native-plant-project`, 8 impr.
+  - `/quiz/native-plant-project`, 9 impr.
   - `/quiz/the-boardwalk`, 7 impr.
+  - `/quiz/badlands-wildlife-family`, 7 impr.
   - ...and 2 more in work_queue.json
 
 **15. The live llms.txt has drifted from the site: 25 pages to add** (`schema:sitewide:llms_drift`, 1 items)
@@ -227,25 +227,25 @@ House rules for any change:
 **20. Related pages that don't link to each other** (`links:related`, 27 items)
 - How: These two pages cover the same subject without linking to each other. Add one natural link each way, in the paragraph where the shared subject comes up.
 - Done when: Each page links to the other
-  - `/tr/family/family-tree`, 253,400 impr., <-> /tr/family/fdr-connection
-  - `/tr/family/children`, 185,419 impr., <-> /tr/family/family-tree
-  - `/tr/presidency-timeline`, 89,771 impr., <-> /tr/timeline
-  - `/tr/complex-legacy/imperialism`, 56,427 impr., <-> /tr/rise-to-power/spanish-american-war
-  - `/tr/complex-legacy/imperialism`, 55,186 impr., <-> /tr/presidency/foreign-policy
-  - `/tr/post-presidency/bull-moose`, 30,549 impr., <-> /tr/speeches/new-nationalism
-  - `/tr/post-presidency/bull-moose/platform`, 28,361 impr., <-> /tr/speeches/confession-of-faith
-  - `/tr/post-presidency/bull-moose/platform`, 27,910 impr., <-> /tr/speeches/new-nationalism
+  - `/tr/family/family-tree`, 250,779 impr., <-> /tr/family/fdr-connection
+  - `/tr/family/children`, 183,105 impr., <-> /tr/family/family-tree
+  - `/tr/presidency-timeline`, 88,851 impr., <-> /tr/timeline
+  - `/tr/complex-legacy/imperialism`, 56,266 impr., <-> /tr/rise-to-power/spanish-american-war
+  - `/tr/complex-legacy/imperialism`, 55,025 impr., <-> /tr/presidency/foreign-policy
+  - `/tr/post-presidency/bull-moose`, 30,004 impr., <-> /tr/speeches/new-nationalism
+  - `/tr/post-presidency/bull-moose/platform`, 28,244 impr., <-> /tr/speeches/confession-of-faith
+  - `/tr/post-presidency/bull-moose/platform`, 27,809 impr., <-> /tr/speeches/new-nationalism
   - ...and 19 more in work_queue.json
 
 **21. Sitemap lists a /node/ URL instead of a readable path** (`audit:unaliased_url`, 35 pages)
 - How: Edit the node > URL alias: give it a readable path that fits its section; save. The /node/NID address keeps working and the sitemap will list the readable one. (The lasting fix is FiveJars keeping unaliased /node/ URLs out of the XML sitemap.)
 - Done when: The sitemap lists a readable path instead of /node/NID
   - `/node/246`, 103 impr.
-  - `/node/350`, 35 impr.
-  - `/node/25`, 19 impr.
-  - `/node/249`, 14 impr.
+  - `/node/350`, 36 impr.
+  - `/node/25`, 18 impr.
+  - `/node/249`, 17 impr.
+  - `/node/29`, 15 impr.
   - `/node/33`, 14 impr.
-  - `/node/29`, 13 impr.
   - `/node/245`, 11 impr.
   - `/node/23`, 7 impr.
   - ...and 27 more in work_queue.json
@@ -253,21 +253,21 @@ House rules for any change:
 ### Page jobs: everything to fix on one page, busiest pages first
 | Page | Impr. | Fixes | Links to add | Markup |  |
 |---|---|---|---|---|---|
-| /tr/tr-mount-rushmore | 223640 | – | [[executive power]] -> /tr/presidency/executive-power | – |  |
-| /tr/family/family-tree | 174414 | – | [[Quentin Roosevelt]] -> /tr/people/quentin; [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[Kermit Roosevelt]] -> /tr/people/kermit | – |  |
-| /tr/family | 92188 | – | [[World War I]] -> /tr/people/ethel/world-war-i | – |  |
-| /tr/family/fdr-connection | 78986 | – | [[Assistant Secretary of the Navy]] -> /tr/rise-to-power/assistant-navy-secretary | – |  |
-| /tr/presidency/bully-pulpit | 63945 | – | [[Doris Kearns Goodwin]] -> /about/trustees/doris-kearns-goodwin | – |  |
-| /tr/timeline | 46804 | heading_skip | [[Roosevelt family]] -> /tr/family; [[River of Doubt]] -> /tr/post-presidency/river-of-doubt; [[Quentin Roosevelt]] -> /tr/people/quentin | – |  |
-| / | 45983 | title_too_long, heading_skip | – | – |  |
-| /tr/presidency-timeline | 42967 | heading_skip | [[Nobel Peace Prize]] -> /tr/presidency/nobel-peace-prize | – |  |
-| /tr/tr-importance | 40774 | – | [[Rough Riders]] -> /tr/rise-to-power/san-juan-hill; [[Leonard Wood]] -> /tr/people/leonard-wood; [[national forests]] -> /tr/presidency/conservation/national-forests | – |  |
-| /tr/presidency/executive-actions/action | 37992 | h1_missing, thin_content | – | – |  |
-| /bullet-speech | 34961 | deep_page, h1_multiple | – | – |  |
-| /tr/pre-presidency-political-accomplishments | 31393 | – | [[Naval War of 1812]] -> /tr/new-york-politics/naval-war-of-1812 | – |  |
-| /tr/people/quentin | 30675 | – | [[Rough Riders]] -> /tr/rise-to-power/san-juan-hill; [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[World War I]] -> /tr/people/ethel/world-war-i | – |  |
-| /tr/complex-legacy/imperialism | 27896 | title_too_long | [[Rough Riders]] -> /tr/rise-to-power/san-juan-hill | – |  |
-| /tr/presidency/foreign-policy | 27290 | – | [[executive power]] -> /tr/presidency/executive-power | – |  |
+| /tr/tr-mount-rushmore | 221144 | – | [[executive power]] -> /tr/presidency/executive-power | – |  |
+| /tr/family/family-tree | 172095 | – | [[Quentin Roosevelt]] -> /tr/people/quentin; [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[Kermit Roosevelt]] -> /tr/people/kermit | – |  |
+| /tr/family | 90364 | – | [[World War I]] -> /tr/people/ethel/world-war-i | – |  |
+| /tr/family/fdr-connection | 78684 | – | [[Assistant Secretary of the Navy]] -> /tr/rise-to-power/assistant-navy-secretary | – |  |
+| /tr/presidency/bully-pulpit | 63697 | – | [[Doris Kearns Goodwin]] -> /about/trustees/doris-kearns-goodwin | – |  |
+| /tr/timeline | 46272 | heading_skip | [[Roosevelt family]] -> /tr/family; [[River of Doubt]] -> /tr/post-presidency/river-of-doubt; [[Quentin Roosevelt]] -> /tr/people/quentin | – |  |
+| / | 46110 | title_too_long, heading_skip | – | – |  |
+| /tr/presidency-timeline | 42579 | heading_skip | [[Nobel Peace Prize]] -> /tr/presidency/nobel-peace-prize | – |  |
+| /tr/tr-importance | 40420 | – | [[Rough Riders]] -> /tr/rise-to-power/san-juan-hill; [[Leonard Wood]] -> /tr/people/leonard-wood; [[national forests]] -> /tr/presidency/conservation/national-forests | – |  |
+| /tr/presidency/executive-actions/action | 37365 | h1_missing, thin_content | – | – |  |
+| /bullet-speech | 34793 | deep_page, h1_multiple | – | – |  |
+| /tr/pre-presidency-political-accomplishments | 31097 | – | [[Naval War of 1812]] -> /tr/new-york-politics/naval-war-of-1812 | – |  |
+| /tr/people/quentin | 29747 | – | [[Rough Riders]] -> /tr/rise-to-power/san-juan-hill; [[Sagamore Hill]] -> /tr/rise-to-power/sagamore-hill; [[World War I]] -> /tr/people/ethel/world-war-i | – |  |
+| /tr/complex-legacy/imperialism | 27744 | title_too_long | [[Rough Riders]] -> /tr/rise-to-power/san-juan-hill | – |  |
+| /tr/presidency/foreign-policy | 27281 | – | [[executive power]] -> /tr/presidency/executive-power | – |  |
 
 ### Waiting on FiveJars or blocked (already ticketed; check whether they've landed, don't re-ask)
 - Sitewide markup doesn't link to the Library's Wikipedia entry (`schema:sitewide:sameas`): blocked, the per-page sameAs field is capped at 255 characters; FiveJars asked to raise it. Wikidata is in place; Wikipedia and Bluesky go back in once it's raised
@@ -288,78 +288,78 @@ House rules for any change:
 |---|---|---|---|
 | audit | ok | 2026-12-21T12:34:37+00:00 | Crawled 1162 pages, health 95/100 |
 | ranks | ok | 2026-12-21T12:42:47+00:00 | 45 keywords checked |
-| opportunities | ok | 2026-12-25T13:22:53+00:00 | 133 striking-distance queries, 59 low-CTR pages |
-| gsc | ok | 2026-12-25T13:22:52+00:00 | 25000 queries, 3617 pages (2026-11-25 to 2026-12-22); 270 changed pages tracked |
+| opportunities | ok | 2026-12-26T13:22:40+00:00 | 132 striking-distance queries, 59 low-CTR pages |
+| gsc | ok | 2026-12-26T13:22:39+00:00 | 25000 queries, 3665 pages (2026-11-26 to 2026-12-23); 270 changed pages tracked |
 | ai_visibility | error | 2026-12-21T12:45:47+00:00 | 23 answers from ChatGPT, Gemini, Perplexity; 46 failed: OpenAI 404: {   "error": {     "message": "The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations" |
 | tips | ok | 2026-12-21T13:02:21+00:00 | Gemini wrote tips for 8 pages |
-| digest | ok | 2026-12-24T13:23:31+00:00 | llms.txt, digest.md and digest.json rebuilt |
-| checkout | ok | 2026-12-25T13:23:01+00:00 | Checkout completion n/a; steps not tracked: view_item, add_to_cart, begin_checkout, add_payment_info |
+| digest | ok | 2026-12-25T13:23:02+00:00 | llms.txt, digest.md and digest.json rebuilt |
+| checkout | ok | 2026-12-26T13:22:47+00:00 | Checkout completion n/a; steps not tracked: view_item, add_to_cart, begin_checkout, add_payment_info |
 | curate | ok | 2026-12-21T12:34:37+00:00 | 25 discovered keywords and 8 discovered questions tracked; 0 changes today |
 | ux | ok | 2026-12-21T12:57:09+00:00 | 82 pages; PageSpeed on 81; AI task check by gemini (gemini-3.8-flash); GA4 on; Clarity off; 1 errors, e.g. PageSpeed /visit/maps: PageSpeed 500: {   "error": {     "code": 500,     "message": "Lighthouse returned error: PAGE_HUNG. Lighthouse was unable to reliably load the URL you requeste |
 | links | ok | 2026-12-21T12:58:29+00:00 | 1198 pages crawled; 8 broken internal links (redirects proposed); 686 suggested links; 42 orphan pages; 27 related pairs without links |
 | schema | ok | 2026-12-21T12:59:34+00:00 | 774/911 content pages have their own markup; 9 sitewide issues |
-| indexnow | skipped | 2026-12-25T13:23:01+00:00 | No IndexNow key yet: see the work queue task 'Turn on IndexNow'. |
+| indexnow | skipped | 2026-12-26T13:22:47+00:00 | No IndexNow key yet: see the work queue task 'Turn on IndexNow'. |
 
 ## Google Search (Search Console)
-2026-11-25 to 2026-12-22 vs the prior 28 days: **36,146 clicks** (prior 38,277), 3,153,495 impressions (prior 2,894,451), CTR 1.1% (prior 1.3%), average position 5.8 (prior 5.7). Branded clicks 7046, non-branded 10415, search term hidden by Google 18685.
+2026-11-26 to 2026-12-23 vs the prior 28 days: **36,137 clicks** (prior 37,432), 3,125,015 impressions (prior 2,863,477), CTR 1.2% (prior 1.3%), average position 5.8 (prior 5.8). Branded clicks 7058, non-branded 10465, search term hidden by Google 18614.
 
 ### Top non-branded searches (people who didn't search our name)
 | Search | Clicks | Impr. | Pos. |
 |---|---|---|---|
-| brownsville affair | 5 | 377257 | 2 |
-| roosevelt family | 9 | 164761 | 3.4 |
-| roosevelt river | 1 | 53894 | 8.1 |
-| mount rushmore | 10 | 39145 | 11.3 |
-| quentin roosevelt | 7 | 36011 | 9.9 |
-| bully pulpit | 36 | 32655 | 4.4 |
-| square deal | 118 | 29961 | 4.2 |
-| sagamore hill | 1 | 27564 | 8.4 |
-| theodore roosevelt | 83 | 26256 | 6.3 |
-| roosevelt corollary | 48 | 23150 | 3.7 |
-| susannah cahalan | 1 | 19647 | 11.4 |
-| jacob riis | 110 | 16638 | 8 |
-| mt rushmore | 5 | 16220 | 12.6 |
-| enchanted highway | 1 | 15211 | 7.1 |
-| chris murphy | 8 | 15074 | 12.2 |
-| kermit roosevelt | 30 | 13686 | 5 |
-| karl rove | 9 | 13613 | 6.4 |
-| the man in the arena | 459 | 13398 | 4 |
-| mount rushmore presidents | 27 | 11817 | 4.4 |
-| bill kristol | 5 | 11446 | 12.2 |
-| man in the arena | 378 | 11441 | 4.3 |
-| meg whitman | 4 | 11347 | 10.8 |
-| rough riders | 9 | 8924 | 9 |
-| archibald roosevelt | 4 | 8745 | 7.8 |
-| teddy roosevelt | 49 | 8240 | 8.9 |
+| brownsville affair | 5 | 371213 | 2 |
+| roosevelt family | 7 | 162338 | 3.4 |
+| roosevelt river | 0 | 54383 | 8.1 |
+| mount rushmore | 9 | 36925 | 11.2 |
+| quentin roosevelt | 7 | 35251 | 9.9 |
+| bully pulpit | 36 | 32424 | 4.4 |
+| square deal | 118 | 29676 | 4.2 |
+| sagamore hill | 1 | 26735 | 8.4 |
+| theodore roosevelt | 83 | 25999 | 6.2 |
+| roosevelt corollary | 48 | 22997 | 3.7 |
+| susannah cahalan | 1 | 19049 | 11.4 |
+| jacob riis | 111 | 16532 | 8 |
+| enchanted highway | 1 | 15692 | 7.2 |
+| mt rushmore | 5 | 15046 | 12.7 |
+| chris murphy | 8 | 14376 | 12.2 |
+| karl rove | 9 | 13694 | 6.6 |
+| kermit roosevelt | 31 | 13591 | 5 |
+| the man in the arena | 478 | 13385 | 4 |
+| mount rushmore presidents | 26 | 11969 | 4.4 |
+| meg whitman | 4 | 11497 | 10.8 |
+| man in the arena | 406 | 11385 | 4.1 |
+| bill kristol | 5 | 10502 | 12.2 |
+| rough riders | 9 | 8967 | 9 |
+| archibald roosevelt | 4 | 8679 | 7.9 |
+| teddy roosevelt | 52 | 8395 | 8.8 |
 
 ### Top pages
 | Page | Clicks | Prior | Impr. | Pos. |
 |---|---|---|---|---|
-| / | 4388 | 5198 | 43375 | 5.1 |
-| /tickets?utm_source=gbp&utm_medium=organic | 3602 | 2727 | 28388 | 3.9 |
-| /tr/speeches/man-in-the-arena | 3005 | 1652 | 66094 | 4.3 |
-| /tr/family/fdr-connection | 1354 | 1841 | 78986 | 3.4 |
-| /tickets | 1265 | 1400 | 33934 | 3.5 |
-| /tr/presidency/square-deal | 1183 | 1455 | 89233 | 3.9 |
-| /tr/presidency/trust-busting | 915 | 1124 | 59889 | 3.7 |
-| /tr/quotes | 785 | 494 | 19453 | 4 |
-| /tr/presidency/ten-facts | 647 | 534 | 13075 | 4.5 |
-| /visit | 556 | 741 | 35882 | 3.9 |
-| /bullet-speech | 529 | 600 | 34961 | 4 |
-| /tr/tr-importance | 528 | 398 | 40774 | 5.1 |
-| /tr/tr-mount-rushmore | 522 | 431 | 223640 | 7.2 |
-| /tr/people/jacob-riis | 417 | 582 | 50702 | 6.1 |
-| /tr/presidency/food-and-drug | 405 | 519 | 35933 | 4.8 |
-| /tr/family/family-tree | 401 | 390 | 174414 | 4.1 |
-| /tr/presidency/panama-canal | 362 | 460 | 56196 | 5.1 |
-| /tr/complex-legacy/imperialism | 288 | 331 | 27895 | 6 |
-| /tr/presidency/conservation/national-parks | 267 | 195 | 14950 | 5.5 |
-| /tr/presidency/roosevelt-corollary | 259 | 391 | 102932 | 4.3 |
-| /visit/hours | 256 | 267 | 20148 | 2.5 |
-| /tr/presidency-timeline | 254 | 331 | 42967 | 5 |
-| /tr/rise-to-power/san-juan-hill | 253 | 341 | 24569 | 4.6 |
-| /tr/pre-presidency-political-accomplishments | 232 | 331 | 31393 | 6.7 |
-| /tr/post-presidency/bull-moose/platform | 227 | 242 | 26607 | 4.7 |
+| / | 4373 | 4993 | 43474 | 5.1 |
+| /tickets?utm_source=gbp&utm_medium=organic | 3599 | 2860 | 28427 | 3.9 |
+| /tr/speeches/man-in-the-arena | 3130 | 1647 | 66689 | 4.3 |
+| /tr/family/fdr-connection | 1348 | 1828 | 78684 | 3.4 |
+| /tickets | 1276 | 1375 | 34017 | 3.5 |
+| /tr/presidency/square-deal | 1184 | 1447 | 88704 | 3.9 |
+| /tr/presidency/trust-busting | 907 | 1088 | 59588 | 3.7 |
+| /tr/quotes | 796 | 475 | 19524 | 3.9 |
+| /tr/presidency/ten-facts | 649 | 522 | 13064 | 4.4 |
+| /visit | 557 | 712 | 36006 | 3.9 |
+| /bullet-speech | 530 | 593 | 34793 | 4 |
+| /tr/tr-importance | 524 | 390 | 40420 | 5.2 |
+| /tr/tr-mount-rushmore | 519 | 438 | 221144 | 7.1 |
+| /tr/people/jacob-riis | 415 | 563 | 50356 | 6.2 |
+| /tr/family/family-tree | 414 | 391 | 172095 | 4.1 |
+| /tr/presidency/food-and-drug | 399 | 497 | 35734 | 4.8 |
+| /tr/presidency/panama-canal | 359 | 451 | 56036 | 5.1 |
+| /tr/complex-legacy/imperialism | 284 | 324 | 27743 | 6 |
+| /tr/presidency/conservation/national-parks | 266 | 188 | 14790 | 5.5 |
+| /tr/presidency/roosevelt-corollary | 262 | 372 | 102455 | 4.3 |
+| /visit/hours | 261 | 261 | 20158 | 2.6 |
+| /tr/presidency-timeline | 248 | 325 | 42579 | 5 |
+| /tr/rise-to-power/san-juan-hill | 248 | 334 | 24487 | 4.7 |
+| /tr/pre-presidency-political-accomplishments | 233 | 312 | 31097 | 6.7 |
+| /about/trustees/theodore-roosevelt-v | 233 | 235 | 3623 | 4.2 |
 
 ## Opportunities (ranked)
 _Upside is sized against a realistic next step (a few places up, not #1), minus the clicks the page already gets, using a rough industry click-through curve; overlapping searches for one page aren't added twice. Use it to rank opportunities, never as a forecast, and say how the gain would happen: a new ranking, a higher position, or more clicks at the same position._
@@ -367,97 +367,97 @@ _Upside is sized against a realistic next step (a few places up, not #1), minus 
 ### Striking distance: ranking 4-20 with demand; strengthen the page for the exact search
 | Search | Page | Pos. | Impr. | How | Upside |
 |---|---|---|---|---|---|
-| bully pulpit | /tr/presidency/bully-pulpit | 4.4 | 32655 | move up from #4 to about #3 | 3556 |
-| roosevelt river | /tr/post-presidency/river-of-doubt | 8.1 | 53189 | move up from #8 to about #5 | 3191 |
-| square deal | /tr/presidency/square-deal | 4.2 | 29934 | move up from #4 to about #3 | 3176 |
-| quentin roosevelt | /tr/people/quentin | 9.7 | 29346 | move up from #10 to about #5 | 1755 |
-| mount rushmore presidents | /tr/tr-mount-rushmore | 4.3 | 11794 | move up from #4 to about #3 | 1271 |
-| mount rushmore | /tr/tr-mount-rushmore | 11.3 | 39065 | move up from #11 to about #8 | 1160 |
-| the man in the arena | /tr/speeches/man-in-the-arena | 4 | 13314 | move up from #4 to about #3 | 1007 |
-| enchanted highway | /visit/itineraries/enchanted-highway | 7.1 | 15211 | move up from #7 to about #5 | 911 |
-| jacob riis | /tr/people/jacob-riis | 8 | 16618 | move up from #8 to about #5 | 887 |
-| man in the arena | /tr/speeches/man-in-the-arena | 4.3 | 11289 | move up from #4 to about #3 | 867 |
-| who is on mount rushmore | /tr/tr-mount-rushmore | 5.5 | 6835 | move up from #6 to about #3 | 738 |
-| alice roosevelt | /tr/people/alice-longworth | 6.3 | 6753 | move up from #6 to about #3 | 729 |
-| sagamore hill | /tr/homes-and-places/sagamore-hill | 8.7 | 11612 | move up from #9 to about #5 | 696 |
-| bamie roosevelt | /tr/people/bamie | 5.8 | 5146 | move up from #6 to about #3 | 562 |
-| roosevelt reservation | /tr/presidency/executive-actions/action?id=proc-758 | 5.7 | 4957 | move up from #6 to about #3 | 539 |
+| bully pulpit | /tr/presidency/bully-pulpit | 4.4 | 32424 | move up from #4 to about #3 | 3531 |
+| square deal | /tr/presidency/square-deal | 4.2 | 29650 | move up from #4 to about #3 | 3143 |
+| quentin roosevelt | /tr/people/quentin | 9.7 | 28435 | move up from #10 to about #5 | 1700 |
+| mount rushmore presidents | /tr/tr-mount-rushmore | 4.3 | 11945 | move up from #4 to about #3 | 1289 |
+| mount rushmore | /tr/tr-mount-rushmore | 11.2 | 36846 | move up from #11 to about #8 | 1098 |
+| the man in the arena | /tr/speeches/man-in-the-arena | 4 | 13301 | move up from #4 to about #3 | 987 |
+| enchanted highway | /visit/itineraries/enchanted-highway | 7.2 | 15692 | move up from #7 to about #5 | 940 |
+| jacob riis | /tr/people/jacob-riis | 8 | 16512 | move up from #8 to about #5 | 880 |
+| man in the arena | /tr/speeches/man-in-the-arena | 4.1 | 11242 | move up from #4 to about #3 | 834 |
+| who is on mount rushmore | /tr/tr-mount-rushmore | 5.4 | 6888 | move up from #5 to about #3 | 745 |
+| alice roosevelt | /tr/people/alice-longworth | 6.3 | 6710 | move up from #6 to about #3 | 725 |
+| sagamore hill | /tr/homes-and-places/sagamore-hill | 8.7 | 11605 | move up from #9 to about #5 | 695 |
+| bamie roosevelt | /tr/people/bamie | 5.8 | 5073 | move up from #6 to about #3 | 554 |
+| roosevelt reservation | /tr/presidency/executive-actions/action?id=proc-758 | 5.7 | 4927 | move up from #6 to about #3 | 536 |
+| archibald roosevelt | /tr/people/archibald | 7.9 | 8679 | move up from #8 to about #5 | 516 |
 
 ### Ranking well but skipped: rewrite title/meta description
 | Page | Pos. | CTR | Typical | Upside |
 |---|---|---|---|---|
-| /tr/presidency/brownsville | 2 | 0.0% | 16.0% | 60717 |
-| /tr/family/family-tree | 4.1 | 0.2% | 8.0% | 13552 |
-| /tr/presidency/roosevelt-corollary | 4.3 | 0.2% | 8.0% | 7977 |
-| /tr/family/fdr-connection | 3.4 | 1.7% | 11.0% | 7338 |
-| /tr/tr-mount-rushmore | 7.2 | 0.2% | 3.5% | 7313 |
-| /tr/presidency/square-deal | 3.9 | 1.3% | 8.0% | 5952 |
-| /tr/presidency/bully-pulpit | 4.3 | 0.3% | 8.0% | 4905 |
-| /tr/presidency/trust-busting | 3.7 | 1.5% | 8.0% | 3875 |
-| /tr/family | 6.7 | 0.0% | 3.5% | 3217 |
-| /tr/presidency/panama-canal | 5.1 | 0.6% | 6.0% | 3012 |
-| /visit/hours | 2.5 | 1.3% | 16.0% | 2968 |
-| /tr/presidency-timeline | 5 | 0.6% | 6.0% | 2325 |
-| /visit | 3.9 | 1.6% | 8.0% | 2314 |
-| /bullet-speech | 4 | 1.5% | 8.0% | 2269 |
-| /project | 3 | 0.2% | 11.0% | 2205 |
+| /tr/presidency/brownsville | 2 | 0.0% | 16.0% | 59746 |
+| /tr/family/family-tree | 4.1 | 0.2% | 8.0% | 13355 |
+| /tr/presidency/roosevelt-corollary | 4.3 | 0.3% | 8.0% | 7930 |
+| /tr/family/fdr-connection | 3.4 | 1.7% | 11.0% | 7310 |
+| /tr/tr-mount-rushmore | 7.1 | 0.2% | 3.5% | 7231 |
+| /tr/presidency/square-deal | 3.9 | 1.3% | 8.0% | 5917 |
+| /tr/presidency/bully-pulpit | 4.3 | 0.3% | 8.0% | 4886 |
+| /tr/presidency/trust-busting | 3.7 | 1.5% | 8.0% | 3861 |
+| /tr/family | 6.7 | 0.0% | 3.5% | 3145 |
+| /tr/presidency/panama-canal | 5.1 | 0.6% | 6.0% | 3004 |
+| /visit | 3.9 | 1.6% | 8.0% | 2322 |
+| /tr/presidency-timeline | 5 | 0.6% | 6.0% | 2308 |
+| /bullet-speech | 4 | 1.5% | 8.0% | 2255 |
+| /project | 3 | 0.2% | 11.0% | 2168 |
+| /tr/post-presidency/river-of-doubt | 8 | 0.1% | 3.0% | 1981 |
 
 ### Search words missing from the ranking page's title
 | Search | Page | Current title | Missing | Impr. |
 |---|---|---|---|---|
-| mt rushmore | /tr/tr-mount-rushmore | Mount Rushmore Presidents: Why Theodore Roosevelt Is There / Theodore Roosevelt Presidential Library | mt | 16217 |
-| roosevelt reservation | /tr/presidency/executive-actions/action?id=proc-758 | Executive Action / Theodore Roosevelt Presidential Library | reservation | 4957 |
-| john schrank | /tr/post-presidency/assassination-attempt | The Assassination Attempt: Milwaukee, October 14, 1912 / Theodore Roosevelt Presidential Library | john, schrank | 3284 |
-| teddy roosevelt | /tr/tr-importance | What Was Theodore Roosevelt Known For? / Theodore Roosevelt Presidential Library | teddy | 2867 |
-| who is on mt rushmore | /tr/tr-mount-rushmore | Mount Rushmore Presidents: Why Theodore Roosevelt Is There / Theodore Roosevelt Presidential Library | mt | 2423 |
-| when was mount rushmore built | /tr/tr-mount-rushmore | Mount Rushmore Presidents: Why Theodore Roosevelt Is There / Theodore Roosevelt Presidential Library | was, built | 1672 |
-| how did teddy roosevelt die | /tr/post-presidency/death | Death at Sagamore Hill: January 6, 1919 / Theodore Roosevelt Presidential Library | did, teddy, die | 1504 |
-| 1912 election | /tr/post-presidency/bull-moose | The Bull Moose Campaign of 1912: The Third-Party Insurgency / Theodore Roosevelt Presidential Library | election | 1492 |
-| us imperialism | /tr/complex-legacy/imperialism | Theodore Roosevelt & American Imperialism: Power, Destiny, and Dominion / Theodore Roosevelt Presidential Library | us | 1355 |
-| whos on mt rushmore | /tr/tr-mount-rushmore | Mount Rushmore Presidents: Why Theodore Roosevelt Is There / Theodore Roosevelt Presidential Library | whos, mt | 1235 |
-| how did theodore roosevelt die | /tr/post-presidency/death | Death at Sagamore Hill: January 6, 1919 / Theodore Roosevelt Presidential Library | did, die | 1099 |
-| who said comparison is the thief of joy | /tr/quotes/misquotes | Common Misquotes: What Theodore Roosevelt Actually Said (and Didn't Say) / Theodore Roosevelt Presidential Library | comparison, thief, joy | 970 |
-| when did teddy roosevelt die | /tr/timeline | Theodore Roosevelt's Life Timeline: Key Dates, 1858–1919 / Theodore Roosevelt Presidential Library | did, teddy, die | 898 |
-| mt. rushmore | /tr/tr-mount-rushmore | Mount Rushmore Presidents: Why Theodore Roosevelt Is There / Theodore Roosevelt Presidential Library | mt | 844 |
-| trust buster | /tr/presidency/trust-busting | What Was Trust-Busting? Roosevelt Takes On the Monopolies / Theodore Roosevelt Presidential Library | buster | 835 |
+| mt rushmore | /tr/tr-mount-rushmore | Mount Rushmore Presidents: Why Theodore Roosevelt Is There / Theodore Roosevelt Presidential Library | mt | 15043 |
+| roosevelt reservation | /tr/presidency/executive-actions/action?id=proc-758 | Executive Action / Theodore Roosevelt Presidential Library | reservation | 4927 |
+| john schrank | /tr/post-presidency/assassination-attempt | The Assassination Attempt: Milwaukee, October 14, 1912 / Theodore Roosevelt Presidential Library | john, schrank | 3217 |
+| teddy roosevelt | /tr/tr-importance | What Was Theodore Roosevelt Known For? / Theodore Roosevelt Presidential Library | teddy | 2851 |
+| who is on mt rushmore | /tr/tr-mount-rushmore | Mount Rushmore Presidents: Why Theodore Roosevelt Is There / Theodore Roosevelt Presidential Library | mt | 2445 |
+| when was mount rushmore built | /tr/tr-mount-rushmore | Mount Rushmore Presidents: Why Theodore Roosevelt Is There / Theodore Roosevelt Presidential Library | was, built | 1655 |
+| how did teddy roosevelt die | /tr/post-presidency/death | Death at Sagamore Hill: January 6, 1919 / Theodore Roosevelt Presidential Library | did, teddy, die | 1466 |
+| 1912 election | /tr/post-presidency/bull-moose | The Bull Moose Campaign of 1912: The Third-Party Insurgency / Theodore Roosevelt Presidential Library | election | 1453 |
+| us imperialism | /tr/complex-legacy/imperialism | Theodore Roosevelt & American Imperialism: Power, Destiny, and Dominion / Theodore Roosevelt Presidential Library | us | 1363 |
+| whos on mt rushmore | /tr/tr-mount-rushmore | Mount Rushmore Presidents: Why Theodore Roosevelt Is There / Theodore Roosevelt Presidential Library | whos, mt | 1268 |
+| how did theodore roosevelt die | /tr/post-presidency/death | Death at Sagamore Hill: January 6, 1919 / Theodore Roosevelt Presidential Library | did, die | 1085 |
+| who said comparison is the thief of joy | /tr/quotes/misquotes | Common Misquotes: What Theodore Roosevelt Actually Said (and Didn't Say) / Theodore Roosevelt Presidential Library | comparison, thief, joy | 1006 |
+| when did teddy roosevelt die | /tr/timeline | Theodore Roosevelt's Life Timeline: Key Dates, 1858–1919 / Theodore Roosevelt Presidential Library | did, teddy, die | 870 |
+| trust buster | /tr/presidency/trust-busting | What Was Trust-Busting? Roosevelt Takes On the Monopolies / Theodore Roosevelt Presidential Library | buster | 824 |
+| mt. rushmore | /tr/tr-mount-rushmore | Mount Rushmore Presidents: Why Theodore Roosevelt Is There / Theodore Roosevelt Presidential Library | mt | 798 |
 
 ### Losing clicks vs prior 28 days (check seasonality first)
 | Type | Search/page | Clicks | Prior | Change |
 |---|---|---|---|---|
-| page | /?utm_source=gbp&utm_medium=organic | 0 | 995 | -100.0% |
-| page | /tr/fake-quotes | 158 | 356 | -55.6% |
-| page | /tr/presidency/roosevelt-corollary | 259 | 391 | -33.8% |
-| page | /tr/square-deal | 0 | 115 | -100.0% |
-| page | /tr/presidency/executive-power | 149 | 260 | -42.7% |
-| page | /tr/presidency/bully-pulpit | 210 | 302 | -30.5% |
-| page | /tr/tr-shot | 158 | 248 | -36.3% |
-| page | /tr/people/alice-longworth | 61 | 130 | -53.1% |
-| page | /podcast/good-citizen/karl-rove-historic-redemption-hard-work-politics-and-essential-nature | 23 | 84 | -72.6% |
-| page | /tr/presidency/elections | 102 | 162 | -37.0% |
-| query | jacob riis | 110 | 166 | -33.7% |
-| page | /podcast/good-citizen/senator-chris-murphy | 11 | 65 | -83.1% |
-| page | /tr/presidency/railroad-regulation | 88 | 141 | -37.6% |
-| query | alice roosevelt | 14 | 65 | -78.5% |
-| page | /tr/badlands-timeline | 92 | 142 | -35.2% |
+| page | /?utm_source=gbp&utm_medium=organic | 0 | 775 | -100.0% |
+| page | /tr/fake-quotes | 145 | 352 | -58.8% |
+| page | /tr/presidency/executive-power | 153 | 248 | -38.3% |
+| page | /visit/exhibits/kennerly | 82 | 174 | -52.9% |
+| page | /tr/tr-shot | 156 | 240 | -35.0% |
+| page | /tr/people/alice-longworth | 60 | 129 | -53.5% |
+| page | /tr/square-deal | 0 | 65 | -100.0% |
+| page | /podcast/good-citizen/karl-rove-historic-redemption-hard-work-politics-and-essential-nature | 23 | 82 | -72.0% |
+| page | /podcast/good-citizen/senator-chris-murphy | 12 | 65 | -81.5% |
+| page | /tr/presidency/elections | 101 | 154 | -34.4% |
+| query | alice roosevelt | 13 | 64 | -79.7% |
+| page | /tr/presidency/railroad-regulation | 87 | 137 | -36.5% |
+| query | jacob riis | 111 | 160 | -30.6% |
+| page | /tr/badlands-timeline | 92 | 140 | -34.3% |
+| query | karl rove | 9 | 55 | -83.6% |
 
 ### Our pages competing for the same search
 | Search | Impr. | Pages |
 |---|---|---|
-| kermit roosevelt | 18123 | /podcast/good-citizen/kermit-roosevelt-iii (pos 6.5), /about/trustees/kermit-roosevelt (pos 2.1), /tr/people/kermit (pos 9.9) |
-| bamie roosevelt | 11827 | /tr/early-life/siblings (pos 6.9), /tr/people/bamie (pos 5.8), /tr/people/bamie/political-adviser (pos 5.7), /quiz/mothers-day (pos 7.7) |
-| bull moose party | 5257 | /tr/post-presidency/bull-moose (pos 3.0), /tr/post-presidency/bull-moose/platform (pos 3.1) |
-| man in the arena quote | 3282 | /tr/speeches/man-in-the-arena (pos 6.8), /tr/myths/misquotes (pos 8.8) |
-| theodore roosevelt presidential library photos | 3069 | /project/design (pos 3.7), / (pos 3.5), /visit (pos 4.2), /visit/exhibits/main (pos 6.4) |
-| theodore roosevelt v | 2804 | /about/trustees/theodore-roosevelt-v (pos 3.9), /podcast/good-citizen/welcome-to-good-citizen-with-ted-roosevelt-v (pos 10.6) |
-| roosevelt library | 2640 | /tickets (pos 5.8), / (pos 3.8), /visit (pos 3.9), /tickets?utm_source=gbp&utm_medium=organic (pos 1.3) |
-| teddy roosevelt museum | 2183 | / (pos 1.4), /tickets (pos 2.0), /visit (pos 2.3), /tickets?utm_source=gbp&utm_medium=organic (pos 1.0) |
-| trpl | 1869 | / (pos 1.8), /tickets?utm_source=gbp&utm_medium=organic (pos 5.9), /tickets (pos 1.8), /visit (pos 1.5) |
-| teddy roosevelt shot | 1303 | /bullet-speech (pos 2.5), /tr/tr-shot (pos 4.5) |
-| teddy roosevelt library north dakota | 1126 | /tickets?utm_source=gbp&utm_medium=organic (pos 5.3), / (pos 1.7), /tickets (pos 1.8), /visit (pos 2.0) |
-| when did teddy roosevelt die | 1124 | /tr/timeline (pos 5.0), /tr/post-presidency/death (pos 5.8) |
-| presidential library medora | 1053 | /tickets?utm_source=gbp&utm_medium=organic (pos 2.3), / (pos 1.3), /tickets (pos 1.8), /visit (pos 1.8) |
-| teddy roosevelt museum north dakota | 826 | / (pos 2.5), /tickets (pos 3.6), /visit (pos 2.6), /tickets?utm_source=gbp&utm_medium=organic (pos 1.1) |
-| what did theodore roosevelt do as president | 750 | /tr/presidency (pos 4.8), /tr/tr-importance (pos 5.3) |
+| kermit roosevelt | 17956 | /podcast/good-citizen/kermit-roosevelt-iii (pos 6.4), /about/trustees/kermit-roosevelt (pos 2.2), /tr/people/kermit (pos 9.9) |
+| bamie roosevelt | 11674 | /tr/early-life/siblings (pos 6.9), /tr/people/bamie (pos 5.8), /tr/people/bamie/political-adviser (pos 5.6), /quiz/mothers-day (pos 7.7) |
+| bull moose party | 5219 | /tr/post-presidency/bull-moose/platform (pos 3.1), /tr/post-presidency/bull-moose (pos 3.0) |
+| man in the arena quote | 3428 | /tr/speeches/man-in-the-arena (pos 6.8), /tr/myths/misquotes (pos 8.8) |
+| theodore roosevelt presidential library photos | 3060 | /project/design (pos 3.7), / (pos 3.6), /visit (pos 4.3), /visit/exhibits/main (pos 6.3) |
+| theodore roosevelt v | 2836 | /about/trustees/theodore-roosevelt-v (pos 3.9), /podcast/good-citizen/welcome-to-good-citizen-with-ted-roosevelt-v (pos 10.6) |
+| roosevelt library | 2612 | /tickets (pos 5.8), / (pos 3.9), /visit (pos 3.9), /tickets?utm_source=gbp&utm_medium=organic (pos 1.3) |
+| roosevelt presidential library | 2519 | / (pos 2.2), /tickets (pos 2.7), /visit (pos 2.5), /visit/hours (pos 2.3) |
+| teddy roosevelt museum | 2178 | / (pos 1.4), /tickets (pos 2.0), /visit (pos 2.3), /tickets?utm_source=gbp&utm_medium=organic (pos 1.0) |
+| teddy roosevelt shot | 1305 | /bullet-speech (pos 2.5), /tr/tr-shot (pos 4.4) |
+| when did teddy roosevelt die | 1120 | /tr/timeline (pos 5.1), /tr/post-presidency/death (pos 5.6) |
+| teddy roosevelt library north dakota | 1119 | /tickets?utm_source=gbp&utm_medium=organic (pos 5.2), / (pos 1.7), /tickets (pos 1.8), /visit (pos 2.1) |
+| presidential library medora | 1047 | /tickets?utm_source=gbp&utm_medium=organic (pos 2.3), / (pos 1.3), /tickets (pos 1.8), /visit (pos 1.8) |
+| teddy roosevelt museum north dakota | 796 | / (pos 2.5), /tickets (pos 3.7), /visit (pos 2.6), /tickets?utm_source=gbp&utm_medium=organic (pos 1.2) |
+| what did theodore roosevelt do as president | 762 | /tr/presidency (pos 4.8), /tr/tr-importance (pos 5.4) |
 
 ## Tracked keywords (dataforseo+gsc)
 | Keyword | Group | Volume | GSC pos. | Google rank | AI Overview | Cites us | Above us |
@@ -913,143 +913,123 @@ Most fixes are one change to a Drupal template per content type (ask FiveJars); 
 | Video pages | VideoObject | 418 | 418 | 0 | Add VideoObject JSON-LD to the video view template from the stored YouTube data (title, description, thumbnail, publish date, duration). |
 
 ## Ticket checkout (GA4, rates only)
-Checkout completion – (prior –); store visitors who buy 11% (prior 14%); ticket page to store 30%. Steps the store doesn't report: view_item, add_to_cart, begin_checkout, add_payment_info.
+Checkout completion – (prior –); store visitors who buy 11% (prior 14%); ticket page to store 29%. Steps the store doesn't report: view_item, add_to_cart, begin_checkout, add_payment_info.
 
-Store frustration signals (last 3 days, Clarity): dead clicks 4.7% of sessions, rage clicks 0.0%, quick backs 5.1%, scroll depth 33.3%.
+Store frustration signals (last 3 days, Clarity): dead clicks 4.4% of sessions, rage clicks 0.1%, quick backs 5.7%, scroll depth 32.6%.
 
 | Store page | Dead % | Rage % | Quick back % | Scroll % |
 |---|---|---|---|---|
 | video/view/WvDKNShcdmI | 0 | 0 | 0 | 69 |
 | visit/national-park | 0 | 0 | 0 | 10 |
 | visit/itineraries/presidential-libraries | 0 | 0 | 0 | 9 |
-| visit/tickets/plan-ahead | 20 | 0 | 0 | 52.6 |
 | private-events/inquiry | 0 | 0 | 0 | 100 |
+| tickets | 0 | 0 | 0 | 5 |
 | visit/itineraries/north-on-29 | 0 | 0 | 0 | 7 |
-| project/living-building-challenge | 0 | 0 | 0 | 97 |
+| visit/itineraries/3-days-medora | 0 | 0 | 0 | 9 |
 | support/donor-advised-fund | 0 | 0 | 0 | 83 |
-| membership/join | 0 | 0 | 0 | 100 |
-| orders/tickets | 0 | 0 | 0 | 92 |
-| tickets | 0 | 0 | 0 | 6 |
+| about/presidential-library-system | 0 | 0 | 0 | 58 |
+| orders/tickets | 25 | 0 | 50 | 78.4 |
+| membership/join | 0 | 0 | 100 | 67 |
 | events/detail | 0 | 0 | 0 | 100 |
 | visit/exhibits | 0 | 0 | 0 | 8 |
-| visit/itineraries/chicago-badlands | 0 | 0 | 0 | 16 |
-| video/view/qrwdZmqFO5A | 0 | 0 | 0 | 68 |
-| / | 0 | 0 | 0 | 85 |
-| visit/biking | 0 | 0 | 0 | 3 |
-| visit | 100 | 0 | 0 | 32 |
-| visit/itineraries/3-days-medora | 0 | 0 | 0 | 9 |
-| orders/calendar | 0 | 0 | 50 | 84 |
-| checkout/confirm | 0 | 0 | 0 | 99.9 |
+| calendar | 0 | 0 | 0 | 13 |
+| / | 0 | 0 | 0 | 5 |
+| visit | 0 | 0 | 0 | 32 |
+| staff-members/rachel-moats | 0 | 0 | 0 | 86 |
+| orders/calendar | 0 | 0 | 50 | 87.2 |
+| visit/itineraries/roosevelt-triangle | 0 | 0 | 0 | 23 |
 | checkout/process | 0 | 0 | 0 | 100 |
 | calendar/specialty-tour | 0 | 0 | 0 | 97 |
-| support | 0 | 0 | 0 | 11.6 |
-| tr/post-presidency/new-nationalism | 33.3 | 0 | 0 | 36.3 |
-| visit/itineraries/sturgis-medora | 0 | 0 | 0 | 6 |
-| tr/tr-mount-rushmore | 0 | 0 | 0 | 12 |
-| newsletter | 0 | 0 | 0 | 88 |
-| video/view/FH2iglgaMZE | 0 | 0 | 0 | 41 |
-| calendar/special-event/butchery-workshop | 0 | 0 | 0 | 100 |
-| next-250 | 0 | 0 | 0 | 79 |
-| tr/presidency/foreign-policy | 0 | 0 | 0 | 92 |
-| video/view/2RDLAWCZOSc | 0 | 0 | 0 | 46 |
+| visit/itineraries/chicago-badlands | 0 | 0 | 0 | 16 |
+| support | 0 | 0 | 0 | 10 |
+| tr/post-presidency/new-nationalism | 0 | 0 | 0 | 8 |
+| tr/tr-mount-rushmore | 20 | 0 | 0 | 37.8 |
+| newsletter | 0 | 0 | 0 | 79 |
+| visit/medora | 0 | 0 | 0 | 11 |
+| visit/biking | 0 | 0 | 0 | 3 |
+| next-250 | 0 | 0 | 0 | 98 |
+| video/view/2RDLAWCZOSc | 0 | 0 | 0 | 66 |
+| orders/forms | 0 | 0 | 0 | 100 |
 | visit/one-medora | 0 | 0 | 0 | 95.5 |
 | tr/presidency/executive-actions/action | 0 | 0 | 0 | 83 |
-| tr/people/kermit | 0 | 0 | 0 | 84 |
 | visit/itineraries/13-day-denver-wyoming | 0 | 0 | 0 | 4 |
-| membership/profile | 0 | 0 | 50 | 99.5 |
+| membership/profile | 0 | 0 | 0 | 100 |
 | video/in-the-news | 0 | 0 | 100 | 41 |
 | visit/faq/tickets | 0 | 0 | 0 | 100 |
-| calendar | 0 | 0 | 0 | 13 |
-| about/community-giving | 0 | 0 | 0 | 98 |
-| video/view/lPnE-bKve_U | 100 | 0 | 0 | 64 |
-| tr/presidency | 0 | 0 | 0 | 35 |
-| orders/forms | 0 | 0 | 0 | 100 |
-| visit/camping | 0 | 0 | 0 | 5 |
-| tr/5-big-adventures | 0 | 0 | 0 | 7 |
-| visit/planner | 0 | 0 | 0 | 79 |
+| video/view/-mcN1M3ZEps | 0 | 0 | 0 | 45 |
+| checkout/confirm | 0 | 0 | 0 | 99.6 |
+| visit/planner | 0 | 0 | 0 | 85 |
 | tr/people | 0 | 0 | 0 | 58 |
-| visit/national-park/geology | 0 | 0 | 0 | 47 |
+| visit/national-park/geology | 0 | 0 | 0 | 56 |
+| tr/family/roosevelt-women | 100 | 0 | 100 | 53 |
 | visit/maps/print | 0 | 0 | 0 | 34 |
-| tr/presidency/conservation | 100 | 0 | 0 | 79 |
+| tr/family/family-tree | 0 | 0 | 0 | 14 |
+| search | 0 | 0 | 0 | 71 |
 | tr/post-presidency | 0 | 0 | 0 | 29 |
-| contact | 0 | 0 | 0 | 74.5 |
+| contact | 0 | 0 | 0 | 83.2 |
 | holidaytrees | 0 | 0 | 0 | 19 |
-| tr/presidency/elections | 50 | 0 | 0 | 72.5 |
-| tr/quotes/citizenship | 0 | 0 | 0 | 95 |
-| visit/exhibits/artificial-intelligence | 0 | 0 | 0 | 62 |
-| tr/family/fdr-connection | 0 | 0 | 0 | 64.8 |
 | calendar/daily-activity/family-crafting-time | 0 | 0 | 0 | 84 |
+| tr/presidency/elections | 0 | 0 | 0 | 8 |
+| tr/quotes/citizenship | 50 | 0 | 0 | 41 |
+| tr/family/fdr-connection | 0 | 0 | 0 | 43.2 |
 | visit/national-park/trip-planner | 0 | 0 | 100 | 84 |
-| visit/tours | 0 | 0 | 66.7 | 65.8 |
+| visit/tours | 0 | 0 | 50 | 72.6 |
 | tr | 0 | 0 | 0 | 48 |
-| about/presidential-library-system | 0 | 0 | 0 | 58 |
 | podcast/good-citizen | 0 | 0 | 0 | 100 |
-| events/list | 0 | 0 | 0 | 100 |
-| search | 0 | 0 | 0 | 100 |
-| about/trustees | 20 | 0 | 80 | 68.7 |
-| visit/itineraries/roosevelt-triangle | 0 | 0 | 0 | 42 |
-| video/view/yEEsRy7sdng | 0 | 0 | 0 | 90 |
-| tr/presidency/panama-canal | 0 | 0 | 0 | 19.2 |
-| holiday-2026 | 0 | 0 | 0 | 10 |
-| tr/quotes/strenuous-life | 12.5 | 0 | 0 | 13.5 |
-| visit/itineraries/dinosaurs | 0 | 0 | 0 | 34 |
-| project/sustainability | 0 | 0 | 0 | 62.8 |
+| about/trustees | 33.3 | 0 | 100 | 65.3 |
+| visit/tickets/plan-ahead | 50 | 0 | 0 | 69.8 |
+| tr/complex-legacy/native-nations-timeline | 0 | 0 | 0 | 92.7 |
+| tr/presidency/panama-canal | 0 | 0 | 0 | 9 |
+| tr/quotes/strenuous-life | 25 | 0 | 0 | 32.2 |
+| visit/itineraries/dinosaurs | 0 | 0 | 0 | 8 |
 | press/press-releases | 0 | 0 | 100 | 63 |
 | video/good-citizen | 0 | 0 | 100 | 58 |
 | auth/members | 50 | 0 | 0 | 87 |
 | visit/directions | 0 | 0 | 100 | 8 |
 | tr/new-york-politics/alice-lee | 0 | 0 | 0 | 36 |
-| visit/medora | 0 | 0 | 0 | 11 |
 | visit/eat | 0 | 0 | 0 | 7 |
-| calendar/special-event | 0 | 0 | 0 | 100 |
-| private-events | 0 | 0 | 0 | 79 |
+| calendar/special-event | 0 | 0 | 0 | 50 |
+| tr/people/ethel | 0 | 0 | 0 | 99 |
 | podcast/good-citizen/rahm-emanuel-fight-center-and-winning-lottery-life | 0 | 0 | 0 | 21 |
-| about/trustees/john-palfrey | 50 | 0 | 0 | 92 |
+| about/trustees/john-palfrey | 0 | 0 | 0 | 84 |
 | tr/early-life/family-roots | 0 | 0 | 0 | 12 |
-| staff-members | 0 | 0 | 0 | 72.8 |
-| about/trustees/victoria-chambers | 33.3 | 0 | 0 | 79.4 |
-| tr/quotes | 0 | 0 | 0 | 89 |
-| about | 0 | 0 | 0 | 48.5 |
+| staff-members | 0 | 0 | 0 | 72.6 |
+| about/trustees/victoria-chambers | 0 | 0 | 0 | 88 |
+| about | 0 | 0 | 0 | 35.5 |
 | research/family-tree | 0 | 0 | 0 | 73 |
-| tr/presidency/square-deal | 0 | 0 | 0 | 8 |
-| staff-members/ken-vein | 0 | 0 | 0 | 52 |
 | tr/myths/misquotes | 0 | 0 | 0 | 8 |
-| tr/legacy/the-library | 0 | 0 | 0 | 21 |
-| digital-guide | 0 | 0 | 0 | 64 |
-| membership/renew | 0 | 0 | 0 | 100 |
+| calendar/special-event/butchery-workshop | 0 | 0 | 0 | 56 |
 | tr/tr-shot | 0 | 0 | 0 | 98 |
-| tr/speeches/confession-of-faith | 0 | 0 | 0 | 14 |
-| visit/itineraries/one-day | 100 | 0 | 0 | 100 |
+| visit/weather | 0 | 0 | 0 | 54 |
 | tr/rise-to-power/rough-riders | 0 | 0 | 0 | 21 |
 | tr/christmas | 50 | 0 | 0 | 70.5 |
 | visit/stargazing | 0 | 0 | 0 | 6 |
-| about/press/press-releases/roosevelt-family-acquires-903-acres-trpl | 0 | 0 | 0 | 35 |
-| staff-members/chris-blackwell | 0 | 0 | 0 | 100 |
+| calendar/daily-activity/free-final-hour | 0 | 0 | 0 | 29 |
 | join-us | 0 | 0 | 100 | 49 |
-| membership/detail | 0 | 0 | 0 | 96.7 |
-| tr/early-life/childhood-illness | 0 | 0 | 0 | 76 |
+| membership/detail | 0 | 0 | 12.5 | 98.6 |
+| tr/early-life/childhood-illness | 0 | 0 | 0 | 86.5 |
 | tr/myths | 100 | 0 | 0 | 87 |
+| tr/badlands/where-to-see | 100 | 0 | 0 | 98 |
 | tr/complex-legacy/race | 0 | 0 | 0 | 25 |
+| tr/quotes | 0 | 0 | 0 | 91 |
 | tr/speeches | 0 | 0 | 0 | 79 |
 | podcast/good-citizen/sharon-mcmahon | 0 | 0 | 0 | 92 |
-| visit/lodging | 0 | 0 | 20 | 24.7 |
+| visit/lodging | 14.3 | 0 | 14.3 | 23.8 |
 | quiz | 0 | 0 | 0 | 2 |
 | visit/lodging/availability | 0 | 0 | 0 | 26 |
 | tr/presidency/conservation/governors-conference | 0 | 0 | 0 | 27 |
-| tr/speeches/strenuous-life | 0 | 0 | 0 | 27 |
+| visit/exhibits/kennerly | 0 | 0 | 100 | 82 |
 | tr/new-york-politics | 0 | 0 | 0 | 45 |
-| video/view/qgfcpwxSbCQ | 0 | 0 | 0 | 47 |
-| about/trustees/theodore-roosevelt-v | 0 | 0 | 0 | 95 |
-| tr/teddy-nickname | 0 | 0 | 0 | 4 |
+| about/trustees/theodore-roosevelt-v | 0 | 0 | 0 | 94.3 |
+| tr/teddy-nickname | 0 | 0 | 0 | 20 |
 | visit/itineraries/weekend-drives/fargo | 0 | 0 | 0 | 37 |
-| tr/presidency/food-and-drug | 0 | 0 | 0 | 27 |
+| tr/first-100-days/governor | 100 | 0 | 0 | 89 |
 | video | 0 | 0 | 50 | 30.5 |
-| visit/exhibits/main | 0 | 0 | 0 | 20 |
+| holiday-2026 | 0 | 0 | 0 | 10 |
+| visit/exhibits/main | 0 | 0 | 0 | 15 |
 | tr/presidency/japan | 0 | 0 | 0 | 48 |
-| tr/family/roosevelt-women | 0 | 0 | 0 | 37 |
 | tr/complex-legacy/native-americans | 0 | 0 | 0 | 37.5 |
 | tr/quotes/conservation | 0 | 0 | 0 | 79 |
-| calendar/daily-activity/room-sixty-years-front-lines-history | 0 | 0 | 0 | 78 |
 | visit/roosevelt-in-medora | 0 | 0 | 0 | 8 |
 
 ## Tracking changes made automatically
