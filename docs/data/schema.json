@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-21T12:59:34+00:00",
+ "generated": "2026-12-28T13:01:05+00:00",
  "summary": {
-  "pages_read": 1072,
-  "pages_with_own_markup": 800,
-  "typed_pages": 911,
-  "typed_pages_done": 774,
+  "pages_read": 1078,
+  "pages_with_own_markup": 806,
+  "typed_pages": 917,
+  "typed_pages_done": 780,
   "coverage_pct": 85,
   "faq_pages": 22,
   "faq_questions": 155,
@@ -94,14 +94,14 @@
   {
    "id": "date_format",
    "severity": "low",
-   "title": "274 pages have dates without a colon in the time zone",
+   "title": "279 pages have dates without a colon in the time zone",
    "detail": "For example datePublished “2020-10-27T06:00:00-0600” on /about/press/press-releases/trplf-announces-100-million-commitments-unlocks-50-million-state. Strict ISO 8601 wants “-06:00”, and some validators reject the short form.",
    "fix": "In the Drupal schema templates, format dateModified, datePublished, endDate, startDate with the PHP date format “c” (e.g. 2020-10-27T06:00:00-06:00)."
   },
   {
    "id": "llms_drift",
    "severity": "low",
-   "title": "The live llms.txt has drifted from the site: 25 pages to add",
+   "title": "The live llms.txt has drifted from the site: 26 pages to add",
    "detail": "www.trlibrary.com/llms.txt lists 200 pages; this week's draft from the sitemap lists 221. Sections added by hand in Drupal are left alone.",
    "fix": "Edit the sections at /admin/content/llms-txt/sections: add the new pages under their heading and remove or repoint the links that left the sitemap. The draft has the wording for each new line.",
    "file": "data/site-llms.txt",
@@ -109,6 +109,7 @@
     "/visit/gateway-trails",
     "/visit/medora-traditions",
     "/visit/survey",
+    "/tr/first-100-days",
     "/podcast/good-citizen/abby-phillip-jesse-jackson-getting-authentic-answers-and-why-action-better",
     "/calendar/special-event/911-whca-remembers-historic-tragedies-and-near-tragedies",
     "/calendar/special-event/american-conservation-coalition-2026-public-programs",
@@ -116,14 +117,13 @@
     "/calendar/special-event/artist-talk-chad-ziemendorf",
     "/calendar/special-event/bill-bleyer-presents-sagamore-hill-theodore-roosevelts-summer-white-house",
     "/calendar/special-event/book-signing-and-meet-greet",
-    "/calendar/special-event/cowboy-christmas-eats-streets-and-ornament-decorating",
-    "/calendar/special-event/cowboy-christmas-storytelling"
+    "/calendar/special-event/cowboy-christmas-eats-streets-and-ornament-decorating"
    ]
   },
   {
    "id": "article_image",
    "severity": "low",
-   "title": "251 articles use the site logo as their Article image",
+   "title": "256 articles use the site logo as their Article image",
    "detail": "The page has its own share image (og:image), but the Article markup points to the generic logo, so search and AI previews show the logo instead of the page's picture.",
    "fix": "Map the Article image to the page's share image (og:image), falling back to the logo only when a page has none.",
    "examples": [
@@ -2028,8 +2028,8 @@
    "schema_type": "Article / CollectionPage",
    "why": "Marks the section pages as collections about TR.",
    "drupal": "Add CollectionPage JSON-LD to the /tr section landing template.",
-   "pages": 55,
-   "done": 54,
+   "pages": 56,
+   "done": 55,
    "missing": 1,
    "example": {
     "path": "/tr",
@@ -2286,6 +2286,19 @@
     {
      "path": "/tr/family",
      "title": "The Roosevelt Family",
+     "has": [
+      "Article",
+      "CollegeOrUniversity",
+      "Country",
+      "Occupation",
+      "Person",
+      "Place"
+     ],
+     "done": true
+    },
+    {
+     "path": "/tr/first-100-days",
+     "title": "Theodore Roosevelt's First 100 Days",
      "has": [
       "Article",
       "CollegeOrUniversity",
@@ -3123,8 +3136,8 @@
    "schema_type": "Person / ProfilePage",
    "why": "Tells AI tools who holds which role at the Library.",
    "drupal": "Add ProfilePage + Person JSON-LD to the staff member template (name, job title, photo).",
-   "pages": 42,
-   "done": 42,
+   "pages": 43,
+   "done": 43,
    "missing": 0,
    "example": null,
    "items": [
@@ -3385,6 +3398,14 @@
      "done": true
     },
     {
+     "path": "/staff-members/megan-klassen",
+     "title": "Megan Klassen",
+     "has": [
+      "Person"
+     ],
+     "done": true
+    },
+    {
      "path": "/staff-members/nicole-turchin",
      "title": "Nicole Turchin",
      "has": [
@@ -3474,8 +3495,8 @@
    "schema_type": "Article",
    "why": "The /tr section is the Library's richest content for AI answers. Article markup says who published it, when it was updated, and that it's about Theodore Roosevelt (linked to his Wikidata entry).",
    "drupal": "Add Article JSON-LD to the /tr article template with about = Theodore Roosevelt (the sitewide #theodore-roosevelt entity) and dateModified from the node's changed date.",
-   "pages": 164,
-   "done": 164,
+   "pages": 168,
+   "done": 168,
    "missing": 0,
    "example": null,
    "items": [
@@ -4125,6 +4146,45 @@
     {
      "path": "/tr/family/roosevelt-women",
      "title": "Women of the Roosevelt World",
+     "has": [
+      "Article",
+      "CollegeOrUniversity",
+      "Country",
+      "Occupation",
+      "Person",
+      "Place"
+     ],
+     "done": true
+    },
+    {
+     "path": "/tr/first-100-days/1901",
+     "title": "First 100 Days as President, 1901",
+     "has": [
+      "Article",
+      "CollegeOrUniversity",
+      "Country",
+      "Occupation",
+      "Person",
+      "Place"
+     ],
+     "done": true
+    },
+    {
+     "path": "/tr/first-100-days/1905",
+     "title": "First 100 Days of the Second Term, 1905",
+     "has": [
+      "Article",
+      "CollegeOrUniversity",
+      "Country",
+      "Occupation",
+      "Person",
+      "Place"
+     ],
+     "done": true
+    },
+    {
+     "path": "/tr/first-100-days/governor",
+     "title": "First 100 Days as Governor of New York, 1899",
      "has": [
       "Article",
       "CollegeOrUniversity",
@@ -5568,6 +5628,19 @@
     {
      "path": "/tr/rise-to-power/vice-presidency",
      "title": "The Reluctant Vice President: An Office Theodore Roosevelt Despised",
+     "has": [
+      "Article",
+      "CollegeOrUniversity",
+      "Country",
+      "Occupation",
+      "Person",
+      "Place"
+     ],
+     "done": true
+    },
+    {
+     "path": "/tr/strenuous-life/army-navy-game",
+     "title": "Theodore Roosevelt and the Army-Navy Game",
      "has": [
       "Article",
       "CollegeOrUniversity",
@@ -10710,6 +10783,7 @@
    "/visit/gateway-trails",
    "/visit/medora-traditions",
    "/visit/survey",
+   "/tr/first-100-days",
    "/podcast/good-citizen/abby-phillip-jesse-jackson-getting-authentic-answers-and-why-action-better",
    "/calendar/special-event/911-whca-remembers-historic-tragedies-and-near-tragedies",
    "/calendar/special-event/american-conservation-coalition-2026-public-programs",

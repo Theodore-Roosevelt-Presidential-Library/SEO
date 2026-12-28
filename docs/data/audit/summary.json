@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T12:34:37+00:00",
+ "updated": "2026-12-28T12:34:11+00:00",
  "site": "https://www.trlibrary.com",
- "sitemap_urls": 1203,
- "crawled": 1162,
- "score": 95,
+ "sitemap_urls": 1209,
+ "crawled": 1168,
+ "score": 96,
  "ai_score": 69,
  "issues": [
   {
@@ -58,13 +58,13 @@
    "code": "heading_skip",
    "severity": "low",
    "label": "Heading levels skip (e.g. H2 straight to H4)",
-   "pages": 156
+   "pages": 161
   },
   {
    "code": "title_too_short",
    "severity": "low",
    "label": "Title under 15 characters, not counting the site-name suffix",
-   "pages": 144
+   "pages": 145
   },
   {
    "code": "deep_page",
@@ -77,12 +77,6 @@
    "severity": "low",
    "label": "Same meta description as another page",
    "pages": 133
-  },
-  {
-   "code": "slow",
-   "severity": "low",
-   "label": "Took over 3 seconds to respond",
-   "pages": 48
   },
   {
    "code": "meta_too_short",
@@ -98,48 +92,48 @@
   }
  ],
  "status_codes": {
-  "200": 1162
+  "200": 1168
  },
  "slowest": [
   {
-   "url": "https://www.trlibrary.com/teach-tr",
-   "seconds": 8.9
+   "url": "https://www.trlibrary.com/video/view/qBErn8Oe-8s",
+   "seconds": 2.76
   },
   {
-   "url": "https://www.trlibrary.com/staff-members",
-   "seconds": 7.76
+   "url": "https://www.trlibrary.com/video/view/vtKJWJnks8I",
+   "seconds": 2.6
   },
   {
-   "url": "https://www.trlibrary.com/visit/scenic-drives",
-   "seconds": 7.64
+   "url": "https://www.trlibrary.com/video/view/pcDmRge-n5o",
+   "seconds": 2.44
   },
   {
-   "url": "https://www.trlibrary.com/tr/speeches",
-   "seconds": 7.51
+   "url": "https://www.trlibrary.com/video/view/w1brjK6Fxqs",
+   "seconds": 2.27
   },
   {
-   "url": "https://www.trlibrary.com/tr/legacy",
-   "seconds": 7.51
+   "url": "https://www.trlibrary.com/video/view/FNO5jhKjHfM",
+   "seconds": 2.23
   },
   {
-   "url": "https://www.trlibrary.com/tr/for-educators",
-   "seconds": 7.44
+   "url": "https://www.trlibrary.com/video/view/vJ7zBp3eOig",
+   "seconds": 2.21
   },
   {
-   "url": "https://www.trlibrary.com/visit/itineraries",
-   "seconds": 7.42
+   "url": "https://www.trlibrary.com/video/view/v5y53t6frHk",
+   "seconds": 2.15
   },
   {
-   "url": "https://www.trlibrary.com/visit/hiking",
-   "seconds": 5.6
+   "url": "https://www.trlibrary.com/video/view/YJ_qzszUZUA",
+   "seconds": 2.13
   },
   {
-   "url": "https://www.trlibrary.com/newsletter",
-   "seconds": 5.49
+   "url": "https://www.trlibrary.com/video/view/xo0InTzQhWw",
+   "seconds": 2.03
   },
   {
-   "url": "https://www.trlibrary.com/visit/general-aviation",
-   "seconds": 5.38
+   "url": "https://www.trlibrary.com/video/view/kn-w6oPQCDA",
+   "seconds": 2.02
   }
  ],
  "robots": {
@@ -160,29 +154,29 @@
  },
  "llms_txt": true,
  "structured_data_types": {
-  "EntryPoint": 1162,
-  "OpeningHoursSpecification": 1162,
-  "SearchAction": 1162,
-  "ImageObject": 1162,
-  "PostalAddress": 1162,
-  "WebSite": 1162,
-  "GeoCoordinates": 1162,
-  "ListItem": 1161,
-  "BreadcrumbList": 1161,
+  "PostalAddress": 1168,
+  "WebSite": 1168,
+  "SearchAction": 1168,
+  "GeoCoordinates": 1168,
+  "OpeningHoursSpecification": 1168,
+  "ImageObject": 1168,
+  "EntryPoint": 1168,
+  "ListItem": 1167,
+  "BreadcrumbList": 1167,
   "VideoObject": 418,
-  "WatchAction": 418,
-  "SeekToAction": 418,
   "InteractionCounter": 418,
-  "Place": 326,
-  "Person": 310,
-  "CollegeOrUniversity": 256,
-  "Occupation": 256,
-  "Country": 256,
-  "Article": 251,
+  "SeekToAction": 418,
+  "WatchAction": 418,
+  "Place": 331,
+  "Person": 316,
+  "CollegeOrUniversity": 261,
+  "Occupation": 261,
+  "Country": 261,
+  "Article": 256,
   "Event": 72,
   "Offer": 32,
-  "Question": 20,
   "FAQPage": 20,
+  "Question": 20,
   "Answer": 20,
   "NewsArticle": 19
  },
@@ -197,6 +191,6 @@
   "SearchAction",
   "WebSite"
  ],
- "page_specific_structured_data": 835,
+ "page_specific_structured_data": 841,
  "title_suffix": " | Theodore Roosevelt Presidential Library"
 }
