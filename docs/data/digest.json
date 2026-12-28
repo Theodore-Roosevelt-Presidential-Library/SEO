@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T13:04:23+00:00",
+ "generated": "2026-12-28T13:25:14+00:00",
  "site": "https://www.trlibrary.com",
  "dashboard": "https://seo.labs.trlibrary.com",
  "sources": {
@@ -15,12 +15,12 @@
   },
   "opportunities": {
    "state": "ok",
-   "updated": "2026-12-28T12:46:10+00:00",
+   "updated": "2026-12-28T13:25:03+00:00",
    "message": "131 striking-distance queries, 59 low-CTR pages"
   },
   "gsc": {
    "state": "ok",
-   "updated": "2026-12-28T12:32:23+00:00",
+   "updated": "2026-12-28T13:25:03+00:00",
    "message": "25000 queries, 3702 pages (2026-11-28 to 2026-12-25); 270 changed pages tracked"
   },
   "ai_visibility": {
@@ -35,12 +35,12 @@
   },
   "digest": {
    "state": "ok",
-   "updated": "2026-12-27T13:23:44+00:00",
+   "updated": "2026-12-28T13:04:23+00:00",
    "message": "llms.txt, digest.md and digest.json rebuilt"
   },
   "checkout": {
    "state": "ok",
-   "updated": "2026-12-28T13:01:22+00:00",
+   "updated": "2026-12-28T13:25:14+00:00",
    "message": "Checkout completion n/a; steps not tracked: view_item, add_to_cart, begin_checkout, add_payment_info"
   },
   "curate": {
@@ -65,7 +65,7 @@
   },
   "indexnow": {
    "state": "skipped",
-   "updated": "2026-12-27T13:23:44+00:00",
+   "updated": "2026-12-28T13:25:14+00:00",
    "message": "No IndexNow key yet: see the work queue task 'Turn on IndexNow'."
   }
  },
@@ -14809,7 +14809,7 @@
   "llms_txt_draft": "https://seo.labs.trlibrary.com/data/site-llms.txt"
  },
  "checkout": {
-  "updated": "2026-12-28T13:01:11+00:00",
+  "updated": "2026-12-28T13:25:05+00:00",
   "note": "Rates only; counts are never published. Users who triggered each step on the ticket store, from GA4.",
   "current": {
    "tracked_steps": [
@@ -15554,18 +15554,18 @@
      "scroll_depth": 100.0,
      "excessive_scroll": 0.0
     },
-    "tr/post-presidency/river-of-doubt": {
-     "dead_clicks": 100.0,
-     "rage_clicks": 0.0,
-     "quick_backs": 0.0,
-     "scroll_depth": 9.0,
-     "excessive_scroll": 0.0
-    },
     "tr/presidency/executive-actions/story": {
      "dead_clicks": 100.0,
      "rage_clicks": 0.0,
      "quick_backs": 0.0,
      "scroll_depth": 46.0,
+     "excessive_scroll": 0.0
+    },
+    "tr/post-presidency/river-of-doubt": {
+     "dead_clicks": 100.0,
+     "rage_clicks": 0.0,
+     "quick_backs": 0.0,
+     "scroll_depth": 9.0,
      "excessive_scroll": 0.0
     },
     "visit/exhibits/kennerly": {
@@ -15594,13 +15594,6 @@
      "rage_clicks": 0.0,
      "quick_backs": 0.0,
      "scroll_depth": 89.0,
-     "excessive_scroll": 0.0
-    },
-    "video": {
-     "dead_clicks": 0.0,
-     "rage_clicks": 0.0,
-     "quick_backs": 0.0,
-     "scroll_depth": 38.0,
      "excessive_scroll": 0.0
     }
    }
@@ -15671,7 +15664,7 @@
   "ticket_page_to_store": 0.288
  },
  "work_queue": {
-  "generated": "2026-12-28T13:04:23+00:00",
+  "generated": "2026-12-28T13:25:14+00:00",
   "summary": {
    "tasks": 49,
    "by_owner": {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:01:11+00:00",
+ "updated": "2026-12-28T13:25:05+00:00",
  "store": "access.trlibrary.com",
  "period": "last 28 days",
  "note": "Rates only; counts are never published. Users who triggered each step on the ticket store, from GA4.",
@@ -895,18 +895,18 @@
     "scroll_depth": 100.0,
     "excessive_scroll": 0.0
    },
-   "tr/post-presidency/river-of-doubt": {
-    "dead_clicks": 100.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 9.0,
-    "excessive_scroll": 0.0
-   },
    "tr/presidency/executive-actions/story": {
     "dead_clicks": 100.0,
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
     "scroll_depth": 46.0,
+    "excessive_scroll": 0.0
+   },
+   "tr/post-presidency/river-of-doubt": {
+    "dead_clicks": 100.0,
+    "rage_clicks": 0.0,
+    "quick_backs": 0.0,
+    "scroll_depth": 9.0,
     "excessive_scroll": 0.0
    },
    "visit/exhibits/kennerly": {
@@ -935,13 +935,6 @@
     "rage_clicks": 0.0,
     "quick_backs": 0.0,
     "scroll_depth": 89.0,
-    "excessive_scroll": 0.0
-   },
-   "video": {
-    "dead_clicks": 0.0,
-    "rage_clicks": 0.0,
-    "quick_backs": 0.0,
-    "scroll_depth": 38.0,
     "excessive_scroll": 0.0
    }
   }

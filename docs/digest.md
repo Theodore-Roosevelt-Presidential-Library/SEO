@@ -1,5 +1,5 @@
 # trlibrary.com search & AI visibility digest
-Generated 2026-12-28T13:04:23+00:00 from https://seo.labs.trlibrary.com. Full data: see 'Raw data' at the end.
+Generated 2026-12-28T13:25:14+00:00 from https://seo.labs.trlibrary.com. Full data: see 'Raw data' at the end.
 
 ## How to use this
 This briefing is for doing the work, not only describing it. An assistant pointed here has four jobs, in this order:
@@ -274,17 +274,17 @@ House rules for any change:
 |---|---|---|---|
 | audit | ok | 2026-12-28T12:34:11+00:00 | Crawled 1168 pages, health 96/100 |
 | ranks | ok | 2026-12-28T12:43:09+00:00 | 45 keywords checked |
-| opportunities | ok | 2026-12-28T12:46:10+00:00 | 131 striking-distance queries, 59 low-CTR pages |
-| gsc | ok | 2026-12-28T12:32:23+00:00 | 25000 queries, 3702 pages (2026-11-28 to 2026-12-25); 270 changed pages tracked |
+| opportunities | ok | 2026-12-28T13:25:03+00:00 | 131 striking-distance queries, 59 low-CTR pages |
+| gsc | ok | 2026-12-28T13:25:03+00:00 | 25000 queries, 3702 pages (2026-11-28 to 2026-12-25); 270 changed pages tracked |
 | ai_visibility | error | 2026-12-28T12:46:10+00:00 | 23 answers from ChatGPT, Gemini, Perplexity; 46 failed: OpenAI 404: {   "error": {     "message": "The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations" |
 | tips | ok | 2026-12-28T13:04:23+00:00 | Gemini wrote tips for 8 pages |
-| digest | ok | 2026-12-27T13:23:44+00:00 | llms.txt, digest.md and digest.json rebuilt |
-| checkout | ok | 2026-12-28T13:01:22+00:00 | Checkout completion n/a; steps not tracked: view_item, add_to_cart, begin_checkout, add_payment_info |
+| digest | ok | 2026-12-28T13:04:23+00:00 | llms.txt, digest.md and digest.json rebuilt |
+| checkout | ok | 2026-12-28T13:25:14+00:00 | Checkout completion n/a; steps not tracked: view_item, add_to_cart, begin_checkout, add_payment_info |
 | curate | ok | 2026-12-28T12:34:11+00:00 | 25 discovered keywords and 8 discovered questions tracked; 0 changes today |
 | ux | ok | 2026-12-28T12:57:24+00:00 | 82 pages; PageSpeed on 82; AI task check by gemini (gemini-3.8-flash); GA4 on; Clarity off |
 | links | ok | 2026-12-28T12:59:19+00:00 | 1204 pages crawled; 8 broken internal links (redirects proposed); 696 suggested links; 42 orphan pages; 26 related pairs without links |
 | schema | ok | 2026-12-28T13:01:05+00:00 | 780/917 content pages have their own markup; 9 sitewide issues |
-| indexnow | skipped | 2026-12-27T13:23:44+00:00 | No IndexNow key yet: see the work queue task 'Turn on IndexNow'. |
+| indexnow | skipped | 2026-12-28T13:25:14+00:00 | No IndexNow key yet: see the work queue task 'Turn on IndexNow'. |
 
 ## Google Search (Search Console)
 2026-11-28 to 2026-12-25 vs the prior 28 days: **35,763 clicks** (prior 36,322), 3,077,360 impressions (prior 2,784,424), CTR 1.2% (prior 1.3%), average position 5.7 (prior 5.8). Branded clicks 6895, non-branded 10519, search term hidden by Google 18349.
@@ -1032,13 +1032,12 @@ Store frustration signals (last 3 days, Clarity): dead clicks 4.6% of sessions, 
 | staff-members/luke-radzak | 0 | 0 | 0 | 73 |
 | visit/itineraries/dinosaurs | 100 | 0 | 0 | 100 |
 | calendar/specialty-tour/decision-time-tour | 0 | 0 | 0 | 100 |
-| tr/post-presidency/river-of-doubt | 100 | 0 | 0 | 9 |
 | tr/presidency/executive-actions/story | 100 | 0 | 0 | 46 |
+| tr/post-presidency/river-of-doubt | 100 | 0 | 0 | 9 |
 | visit/exhibits/kennerly | 0 | 0 | 50 | 69 |
 | about/trustees/theodore-roosevelt-v | 50 | 0 | 0 | 81.5 |
 | tr/teddy-nickname | 0 | 0 | 0 | 20 |
 | tr/first-100-days/governor | 100 | 0 | 0 | 89 |
-| video | 0 | 0 | 0 | 38 |
 
 ## Tracking changes made automatically
 Rules and caps: config/tracking.yml. Keep an item permanently by copying it into config/keywords.yml or config/ai_prompts.yml; block it via tracking.yml exclude.
